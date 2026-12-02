@@ -2517,34 +2517,6 @@
       }
     },
     {
-      "id": "amd-TB287",
-      "description": "Stationnement réservé aux personnes handicapées",
-      "type": "sur-rue",
-      "address": "Avenue Bernard  (OUT), Montréal",
-      "lat": 45.51995696267371,
-      "lng": -73.60875527827356,
-      "arrondissement": "outremont",
-      "notes": "Place tarifée : 3,50 $/h.",
-      "source": {
-        "name": "Agence de mobilité durable",
-        "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
-      }
-    },
-    {
-      "id": "amd-TC179",
-      "description": "Stationnement réservé aux personnes handicapées",
-      "type": "sur-rue",
-      "address": "Van Horne, Montréal",
-      "lat": 45.51917313423919,
-      "lng": -73.61614432594307,
-      "arrondissement": "outremont",
-      "notes": "Place tarifée : 3,50 $/h.",
-      "source": {
-        "name": "Agence de mobilité durable",
-        "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
-      }
-    },
-    {
       "id": "amd-TD244",
       "description": "Stationnement réservé aux personnes handicapées",
       "type": "sur-rue",
@@ -2581,6 +2553,34 @@
       "lng": -73.6190027755598,
       "arrondissement": "outremont",
       "notes": "Place tarifée : 0,75 $/h.",
+      "source": {
+        "name": "Agence de mobilité durable",
+        "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
+      }
+    },
+    {
+      "id": "amd-TJ063",
+      "description": "Stationnement réservé aux personnes handicapées",
+      "type": "hors-rue",
+      "address": "Terrain TER 910 Ave Rockland (OUT), Montréal",
+      "lat": 45.519146455473525,
+      "lng": -73.62248097788925,
+      "arrondissement": "outremont",
+      "notes": "Place tarifée : 1,25 $/h.",
+      "source": {
+        "name": "Agence de mobilité durable",
+        "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
+      }
+    },
+    {
+      "id": "amd-TJ064",
+      "description": "Stationnement réservé aux personnes handicapées",
+      "type": "hors-rue",
+      "address": "Terrain TER 910 Ave Rockland (OUT), Montréal",
+      "lat": 45.51913969394835,
+      "lng": -73.62245831662678,
+      "arrondissement": "outremont",
+      "notes": "Place tarifée : 1,25 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
@@ -2790,7 +2790,7 @@
       "lat": 45.544822525359486,
       "lng": -73.61043330963017,
       "arrondissement": "villeray-saint-michel-parc-extension",
-      "notes": "Place tarifée (tarif variable, voir la signalisation sur place).",
+      "notes": "Place tarifée : 2,50 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
@@ -2818,7 +2818,7 @@
       "lat": 45.54584251286411,
       "lng": -73.60908796582642,
       "arrondissement": "villeray-saint-michel-parc-extension",
-      "notes": "Place tarifée (tarif variable, voir la signalisation sur place).",
+      "notes": "Place tarifée : 2,50 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
@@ -2832,7 +2832,7 @@
       "lat": 45.54624853694942,
       "lng": -73.6089833134621,
       "arrondissement": "villeray-saint-michel-parc-extension",
-      "notes": "Place tarifée (tarif variable, voir la signalisation sur place).",
+      "notes": "Place tarifée : 2,50 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
@@ -2846,7 +2846,7 @@
       "lat": 45.546219738196214,
       "lng": -73.6089191816575,
       "arrondissement": "villeray-saint-michel-parc-extension",
-      "notes": "Place tarifée (tarif variable, voir la signalisation sur place).",
+      "notes": "Place tarifée : 2,50 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"
@@ -2860,7 +2860,7 @@
       "lat": 45.5645494134538,
       "lng": -73.59311586656415,
       "arrondissement": "villeray-saint-michel-parc-extension",
-      "notes": "Place tarifée (tarif variable, voir la signalisation sur place).",
+      "notes": "Place tarifée : 2,50 $/h.",
       "source": {
         "name": "Agence de mobilité durable",
         "url": "https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles"

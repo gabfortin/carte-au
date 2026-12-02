@@ -243,46 +243,6 @@
       "lng": -73.6414303798323
     },
     {
-      "id": "feu-130",
-      "intersection": "Barclay / Côte-des-Neiges",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.5024526793922,
-      "lng": -73.6357373395456
-    },
-    {
-      "id": "feu-132",
-      "intersection": "Hutchison / Ogilvy",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.530201912328,
-      "lng": -73.6245945282814
-    },
-    {
-      "id": "feu-137",
-      "intersection": "Bedford / Côte-des-Neiges",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.5033533924182,
-      "lng": -73.6377319001545
-    },
-    {
-      "id": "feu-138",
-      "intersection": "Gosford / Notre-Dame / Saint-Claude",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5090880307115,
-      "lng": -73.5533417463755
-    },
-    {
-      "id": "feu-144",
-      "intersection": "Côte-des-Neiges / Jean-Brillant",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.496087284252,
-      "lng": -73.6217408699064
-    },
-    {
       "id": "feu-49",
       "intersection": "Elmhurst / Saint-Jacques",
       "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
@@ -387,6 +347,374 @@
       "lng": -73.6246439834236
     },
     {
+      "id": "feu-130",
+      "intersection": "Barclay / Côte-des-Neiges",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Permanent",
+      "lat": 45.5024526793922,
+      "lng": -73.6357373395456
+    },
+    {
+      "id": "feu-132",
+      "intersection": "Hutchison / Ogilvy",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.530201912328,
+      "lng": -73.6245945282814
+    },
+    {
+      "id": "feu-137",
+      "intersection": "Bedford / Côte-des-Neiges",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Permanent",
+      "lat": 45.5033533924182,
+      "lng": -73.6377319001545
+    },
+    {
+      "id": "feu-138",
+      "intersection": "Gosford / Notre-Dame / Saint-Claude",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5090880307115,
+      "lng": -73.5533417463755
+    },
+    {
+      "id": "feu-144",
+      "intersection": "Côte-des-Neiges / Jean-Brillant",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Permanent",
+      "lat": 45.496087284252,
+      "lng": -73.6217408699064
+    },
+    {
+      "id": "feu-593",
+      "intersection": "Laurier / Saint-Denis",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.526950526801,
+      "lng": -73.5894821481123
+    },
+    {
+      "id": "feu-594",
+      "intersection": "Laurier / Saint-Hubert",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5289629910656,
+      "lng": -73.5877875319443
+    },
+    {
+      "id": "feu-595",
+      "intersection": "Marie-Anne / Saint-Denis",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.522894976164,
+      "lng": -73.5805733152334
+    },
+    {
+      "id": "feu-599",
+      "intersection": "Mont-Royal / Saint-Hubert",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Temporaire",
+      "lat": 45.5258531818945,
+      "lng": -73.5812328329621
+    },
+    {
+      "id": "feu-601",
+      "intersection": "Mont-Royal / Saint-Denis",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5239634950087,
+      "lng": -73.5829190651381
+    },
+    {
+      "id": "feu-602",
+      "intersection": "Rachel / Saint-Denis",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5218117195336,
+      "lng": -73.5781808723909
+    },
+    {
+      "id": "feu-603",
+      "intersection": "Saint-Jacques / Wilson",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Temporaire",
+      "lat": 45.4669361199784,
+      "lng": -73.6088203322744
+    },
+    {
+      "id": "feu-606",
+      "intersection": "Saint-Denis / Saint-Joseph",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5262331588693,
+      "lng": -73.5878975803137
+    },
+    {
+      "id": "feu-612",
+      "intersection": "Carignan / Rosemont",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "statut": "Permanent",
+      "lat": 45.5838643148275,
+      "lng": -73.5564265878912
+    },
+    {
+      "id": "feu-618",
+      "intersection": "Dorion / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5236430875052,
+      "lng": -73.5514099953588
+    },
+    {
+      "id": "feu-629",
+      "intersection": "Lorimier / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5248239273178,
+      "lng": -73.5503636400884
+    },
+    {
+      "id": "feu-644",
+      "intersection": "Bercy / Ontario",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5346902722955,
+      "lng": -73.5514352966541
+    },
+    {
+      "id": "feu-648",
+      "intersection": "Frontenac / Ontario",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5330115032965,
+      "lng": -73.5526487913328
+    },
+    {
+      "id": "feu-659",
+      "intersection": "Havre / Ontario",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5335291188647,
+      "lng": -73.5522139692591
+    },
+    {
+      "id": "feu-672",
+      "intersection": "Ontario / Parthenais",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5294194820803,
+      "lng": -73.5560726143567
+    },
+    {
+      "id": "feu-681",
+      "intersection": "Bordeaux / Rachel",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5321620390709,
+      "lng": -73.5679541334753
+    },
+    {
+      "id": "feu-685",
+      "intersection": "Champlain / Émile-Duployé/Sherbrooke",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5270218337862,
+      "lng": -73.5642246260978
+    },
+    {
+      "id": "feu-686",
+      "intersection": "Christophe-Colomb / Saint-Grégoire",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5325892729483,
+      "lng": -73.5902419493147
+    },
+    {
+      "id": "feu-689",
+      "intersection": "Fullum / Saint-Joseph",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5397819338609,
+      "lng": -73.575082143054
+    },
+    {
+      "id": "feu-693",
+      "intersection": "Gilford / Papineau",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5345231411153,
+      "lng": -73.5780390266325
+    },
+    {
+      "id": "feu-696",
+      "intersection": "Laurier / Papineau inter. Nord",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5360397295733,
+      "lng": -73.5813389190812
+    },
+    {
+      "id": "feu-254",
+      "intersection": "Saint-Ferdinand / Saint-Jacques",
+      "arrondissement": "Sud-Ouest",
+      "statut": "Permanent",
+      "lat": 45.4771587814833,
+      "lng": -73.5871094872383
+    },
+    {
+      "id": "feu-265",
+      "intersection": "Saint-Patrick / Seigneurs",
+      "arrondissement": "Sud-Ouest",
+      "statut": "Permanent",
+      "lat": 45.4842630257994,
+      "lng": -73.5649500204341
+    },
+    {
+      "id": "feu-269",
+      "intersection": "Côte-des-Neiges / Docteur-Penfield (int. n-o)",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.4950682697632,
+      "lng": -73.5896183803166
+    },
+    {
+      "id": "feu-270",
+      "intersection": "Côte-des-Neiges / Docteur-Penfield (int. n-e)",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.4952661139966,
+      "lng": -73.5897731272783
+    },
+    {
+      "id": "feu-274",
+      "intersection": "Côte-des-Neiges / The Boulevard",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.495366139325,
+      "lng": -73.5961118761856
+    },
+    {
+      "id": "feu-275",
+      "intersection": "McDougall / The Boulevard",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.4949129957865,
+      "lng": -73.596442782696
+    },
+    {
+      "id": "feu-277",
+      "intersection": "Henri-Julien / Mozart",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5361305813957,
+      "lng": -73.6132961834188
+    },
+    {
+      "id": "feu-281",
+      "intersection": "Pins / University",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5082062281636,
+      "lng": -73.5801176811517
+    },
+    {
+      "id": "feu-290",
+      "intersection": "Aylmer / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.504288724778,
+      "lng": -73.5687275465742
+    },
+    {
+      "id": "feu-305",
+      "intersection": "Crescent / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.4971889649658,
+      "lng": -73.575708750454
+    },
+    {
+      "id": "feu-325",
+      "intersection": "Jeanne-Mance / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Temporaire",
+      "lat": 45.5071742588415,
+      "lng": -73.5661831544329
+    },
+    {
+      "id": "feu-342",
+      "intersection": "Mansfield / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5013500850857,
+      "lng": -73.5716056303733
+    },
+    {
+      "id": "feu-344",
+      "intersection": "McGill College / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5019156752317,
+      "lng": -73.5710537647668
+    },
+    {
+      "id": "feu-345",
+      "intersection": "McGill College / Sherbrooke",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5036964258062,
+      "lng": -73.5747248449685
+    },
+    {
+      "id": "feu-360",
+      "intersection": "Saint-Alexandre / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5053736403394,
+      "lng": -73.567744796705
+    },
+    {
+      "id": "feu-361",
+      "intersection": "Sainte-Catherine / Saint-Laurent",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5098706654081,
+      "lng": -73.5638225691787
+    },
+    {
+      "id": "feu-366",
+      "intersection": "Sainte-Catherine / Union",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5037734253112,
+      "lng": -73.5692266698612
+    },
+    {
+      "id": "feu-367",
+      "intersection": "Robert-Bourassa / Sainte-Catherine",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5031767459236,
+      "lng": -73.5698074665613
+    },
+    {
+      "id": "feu-392",
+      "intersection": "Saint-Jacques / Square Victoria Est",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5012674904077,
+      "lng": -73.5603542659302
+    },
+    {
+      "id": "feu-408",
+      "intersection": "Gouin / 9165 Ouest",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5152056670303,
+      "lng": -73.7463775215848
+    },
+    {
       "id": "feu-427",
       "intersection": "René-Lévesque / Union",
       "arrondissement": "Ville-Marie",
@@ -425,6 +753,14 @@
       "statut": "Permanent",
       "lat": 45.5126991794629,
       "lng": -73.5582107851005
+    },
+    {
+      "id": "feu-448",
+      "intersection": "La Gauchetière / Saint-Denis",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5121384122188,
+      "lng": -73.556978308301
     },
     {
       "id": "feu-452",
@@ -561,126 +897,6 @@
       "statut": "Permanent",
       "lat": 45.5226782355354,
       "lng": -73.5955985694317
-    },
-    {
-      "id": "feu-254",
-      "intersection": "Saint-Ferdinand / Saint-Jacques",
-      "arrondissement": "Sud-Ouest",
-      "statut": "Permanent",
-      "lat": 45.4771587814833,
-      "lng": -73.5871094872383
-    },
-    {
-      "id": "feu-265",
-      "intersection": "Saint-Patrick / Seigneurs",
-      "arrondissement": "Sud-Ouest",
-      "statut": "Permanent",
-      "lat": 45.4842630257994,
-      "lng": -73.5649500204341
-    },
-    {
-      "id": "feu-269",
-      "intersection": "Côte-des-Neiges / Docteur-Penfield (int. n-o)",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.4950682697632,
-      "lng": -73.5896183803166
-    },
-    {
-      "id": "feu-270",
-      "intersection": "Côte-des-Neiges / Docteur-Penfield (int. n-e)",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.4952661139966,
-      "lng": -73.5897731272783
-    },
-    {
-      "id": "feu-274",
-      "intersection": "Côte-des-Neiges / The Boulevard",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.495366139325,
-      "lng": -73.5961118761856
-    },
-    {
-      "id": "feu-275",
-      "intersection": "McDougall / The Boulevard",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.4949129957865,
-      "lng": -73.596442782696
-    },
-    {
-      "id": "feu-281",
-      "intersection": "Pins / University",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5082062281636,
-      "lng": -73.5801176811517
-    },
-    {
-      "id": "feu-290",
-      "intersection": "Aylmer / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.504288724778,
-      "lng": -73.5687275465742
-    },
-    {
-      "id": "feu-305",
-      "intersection": "Crescent / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.4971889649658,
-      "lng": -73.575708750454
-    },
-    {
-      "id": "feu-325",
-      "intersection": "Jeanne-Mance / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Temporaire",
-      "lat": 45.5071742588415,
-      "lng": -73.5661831544329
-    },
-    {
-      "id": "feu-342",
-      "intersection": "Mansfield / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5013500850857,
-      "lng": -73.5716056303733
-    },
-    {
-      "id": "feu-344",
-      "intersection": "McGill College / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5019156752317,
-      "lng": -73.5710537647668
-    },
-    {
-      "id": "feu-345",
-      "intersection": "McGill College / Sherbrooke",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5036964258062,
-      "lng": -73.5747248449685
-    },
-    {
-      "id": "feu-360",
-      "intersection": "Saint-Alexandre / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5053736403394,
-      "lng": -73.567744796705
-    },
-    {
-      "id": "feu-361",
-      "intersection": "Sainte-Catherine / Saint-Laurent",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5098706654081,
-      "lng": -73.5638225691787
     },
     {
       "id": "feu-535",
@@ -843,204 +1059,284 @@
       "lng": -73.5719974593996
     },
     {
-      "id": "feu-593",
-      "intersection": "Laurier / Saint-Denis",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.526950526801,
-      "lng": -73.5894821481123
-    },
-    {
-      "id": "feu-594",
-      "intersection": "Laurier / Saint-Hubert",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5289629910656,
-      "lng": -73.5877875319443
-    },
-    {
-      "id": "feu-595",
-      "intersection": "Marie-Anne / Saint-Denis",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.522894976164,
-      "lng": -73.5805733152334
-    },
-    {
-      "id": "feu-599",
-      "intersection": "Mont-Royal / Saint-Hubert",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Temporaire",
-      "lat": 45.5258531818945,
-      "lng": -73.5812328329621
-    },
-    {
-      "id": "feu-601",
-      "intersection": "Mont-Royal / Saint-Denis",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Temporaire",
-      "lat": 45.5239634950087,
-      "lng": -73.5829190651381
-    },
-    {
-      "id": "feu-602",
-      "intersection": "Rachel / Saint-Denis",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5218117195336,
-      "lng": -73.5781808723909
-    },
-    {
-      "id": "feu-603",
-      "intersection": "Saint-Jacques / Wilson",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Temporaire",
-      "lat": 45.4669361199784,
-      "lng": -73.6088203322744
-    },
-    {
-      "id": "feu-606",
-      "intersection": "Saint-Denis / Saint-Joseph",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5262331588693,
-      "lng": -73.5878975803137
-    },
-    {
-      "id": "feu-612",
-      "intersection": "Carignan / Rosemont",
+      "id": "feu-975",
+      "intersection": "Hector / Notre-Dame",
       "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
-      "lat": 45.5838643148275,
-      "lng": -73.5564265878912
+      "lat": 45.6099093236635,
+      "lng": -73.5108950283661
     },
     {
-      "id": "feu-618",
-      "intersection": "Dorion / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-977",
+      "intersection": "Lebrun / Notre-Dame",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
-      "lat": 45.5236430875052,
-      "lng": -73.5514099953588
+      "lat": 45.5966390156345,
+      "lng": -73.5118769960601
     },
     {
-      "id": "feu-629",
-      "intersection": "Lorimier / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-985",
+      "intersection": "Notre-Dame / Saint-Donat",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
-      "lat": 45.5248239273178,
-      "lng": -73.5503636400884
+      "lat": 45.5947966953723,
+      "lng": -73.5113726916924
     },
     {
-      "id": "feu-644",
-      "intersection": "Bercy / Ontario",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-1017",
+      "intersection": "Holt / Iberville",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5346902722955,
-      "lng": -73.5514352966541
+      "lat": 45.5451802189312,
+      "lng": -73.5832155555586
     },
     {
-      "id": "feu-648",
-      "intersection": "Frontenac / Ontario",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-1027",
+      "intersection": "Jarry / Lorimier",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5330115032965,
-      "lng": -73.5526487913328
+      "lat": 45.5555544311283,
+      "lng": -73.6169289315764
     },
     {
-      "id": "feu-659",
-      "intersection": "Havre / Ontario",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-1045",
+      "intersection": "Beaubien / Normanville",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5335291188647,
-      "lng": -73.5522139692591
+      "lat": 45.5392765594844,
+      "lng": -73.6002184840227
     },
     {
-      "id": "feu-672",
-      "intersection": "Ontario / Parthenais",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-1046",
+      "intersection": "Beaubien / Saint-Denis",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5294194820803,
-      "lng": -73.5560726143567
+      "lat": 45.5339785125555,
+      "lng": -73.6050071593887
     },
     {
-      "id": "feu-681",
-      "intersection": "Bordeaux / Rachel",
-      "arrondissement": "Plateau Mont-Royal",
+      "id": "feu-1052",
+      "intersection": "Bélanger / Saint-Denis",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5321620390709,
-      "lng": -73.5679541334753
+      "lat": 45.537142238805,
+      "lng": -73.6119393984942
     },
     {
-      "id": "feu-685",
-      "intersection": "Champlain / Émile-Duployé/Sherbrooke",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-1056",
+      "intersection": "Bellechasse / Saint-Denis",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5270218337862,
-      "lng": -73.5642246260978
+      "lat": 45.5325741469707,
+      "lng": -73.6018836897192
     },
     {
-      "id": "feu-686",
-      "intersection": "Christophe-Colomb / Saint-Grégoire",
-      "arrondissement": "Plateau Mont-Royal",
+      "id": "feu-1058",
+      "intersection": "Berri / Jarry",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5325892729483,
-      "lng": -73.5902419493147
+      "lat": 45.5431953180616,
+      "lng": -73.6288364424089
     },
     {
-      "id": "feu-689",
-      "intersection": "Fullum / Saint-Joseph",
-      "arrondissement": "Plateau Mont-Royal",
+      "id": "feu-1060",
+      "intersection": "Castelnau / Lajeunesse",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5397819338609,
-      "lng": -73.575082143054
+      "lat": 45.5402962916334,
+      "lng": -73.6164391245148
     },
     {
-      "id": "feu-693",
-      "intersection": "Gilford / Papineau",
-      "arrondissement": "Plateau Mont-Royal",
+      "id": "feu-729",
+      "intersection": "Davidson / Hochelaga",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
-      "lat": 45.5345231411153,
-      "lng": -73.5780390266325
+      "lat": 45.5449209839708,
+      "lng": -73.5525741322308
     },
     {
-      "id": "feu-696",
-      "intersection": "Laurier / Papineau inter. Nord",
-      "arrondissement": "Plateau Mont-Royal",
+      "id": "feu-731",
+      "intersection": "29 e Avenue / Beaubien",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5360397295733,
-      "lng": -73.5813389190812
+      "lat": 45.5665933885183,
+      "lng": -73.5761975045933
     },
     {
-      "id": "feu-366",
-      "intersection": "Sainte-Catherine / Union",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-758",
+      "intersection": "Bourbonnière / Ontario",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
-      "lat": 45.5037734253112,
-      "lng": -73.5692266698612
+      "lat": 45.5479744645031,
+      "lng": -73.542980929232
     },
     {
-      "id": "feu-367",
-      "intersection": "Robert-Bourassa / Sainte-Catherine",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-791",
+      "intersection": "Charlemagne / Sherbrooke",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5031767459236,
-      "lng": -73.5698074665613
+      "lat": 45.5531052850108,
+      "lng": -73.5547058266392
     },
     {
-      "id": "feu-392",
-      "intersection": "Saint-Jacques / Square Victoria Est",
-      "arrondissement": "Ville-Marie",
+      "id": "feu-793",
+      "intersection": "Davidson / Sherbrooke",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5012674904077,
-      "lng": -73.5603542659302
+      "lat": 45.545954145752,
+      "lng": -73.5560263895457
     },
     {
-      "id": "feu-408",
-      "intersection": "Gouin / 9165 Ouest",
-      "arrondissement": "Ahuntsic - Cartierville",
+      "id": "feu-796",
+      "intersection": "Moreau / Sherbrooke",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5152056670303,
-      "lng": -73.7463775215848
+      "lat": 45.5424348268306,
+      "lng": -73.5578937755997
+    },
+    {
+      "id": "feu-797",
+      "intersection": "Pie-IX / Pierre-de-Coubertin",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "statut": "Permanent",
+      "lat": 45.5536640140556,
+      "lng": -73.5516938286307
+    },
+    {
+      "id": "feu-803",
+      "intersection": "Sherbrooke / Jardin Botanique",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5564055538336,
+      "lng": -73.5543507321994
+    },
+    {
+      "id": "feu-805",
+      "intersection": "Sherbrooke / Viau",
+      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "statut": "Permanent",
+      "lat": 45.5653413214463,
+      "lng": -73.5544242762673
+    },
+    {
+      "id": "feu-808",
+      "intersection": "5 e Avenue / Masson",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5475312293336,
+      "lng": -73.5752507428725
+    },
+    {
+      "id": "feu-809",
+      "intersection": "5 e Avenue / Rosemont",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5498966839698,
+      "lng": -73.5832750630364
+    },
+    {
+      "id": "feu-811",
+      "intersection": "8 e Avenue / Masson",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5491936566432,
+      "lng": -73.5742214195456
+    },
+    {
+      "id": "feu-816",
+      "intersection": "Chabot / Crémazie Ouest",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5556443654792,
+      "lng": -73.6196098833658
+    },
+    {
+      "id": "feu-827",
+      "intersection": "26 e Avenue / Beaubien",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5649252108034,
+      "lng": -73.577686530857
+    },
+    {
+      "id": "feu-829",
+      "intersection": "28 e Avenue / Rosemont",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5642070254616,
+      "lng": -73.570742439878
+    },
+    {
+      "id": "feu-831",
+      "intersection": "31 e Avenue / Saint-Zotique",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.568921387377,
+      "lng": -73.5789978905911
+    },
+    {
+      "id": "feu-834",
+      "intersection": "30 e Avenue / Bélanger",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.569535292075,
+      "lng": -73.5833376579988
+    },
+    {
+      "id": "feu-842",
+      "intersection": "Beaubien / Pie-IX",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5625877933295,
+      "lng": -73.5796933814802
+    },
+    {
+      "id": "feu-845",
+      "intersection": "Bélair / Saint-Michel",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5577763471644,
+      "lng": -73.5953143518017
+    },
+    {
+      "id": "feu-846",
+      "intersection": "Bélanger / Saint-Michel",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.557359332613,
+      "lng": -73.5939672800635
+    },
+    {
+      "id": "feu-856",
+      "intersection": "Dandurand / Pie-IX",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5599171504582,
+      "lng": -73.57118957599
+    },
+    {
+      "id": "feu-860",
+      "intersection": "Laurier / Pie-IX",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5581104112366,
+      "lng": -73.5656032092927
+    },
+    {
+      "id": "feu-864",
+      "intersection": "Mont-Royal / Pie-IX",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5559685377869,
+      "lng": -73.5588940390978
+    },
+    {
+      "id": "feu-865",
+      "intersection": "Pie-IX / Rosemont",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.56077019616,
+      "lng": -73.5738390808924
     },
     {
       "id": "feu-870",
@@ -1243,276 +1539,268 @@
       "lng": -73.5158523548513
     },
     {
-      "id": "feu-791",
-      "intersection": "Charlemagne / Sherbrooke",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1370",
+      "intersection": "Berri / Mont-Royal",
+      "arrondissement": "Plateau Mont-Royal",
       "statut": "Permanent",
-      "lat": 45.5531052850108,
-      "lng": -73.5547058266392
+      "lat": 45.5249764805156,
+      "lng": -73.5820090974602
     },
     {
-      "id": "feu-793",
-      "intersection": "Davidson / Sherbrooke",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1371",
+      "intersection": "Gouin / Poutrincourt",
+      "arrondissement": "Ahuntsic - Cartierville",
       "statut": "Permanent",
-      "lat": 45.545954145752,
-      "lng": -73.5560263895457
+      "lat": 45.5415956808995,
+      "lng": -73.7065580918372
     },
     {
-      "id": "feu-796",
-      "intersection": "Moreau / Sherbrooke",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1375",
+      "intersection": "Armand-Bombardier / Maurice-Duplessis",
+      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
       "statut": "Permanent",
-      "lat": 45.5424348268306,
-      "lng": -73.5578937755997
+      "lat": 45.6314743115118,
+      "lng": -73.5894891939687
     },
     {
-      "id": "feu-797",
-      "intersection": "Pie-IX / Pierre-de-Coubertin",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "id": "feu-1376",
+      "intersection": "Armand-Bombardier / Perras",
+      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
       "statut": "Permanent",
-      "lat": 45.5536640140556,
-      "lng": -73.5516938286307
+      "lat": 45.6384618756532,
+      "lng": -73.5969446361645
     },
     {
-      "id": "feu-803",
-      "intersection": "Sherbrooke / Jardin Botanique",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1377",
+      "intersection": "Marcil / Monkland",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
       "statut": "Permanent",
-      "lat": 45.5564055538336,
-      "lng": -73.5543507321994
+      "lat": 45.4756721735663,
+      "lng": -73.6227365680988
     },
     {
-      "id": "feu-805",
-      "intersection": "Sherbrooke / Viau",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "id": "feu-1379",
+      "intersection": "27 e Avenue / Maurice-Duplessis",
+      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
       "statut": "Permanent",
-      "lat": 45.5653413214463,
-      "lng": -73.5544242762673
+      "lat": 45.6342916042659,
+      "lng": -73.5857821497997
     },
     {
-      "id": "feu-808",
-      "intersection": "5 e Avenue / Masson",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5475312293336,
-      "lng": -73.5752507428725
+      "id": "feu-1391",
+      "intersection": "Place d'Armes / Saint-Jacques Est",
+      "arrondissement": "Ville-Marie",
+      "statut": "Temporaire",
+      "lat": 45.5051856665966,
+      "lng": -73.5574599872069
     },
     {
-      "id": "feu-809",
-      "intersection": "5 e Avenue / Rosemont",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5498966839698,
-      "lng": -73.5832750630364
-    },
-    {
-      "id": "feu-811",
-      "intersection": "8 e Avenue / Masson",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5491936566432,
-      "lng": -73.5742214195456
-    },
-    {
-      "id": "feu-816",
-      "intersection": "Chabot / Crémazie Ouest",
+      "id": "feu-1394",
+      "intersection": "Garnier / Jean-Talon",
       "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5556443654792,
-      "lng": -73.6196098833658
+      "lat": 45.5461406286725,
+      "lng": -73.6086848297959
     },
     {
-      "id": "feu-827",
-      "intersection": "26 e Avenue / Beaubien",
+      "id": "feu-1407",
+      "intersection": "La Rousselière / Notre-Dame",
+      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
+      "statut": "Permanent",
+      "lat": 45.6675607497182,
+      "lng": -73.4943691328714
+    },
+    {
+      "id": "feu-1412",
+      "intersection": "Mont-Royal / Parthenais",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5364105488527,
+      "lng": -73.5712608568687
+    },
+    {
+      "id": "feu-1438",
+      "intersection": "6 e Avenue / Saint-Zotique",
       "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5649252108034,
-      "lng": -73.577686530857
+      "lat": 45.5534150195399,
+      "lng": -73.5925174135628
     },
     {
-      "id": "feu-829",
-      "intersection": "28 e Avenue / Rosemont",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1440",
+      "intersection": "Hôtel-de-Ville / Mont-Royal",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Temporaire",
+      "lat": 45.5220671334921,
+      "lng": -73.5845861140077
+    },
+    {
+      "id": "feu-1458",
+      "intersection": "Chambord / Fleury",
+      "arrondissement": "Ahuntsic - Cartierville",
       "statut": "Permanent",
-      "lat": 45.5642070254616,
-      "lng": -73.570742439878
+      "lat": 45.5597412487901,
+      "lng": -73.6581888119092
     },
     {
-      "id": "feu-831",
-      "intersection": "31 e Avenue / Saint-Zotique",
-      "arrondissement": "Rosemont - Petite-Patrie",
+      "id": "feu-1462",
+      "intersection": "Notre-Dame / Place d'Armes/Saint-Sulpice",
+      "arrondissement": "Ville-Marie",
       "statut": "Permanent",
-      "lat": 45.568921387377,
-      "lng": -73.5789978905911
+      "lat": 45.5049266939566,
+      "lng": -73.5566450423456
     },
     {
-      "id": "feu-834",
-      "intersection": "30 e Avenue / Bélanger",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.569535292075,
-      "lng": -73.5833376579988
-    },
-    {
-      "id": "feu-842",
-      "intersection": "Beaubien / Pie-IX",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5625877933295,
-      "lng": -73.5796933814802
-    },
-    {
-      "id": "feu-845",
-      "intersection": "Bélair / Saint-Michel",
+      "id": "feu-1079",
+      "intersection": "Foucher / Jarry",
       "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5577763471644,
-      "lng": -73.5953143518017
+      "lat": 45.5448624887067,
+      "lng": -73.6276676784174
     },
     {
-      "id": "feu-846",
-      "intersection": "Bélanger / Saint-Michel",
+      "id": "feu-1087",
+      "intersection": "Jarry / Normanville",
       "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.557359332613,
-      "lng": -73.5939672800635
+      "lat": 45.5492900087395,
+      "lng": -73.6227812480958
     },
     {
-      "id": "feu-856",
-      "intersection": "Dandurand / Pie-IX",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5599171504582,
-      "lng": -73.57118957599
-    },
-    {
-      "id": "feu-860",
-      "intersection": "Laurier / Pie-IX",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5581104112366,
-      "lng": -73.5656032092927
-    },
-    {
-      "id": "feu-864",
-      "intersection": "Mont-Royal / Pie-IX",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5559685377869,
-      "lng": -73.5588940390978
-    },
-    {
-      "id": "feu-865",
-      "intersection": "Pie-IX / Rosemont",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.56077019616,
-      "lng": -73.5738390808924
-    },
-    {
-      "id": "feu-975",
-      "intersection": "Hector / Notre-Dame",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
-      "statut": "Permanent",
-      "lat": 45.6099093236635,
-      "lng": -73.5108950283661
-    },
-    {
-      "id": "feu-977",
-      "intersection": "Lebrun / Notre-Dame",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
-      "statut": "Permanent",
-      "lat": 45.5966390156345,
-      "lng": -73.5118769960601
-    },
-    {
-      "id": "feu-985",
-      "intersection": "Notre-Dame / Saint-Donat",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
-      "statut": "Permanent",
-      "lat": 45.5947966953723,
-      "lng": -73.5113726916924
-    },
-    {
-      "id": "feu-1017",
-      "intersection": "Holt / Iberville",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5451802189312,
-      "lng": -73.5832155555586
-    },
-    {
-      "id": "feu-1027",
-      "intersection": "Jarry / Lorimier",
+      "id": "feu-1088",
+      "intersection": "Jarry / Rousselot",
       "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5555544311283,
-      "lng": -73.6169289315764
+      "lat": 45.5508839040745,
+      "lng": -73.6210966767243
     },
     {
-      "id": "feu-1045",
-      "intersection": "Beaubien / Normanville",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5392765594844,
-      "lng": -73.6002184840227
-    },
-    {
-      "id": "feu-1046",
-      "intersection": "Beaubien / Saint-Denis",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5339785125555,
-      "lng": -73.6050071593887
-    },
-    {
-      "id": "feu-1052",
-      "intersection": "Bélanger / Saint-Denis",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.537142238805,
-      "lng": -73.6119393984942
-    },
-    {
-      "id": "feu-1056",
-      "intersection": "Bellechasse / Saint-Denis",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5325741469707,
-      "lng": -73.6018836897192
-    },
-    {
-      "id": "feu-1058",
-      "intersection": "Berri / Jarry",
+      "id": "feu-1089",
+      "intersection": "Jarry / Saint-Denis",
       "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5431953180616,
-      "lng": -73.6288364424089
+      "lat": 45.542587526331,
+      "lng": -73.6291923154411
     },
     {
-      "id": "feu-729",
-      "intersection": "Davidson / Hochelaga",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "id": "feu-1092",
+      "intersection": "Jean-Talon / Saint-Denis",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
       "statut": "Permanent",
-      "lat": 45.5449209839708,
-      "lng": -73.5525741322308
+      "lat": 45.5382987224739,
+      "lng": -73.6144333944027
     },
     {
-      "id": "feu-731",
-      "intersection": "29 e Avenue / Beaubien",
+      "id": "feu-1103",
+      "intersection": "Rosemont / Saint-Vallier",
       "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5665933885183,
-      "lng": -73.5761975045933
+      "lat": 45.5317833405802,
+      "lng": -73.5977874174486
     },
     {
-      "id": "feu-758",
-      "intersection": "Bourbonnière / Ontario",
-      "arrondissement": "Mercier - Hochelaga - Maisonneuve",
+      "id": "feu-1104",
+      "intersection": "Saint-Denis / Saint-Zotique",
+      "arrondissement": "Rosemont - Petite-Patrie",
       "statut": "Permanent",
-      "lat": 45.5479744645031,
-      "lng": -73.542980929232
+      "lat": 45.5355814627341,
+      "lng": -73.6084774475557
+    },
+    {
+      "id": "feu-1108",
+      "intersection": "Acadie / Beaumont",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5234126147588,
+      "lng": -73.6232350593478
+    },
+    {
+      "id": "feu-1111",
+      "intersection": "Acadie / Liège",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.529510504308,
+      "lng": -73.6440038771782
+    },
+    {
+      "id": "feu-1117",
+      "intersection": "Hutchison / Jean-Talon",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5296640805026,
+      "lng": -73.6226806339043
+    },
+    {
+      "id": "feu-1119",
+      "intersection": "Bélanger / Fabre",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5451692167066,
+      "lng": -73.6046400821765
+    },
+    {
+      "id": "feu-1134",
+      "intersection": "Faillon / Saint-Laurent",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5362670987333,
+      "lng": -73.6222987173317
+    },
+    {
+      "id": "feu-1147",
+      "intersection": "Émile-Journault / Papineau",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5596848857352,
+      "lng": -73.6336200462732
+    },
+    {
+      "id": "feu-1153",
+      "intersection": "Fort-Lorette / Henri-Bourassa",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5676756516598,
+      "lng": -73.6597764335552
+    },
+    {
+      "id": "feu-1169",
+      "intersection": "39 e Avenue / Beaubien",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5723825737906,
+      "lng": -73.5711533948547
+    },
+    {
+      "id": "feu-1180",
+      "intersection": "Christophe-Colomb / Émile-Journault",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5553782765631,
+      "lng": -73.6374326363802
+    },
+    {
+      "id": "feu-1189",
+      "intersection": "Émile-Journault / Saint-Hubert",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5505809059556,
+      "lng": -73.6402044075484
+    },
+    {
+      "id": "feu-1191",
+      "intersection": "Fleury / Hamel",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5625476873454,
+      "lng": -73.6565422688877
+    },
+    {
+      "id": "feu-1198",
+      "intersection": "Legendre / Saint-Hubert",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.551474623477,
+      "lng": -73.6433502917945
     },
     {
       "id": "feu-1220",
@@ -1660,123 +1948,11 @@
     },
     {
       "id": "feu-1314",
-      "intersection": "La Rousselière / Sherbrooke",
+      "intersection": "La Rousselière / Sherbrooke int Nord",
       "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
       "statut": "Permanent",
       "lat": 45.6693667623435,
       "lng": -73.5050712950978
-    },
-    {
-      "id": "feu-1079",
-      "intersection": "Foucher / Jarry",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5448624887067,
-      "lng": -73.6276676784174
-    },
-    {
-      "id": "feu-1087",
-      "intersection": "Jarry / Normanville",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5492900087395,
-      "lng": -73.6227812480958
-    },
-    {
-      "id": "feu-1088",
-      "intersection": "Jarry / Rousselot",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5508839040745,
-      "lng": -73.6210966767243
-    },
-    {
-      "id": "feu-1089",
-      "intersection": "Jarry / Saint-Denis",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.542587526331,
-      "lng": -73.6291923154411
-    },
-    {
-      "id": "feu-1092",
-      "intersection": "Jean-Talon / Saint-Denis",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5382987224739,
-      "lng": -73.6144333944027
-    },
-    {
-      "id": "feu-1103",
-      "intersection": "Rosemont / Saint-Vallier",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5317833405802,
-      "lng": -73.5977874174486
-    },
-    {
-      "id": "feu-1104",
-      "intersection": "Saint-Denis / Saint-Zotique",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5355814627341,
-      "lng": -73.6084774475557
-    },
-    {
-      "id": "feu-1108",
-      "intersection": "Acadie / Beaumont",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5234126147588,
-      "lng": -73.6232350593478
-    },
-    {
-      "id": "feu-1111",
-      "intersection": "Acadie / Liège",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.529510504308,
-      "lng": -73.6440038771782
-    },
-    {
-      "id": "feu-1117",
-      "intersection": "Hutchison / Jean-Talon",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5296640805026,
-      "lng": -73.6226806339043
-    },
-    {
-      "id": "feu-1119",
-      "intersection": "Bélanger / Fabre",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5451692167066,
-      "lng": -73.6046400821765
-    },
-    {
-      "id": "feu-1134",
-      "intersection": "Faillon / Saint-Laurent",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5362670987333,
-      "lng": -73.6222987173317
-    },
-    {
-      "id": "feu-1147",
-      "intersection": "Émile-Journault / Papineau",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5596848857352,
-      "lng": -73.6336200462732
-    },
-    {
-      "id": "feu-1153",
-      "intersection": "Fort-Lorette / Henri-Bourassa",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5676756516598,
-      "lng": -73.6597764335552
     },
     {
       "id": "feu-1327",
@@ -1790,7 +1966,7 @@
       "id": "feu-1329",
       "intersection": "16 e Avenue / Notre-Dame",
       "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
-      "statut": "Temporaire",
+      "statut": "Permanent",
       "lat": 45.6434280709891,
       "lng": -73.489778385638
     },
@@ -1827,316 +2003,12 @@
       "lng": -73.5850572757161
     },
     {
-      "id": "feu-1370",
-      "intersection": "Berri / Mont-Royal",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5249764805156,
-      "lng": -73.5820090974602
-    },
-    {
-      "id": "feu-1371",
-      "intersection": "Gouin / Poutrincourt",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5415956808995,
-      "lng": -73.7065580918372
-    },
-    {
-      "id": "feu-1375",
-      "intersection": "Armand-Bombardier / Maurice-Duplessis",
-      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
-      "statut": "Permanent",
-      "lat": 45.6314743115118,
-      "lng": -73.5894891939687
-    },
-    {
-      "id": "feu-1376",
-      "intersection": "Armand-Bombardier / Perras",
-      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
-      "statut": "Permanent",
-      "lat": 45.6384618756532,
-      "lng": -73.5969446361645
-    },
-    {
-      "id": "feu-1377",
-      "intersection": "Marcil / Monkland",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.4756721735663,
-      "lng": -73.6227365680988
-    },
-    {
-      "id": "feu-1379",
-      "intersection": "27 e Avenue / Maurice-Duplessis",
-      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
-      "statut": "Permanent",
-      "lat": 45.6342916042659,
-      "lng": -73.5857821497997
-    },
-    {
-      "id": "feu-1391",
-      "intersection": "Place d'Armes / Saint-Jacques Est",
-      "arrondissement": "Ville-Marie",
-      "statut": "Temporaire",
-      "lat": 45.5051856665966,
-      "lng": -73.5574599872069
-    },
-    {
-      "id": "feu-1394",
-      "intersection": "Garnier / Jean-Talon",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5461406286725,
-      "lng": -73.6086848297959
-    },
-    {
-      "id": "feu-1407",
-      "intersection": "La Rousselière / Notre-Dame",
-      "arrondissement": "Rivières-des-Prairies - Pointe-aux-Trembles",
-      "statut": "Permanent",
-      "lat": 45.6675607497182,
-      "lng": -73.4943691328714
-    },
-    {
-      "id": "feu-1412",
-      "intersection": "Mont-Royal / Parthenais",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5364105488527,
-      "lng": -73.5712608568687
-    },
-    {
-      "id": "feu-1438",
-      "intersection": "6 e Avenue / Saint-Zotique",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5534150195399,
-      "lng": -73.5925174135628
-    },
-    {
-      "id": "feu-1440",
-      "intersection": "Hôtel-de-Ville / Mont-Royal",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Temporaire",
-      "lat": 45.5220671334921,
-      "lng": -73.5845861140077
-    },
-    {
-      "id": "feu-1458",
-      "intersection": "Chambord / Fleury",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5597412487901,
-      "lng": -73.6581888119092
-    },
-    {
-      "id": "feu-1462",
-      "intersection": "Notre-Dame / Place d'Armes/Saint-Sulpice",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5049266939566,
-      "lng": -73.5566450423456
-    },
-    {
-      "id": "feu-1169",
-      "intersection": "39 e Avenue / Beaubien",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5723825737906,
-      "lng": -73.5711533948547
-    },
-    {
-      "id": "feu-1180",
-      "intersection": "Christophe-Colomb / Émile-Journault",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5553782765631,
-      "lng": -73.6374326363802
-    },
-    {
-      "id": "feu-1189",
-      "intersection": "Émile-Journault / Saint-Hubert",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5505809059556,
-      "lng": -73.6402044075484
-    },
-    {
-      "id": "feu-1191",
-      "intersection": "Fleury / Hamel",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5625476873454,
-      "lng": -73.6565422688877
-    },
-    {
-      "id": "feu-1198",
-      "intersection": "Legendre / Saint-Hubert",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.551474623477,
-      "lng": -73.6433502917945
-    },
-    {
-      "id": "feu-1685",
-      "intersection": "Côte-des-Neiges / Côte-Sainte-Catherine",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.498649426452,
-      "lng": -73.6274591860584
-    },
-    {
-      "id": "feu-1696",
-      "intersection": "Beaver Hall / Belmont",
-      "arrondissement": "Ville-Marie",
-      "statut": "Permanent",
-      "lat": 45.5024020594708,
-      "lng": -73.5649609185695
-    },
-    {
-      "id": "feu-1706",
-      "intersection": "Christophe-Colomb / Mistral",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5491827344213,
-      "lng": -73.6270847624486
-    },
-    {
-      "id": "feu-1708",
-      "intersection": "Chabot / Crémazie Est",
-      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
-      "statut": "Permanent",
-      "lat": 45.5551410800202,
-      "lng": -73.6196173972867
-    },
-    {
-      "id": "feu-1710",
-      "intersection": "Gouin / 6750 Est",
-      "arrondissement": "Montréal-Nord",
-      "statut": "Permanent",
-      "lat": 45.6272239574085,
-      "lng": -73.6219191523394
-    },
-    {
-      "id": "feu-1730",
-      "intersection": "Galeries d'Anjou / Sortie Centre-d'achats / Halles",
-      "arrondissement": "Anjou",
-      "statut": "Permanent",
-      "lat": 45.5980389132537,
-      "lng": -73.5657184208154
-    },
-    {
-      "id": "feu-1739",
-      "intersection": "L-H-Lafontaine (dir.Nord) / Yves-Prévost",
-      "arrondissement": "Anjou",
-      "statut": "Permanent",
-      "lat": 45.5975489977234,
-      "lng": -73.5491745305559
-    },
-    {
       "id": "feu-2008",
       "intersection": "Bennett / Hochelaga",
       "arrondissement": "Mercier - Hochelaga - Maisonneuve",
       "statut": "Permanent",
       "lat": 45.5571577885722,
       "lng": -73.5452135666971
-    },
-    {
-      "id": "feu-1523",
-      "intersection": "Monkland / Oxford",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.475076666479,
-      "lng": -73.6232769924951
-    },
-    {
-      "id": "feu-1545",
-      "intersection": "Irwin / Trinitaires",
-      "arrondissement": "Sud-Ouest",
-      "statut": "Permanent",
-      "lat": 45.4471215174152,
-      "lng": -73.6044804493892
-    },
-    {
-      "id": "feu-1546",
-      "intersection": "Lacroix / Trinitaires",
-      "arrondissement": "Sud-Ouest",
-      "statut": "Permanent",
-      "lat": 45.4465583303954,
-      "lng": -73.6013608265226
-    },
-    {
-      "id": "feu-1547",
-      "intersection": "Decelles / Swail",
-      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
-      "statut": "Permanent",
-      "lat": 45.4971326993135,
-      "lng": -73.6185205835321
-    },
-    {
-      "id": "feu-1557",
-      "intersection": "Parc / Rachel face monument",
-      "arrondissement": "Plateau Mont-Royal",
-      "statut": "Permanent",
-      "lat": 45.5146974989376,
-      "lng": -73.5848266665295
-    },
-    {
-      "id": "feu-1570",
-      "intersection": "Sherbrooke / Valois",
-      "arrondissement": "Rosemont - Petite-Patrie",
-      "statut": "Permanent",
-      "lat": 45.5505663519892,
-      "lng": -73.5549551557043
-    },
-    {
-      "id": "feu-1591",
-      "intersection": "Acadie / Arthur-Lismer",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5353247957248,
-      "lng": -73.6686189412514
-    },
-    {
-      "id": "feu-1603",
-      "intersection": "Acadie / Place de l'Acadie",
-      "arrondissement": "Ahuntsic - Cartierville",
-      "statut": "Permanent",
-      "lat": 45.5337466314256,
-      "lng": -73.679019009084
-    },
-    {
-      "id": "feu-1618",
-      "intersection": "Charon / Wellington",
-      "arrondissement": "Sud-Ouest",
-      "statut": "Permanent",
-      "lat": 45.4792410903739,
-      "lng": -73.5588048748454
-    },
-    {
-      "id": "feu-1640",
-      "intersection": "Jean-Talon / 4290 Est (Métro)",
-      "arrondissement": "Saint-Léonard",
-      "statut": "Permanent",
-      "lat": 45.567950326659,
-      "lng": -73.5900833122248
-    },
-    {
-      "id": "feu-1647",
-      "intersection": "Amos / Pie-IX",
-      "arrondissement": "Montréal-Nord",
-      "statut": "Permanent",
-      "lat": 45.5943529517855,
-      "lng": -73.6409999349275
-    },
-    {
-      "id": "feu-1650",
-      "intersection": "Jean-Talon / 6800 Est (Bureau en Gros)",
-      "arrondissement": "Saint-Léonard",
-      "statut": "Permanent",
-      "lat": 45.594732674198,
-      "lng": -73.5726993910581
     },
     {
       "id": "feu-2151",
@@ -2211,68 +2083,252 @@
       "lng": -73.5610243370875
     },
     {
-      "id": "feu-9016",
-      "intersection": "Jean-Talon / Provencher",
-      "arrondissement": "Saint-Léonard",
+      "id": "feu-1523",
+      "intersection": "Monkland / Oxford",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
       "statut": "Permanent",
-      "lat": 45.5710860401764,
-      "lng": -73.5874492841538
+      "lat": 45.475076666479,
+      "lng": -73.6232769924951
     },
     {
-      "id": "feu-9028",
-      "intersection": "Galeries d'Anjou / Jean-Talon",
+      "id": "feu-1545",
+      "intersection": "Irwin / Trinitaires",
+      "arrondissement": "Sud-Ouest",
+      "statut": "Permanent",
+      "lat": 45.4471215174152,
+      "lng": -73.6044804493892
+    },
+    {
+      "id": "feu-1546",
+      "intersection": "Lacroix / Trinitaires",
+      "arrondissement": "Sud-Ouest",
+      "statut": "Permanent",
+      "lat": 45.4465583303954,
+      "lng": -73.6013608265226
+    },
+    {
+      "id": "feu-1547",
+      "intersection": "Decelles / Swail",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Permanent",
+      "lat": 45.4971326993135,
+      "lng": -73.6185205835321
+    },
+    {
+      "id": "feu-1557",
+      "intersection": "Parc / Rachel face monument",
+      "arrondissement": "Plateau Mont-Royal",
+      "statut": "Permanent",
+      "lat": 45.5146974989376,
+      "lng": -73.5848266665295
+    },
+    {
+      "id": "feu-1569",
+      "intersection": "André-Laurendeau / Rachel",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5428413196715,
+      "lng": -73.5617419366262
+    },
+    {
+      "id": "feu-1570",
+      "intersection": "Sherbrooke / Valois",
+      "arrondissement": "Rosemont - Petite-Patrie",
+      "statut": "Permanent",
+      "lat": 45.5505663519892,
+      "lng": -73.5549551557043
+    },
+    {
+      "id": "feu-1591",
+      "intersection": "Acadie / Arthur-Lismer",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5353247957248,
+      "lng": -73.6686189412514
+    },
+    {
+      "id": "feu-1603",
+      "intersection": "Acadie / Place de l'Acadie",
+      "arrondissement": "Ahuntsic - Cartierville",
+      "statut": "Permanent",
+      "lat": 45.5337466314256,
+      "lng": -73.679019009084
+    },
+    {
+      "id": "feu-1618",
+      "intersection": "Charon / Wellington",
+      "arrondissement": "Sud-Ouest",
+      "statut": "Permanent",
+      "lat": 45.4792410903739,
+      "lng": -73.5588048748454
+    },
+    {
+      "id": "feu-1640",
+      "intersection": "Jean-Talon / 4290 Est (Métro)",
+      "arrondissement": "Saint-Léonard",
+      "statut": "Permanent",
+      "lat": 45.567950326659,
+      "lng": -73.5900833122248
+    },
+    {
+      "id": "feu-1647",
+      "intersection": "Amos / Pie-IX",
+      "arrondissement": "Montréal-Nord",
+      "statut": "Permanent",
+      "lat": 45.5943529517855,
+      "lng": -73.6409999349275
+    },
+    {
+      "id": "feu-1650",
+      "intersection": "Jean-Talon / 6800 Est (Bureau en Gros)",
+      "arrondissement": "Saint-Léonard",
+      "statut": "Permanent",
+      "lat": 45.594732674198,
+      "lng": -73.5726993910581
+    },
+    {
+      "id": "feu-1685",
+      "intersection": "Côte-des-Neiges / Côte-Sainte-Catherine",
+      "arrondissement": "Côte-des-Neiges - Notre-Dame-de-Grâce",
+      "statut": "Permanent",
+      "lat": 45.498649426452,
+      "lng": -73.6274591860584
+    },
+    {
+      "id": "feu-1696",
+      "intersection": "Beaver Hall / Belmont",
+      "arrondissement": "Ville-Marie",
+      "statut": "Permanent",
+      "lat": 45.5024020594708,
+      "lng": -73.5649609185695
+    },
+    {
+      "id": "feu-1706",
+      "intersection": "Christophe-Colomb / Mistral",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5491827344213,
+      "lng": -73.6270847624486
+    },
+    {
+      "id": "feu-1708",
+      "intersection": "Chabot / Crémazie Est",
+      "arrondissement": "Villeray - Saint-Michel - Parc-Extension",
+      "statut": "Permanent",
+      "lat": 45.5551410800202,
+      "lng": -73.6196173972867
+    },
+    {
+      "id": "feu-1710",
+      "intersection": "Gouin / 6750 Est",
+      "arrondissement": "Montréal-Nord",
+      "statut": "Permanent",
+      "lat": 45.6272239574085,
+      "lng": -73.6219191523394
+    },
+    {
+      "id": "feu-1730",
+      "intersection": "Galeries d'Anjou / Sortie Centre-d'achats / Halles",
       "arrondissement": "Anjou",
       "statut": "Permanent",
-      "lat": 45.5991548641162,
-      "lng": -73.5689286776904
+      "lat": 45.5980389132537,
+      "lng": -73.5657184208154
     },
     {
-      "id": "feu-9137",
-      "intersection": "Bombardier / Langelier",
+      "id": "feu-1739",
+      "intersection": "L-H-Lafontaine (dir.Nord) / Yves-Prévost",
+      "arrondissement": "Anjou",
+      "statut": "Permanent",
+      "lat": 45.5975489977234,
+      "lng": -73.5491745305559
+    },
+    {
+      "id": "feu-14226",
+      "intersection": "Église de l' / LaSalle",
+      "arrondissement": "Verdun",
+      "statut": "Permanent",
+      "lat": 45.4626283138966,
+      "lng": -73.5634722941855
+    },
+    {
+      "id": "feu-15079",
+      "intersection": "Guy-Bouchard / Newman",
+      "arrondissement": "LaSalle",
+      "statut": "Permanent",
+      "lat": 45.4459346286706,
+      "lng": -73.6119942053879
+    },
+    {
+      "id": "feu-15140",
+      "intersection": "Harry-Worth / Saint-Jean",
+      "arrondissement": "Pierrefonds - Roxboro",
+      "statut": "Permanent",
+      "lat": 45.4889517726954,
+      "lng": -73.8501363885115
+    },
+    {
+      "id": "feu-15202",
+      "intersection": "Henri-Duhamel / LaSalle",
+      "arrondissement": "Verdun",
+      "statut": "Permanent",
+      "lat": 45.4723088016836,
+      "lng": -73.5695142091774
+    },
+    {
+      "id": "feu-15205",
+      "intersection": "Henri-Duhamel / Verdun",
+      "arrondissement": "Verdun",
+      "statut": "Permanent",
+      "lat": 45.4722944454202,
+      "lng": -73.5705257972395
+    },
+    {
+      "id": "feu-15744",
+      "intersection": "Lacordaire / Paimpol",
       "arrondissement": "Saint-Léonard",
       "statut": "Permanent",
-      "lat": 45.5998351470722,
-      "lng": -73.5937774464023
+      "lat": 45.5817223145395,
+      "lng": -73.5858280101974
     },
     {
-      "id": "feu-9452",
-      "intersection": "Amiens d' / Pie-IX",
-      "arrondissement": "Montréal-Nord",
+      "id": "feu-15920",
+      "intersection": "LaSalle / Stephens",
+      "arrondissement": "Verdun",
       "statut": "Permanent",
-      "lat": 45.5891588509122,
-      "lng": -73.6355087735009
+      "lat": 45.4437638246158,
+      "lng": -73.576695676941
     },
     {
-      "id": "feu-9454",
-      "intersection": "Castille de / Pie-IX",
-      "arrondissement": "Montréal-Nord",
+      "id": "feu-16115",
+      "intersection": "Lise / Newman",
+      "arrondissement": "LaSalle",
       "statut": "Permanent",
-      "lat": 45.5909662447001,
-      "lng": -73.6374173885193
+      "lat": 45.4333480954531,
+      "lng": -73.6288000224181
     },
     {
-      "id": "feu-10100",
-      "intersection": "Place d'Accueil / Saint-Antoine",
+      "id": "feu-16776",
+      "intersection": "Ouellette / Saint-Jacques",
       "arrondissement": "Lachine",
       "statut": "Permanent",
-      "lat": 45.4397795948285,
-      "lng": -73.6903532076275
+      "lat": 45.4456345130946,
+      "lng": -73.6449680526907
     },
     {
-      "id": "feu-11283",
-      "intersection": "Bégin / Côte-Vertu",
-      "arrondissement": "Saint-Laurent",
+      "id": "feu-17249",
+      "intersection": "32 e Avenue / Saint-Antoine",
+      "arrondissement": "Lachine",
       "statut": "Permanent",
-      "lat": 45.4923469085372,
-      "lng": -73.7103120336346
+      "lat": 45.4397450131259,
+      "lng": -73.6923516391288
     },
     {
-      "id": "feu-11682",
-      "intersection": "Bombardier / Galeries d'Anjou",
-      "arrondissement": "Anjou",
+      "id": "feu-17650",
+      "intersection": "28 e Avenue / Victoria",
+      "arrondissement": "Lachine",
       "statut": "Permanent",
-      "lat": 45.606694308836,
-      "lng": -73.5864843853365
+      "lat": 45.4361516810401,
+      "lng": -73.6885476476793
     },
     {
       "id": "feu-5006",
@@ -2411,150 +2467,6 @@
       "lng": -73.6517416609827
     },
     {
-      "id": "feu-12651",
-      "intersection": "4 e Avenue / 5 e Avenue / Champlain",
-      "arrondissement": "Verdun",
-      "statut": "Permanent",
-      "lat": 45.457148009147,
-      "lng": -73.5796118936278
-    },
-    {
-      "id": "feu-13146",
-      "intersection": "Collège / Sainte-Croix",
-      "arrondissement": "Saint-Laurent",
-      "statut": "Permanent",
-      "lat": 45.5115529562045,
-      "lng": -73.6723871664054
-    },
-    {
-      "id": "feu-13284",
-      "intersection": "Côte-Vertu / Grimard",
-      "arrondissement": "Saint-Laurent",
-      "statut": "Permanent",
-      "lat": 45.527394191926,
-      "lng": -73.6697989215645
-    },
-    {
-      "id": "feu-13285",
-      "intersection": "Côte-Vertu / Hocquart",
-      "arrondissement": "Saint-Laurent",
-      "statut": "Permanent",
-      "lat": 45.5007936464254,
-      "lng": -73.6996588448013
-    },
-    {
-      "id": "feu-13291",
-      "intersection": "Côte-Vertu / Montpellier",
-      "arrondissement": "Saint-Laurent",
-      "statut": "Permanent",
-      "lat": 45.521042658042,
-      "lng": -73.6738854650603
-    },
-    {
-      "id": "feu-13332",
-      "intersection": "Couture / Lacordaire",
-      "arrondissement": "Saint-Léonard",
-      "statut": "Permanent",
-      "lat": 45.5965985384865,
-      "lng": -73.6087025445717
-    },
-    {
-      "id": "feu-13523",
-      "intersection": "David-Boyer / Dollard",
-      "arrondissement": "LaSalle",
-      "statut": "Permanent",
-      "lat": 45.4278790417013,
-      "lng": -73.6292332964447
-    },
-    {
-      "id": "feu-14226",
-      "intersection": "Église de l' / LaSalle",
-      "arrondissement": "Verdun",
-      "statut": "Permanent",
-      "lat": 45.4626283138966,
-      "lng": -73.5634722941855
-    },
-    {
-      "id": "feu-15079",
-      "intersection": "Guy-Bouchard / Newman",
-      "arrondissement": "LaSalle",
-      "statut": "Permanent",
-      "lat": 45.4459346286706,
-      "lng": -73.6119942053879
-    },
-    {
-      "id": "feu-15140",
-      "intersection": "Harry-Worth / Saint-Jean",
-      "arrondissement": "Pierrefonds - Roxboro",
-      "statut": "Permanent",
-      "lat": 45.4889517726954,
-      "lng": -73.8501363885115
-    },
-    {
-      "id": "feu-15202",
-      "intersection": "Henri-Duhamel / LaSalle",
-      "arrondissement": "Verdun",
-      "statut": "Permanent",
-      "lat": 45.4723088016836,
-      "lng": -73.5695142091774
-    },
-    {
-      "id": "feu-15205",
-      "intersection": "Henri-Duhamel / Verdun",
-      "arrondissement": "Verdun",
-      "statut": "Permanent",
-      "lat": 45.4722944454202,
-      "lng": -73.5705257972395
-    },
-    {
-      "id": "feu-15744",
-      "intersection": "Lacordaire / Paimpol",
-      "arrondissement": "Saint-Léonard",
-      "statut": "Permanent",
-      "lat": 45.5817223145395,
-      "lng": -73.5858280101974
-    },
-    {
-      "id": "feu-15920",
-      "intersection": "LaSalle / Stephens",
-      "arrondissement": "Verdun",
-      "statut": "Permanent",
-      "lat": 45.4437638246158,
-      "lng": -73.576695676941
-    },
-    {
-      "id": "feu-16115",
-      "intersection": "Lise / Newman",
-      "arrondissement": "LaSalle",
-      "statut": "Permanent",
-      "lat": 45.4333480954531,
-      "lng": -73.6288000224181
-    },
-    {
-      "id": "feu-16776",
-      "intersection": "Ouellette / Saint-Jacques",
-      "arrondissement": "Lachine",
-      "statut": "Permanent",
-      "lat": 45.4456345130946,
-      "lng": -73.6449680526907
-    },
-    {
-      "id": "feu-17249",
-      "intersection": "32 e Avenue / Saint-Antoine",
-      "arrondissement": "Lachine",
-      "statut": "Permanent",
-      "lat": 45.4397450131259,
-      "lng": -73.6923516391288
-    },
-    {
-      "id": "feu-17650",
-      "intersection": "28 e Avenue / Victoria",
-      "arrondissement": "Lachine",
-      "statut": "Permanent",
-      "lat": 45.4361516810401,
-      "lng": -73.6885476476793
-    },
-    {
       "id": "feu-8830",
       "intersection": "Henri-Bourassa / Saint-Michel",
       "arrondissement": "Montréal-Nord",
@@ -2625,6 +2537,126 @@
       "statut": "Permanent",
       "lat": 45.5776068796515,
       "lng": -73.5973010486554
+    },
+    {
+      "id": "feu-9016",
+      "intersection": "Jean-Talon / Provencher",
+      "arrondissement": "Saint-Léonard",
+      "statut": "Permanent",
+      "lat": 45.5710860401764,
+      "lng": -73.5874492841538
+    },
+    {
+      "id": "feu-9028",
+      "intersection": "Galeries d'Anjou / Jean-Talon",
+      "arrondissement": "Anjou",
+      "statut": "Permanent",
+      "lat": 45.5991548641162,
+      "lng": -73.5689286776904
+    },
+    {
+      "id": "feu-9137",
+      "intersection": "Bombardier / Langelier",
+      "arrondissement": "Saint-Léonard",
+      "statut": "Permanent",
+      "lat": 45.5998351470722,
+      "lng": -73.5937774464023
+    },
+    {
+      "id": "feu-9452",
+      "intersection": "Amiens d' / Pie-IX",
+      "arrondissement": "Montréal-Nord",
+      "statut": "Permanent",
+      "lat": 45.5891588509122,
+      "lng": -73.6355087735009
+    },
+    {
+      "id": "feu-9454",
+      "intersection": "Castille de / Pie-IX",
+      "arrondissement": "Montréal-Nord",
+      "statut": "Permanent",
+      "lat": 45.5909662447001,
+      "lng": -73.6374173885193
+    },
+    {
+      "id": "feu-10100",
+      "intersection": "Place d'Accueil / Saint-Antoine",
+      "arrondissement": "Lachine",
+      "statut": "Permanent",
+      "lat": 45.4397795948285,
+      "lng": -73.6903532076275
+    },
+    {
+      "id": "feu-11283",
+      "intersection": "Bégin / Côte-Vertu",
+      "arrondissement": "Saint-Laurent",
+      "statut": "Permanent",
+      "lat": 45.4923469085372,
+      "lng": -73.7103120336346
+    },
+    {
+      "id": "feu-11682",
+      "intersection": "Bombardier / Galeries d'Anjou",
+      "arrondissement": "Anjou",
+      "statut": "Permanent",
+      "lat": 45.606694308836,
+      "lng": -73.5864843853365
+    },
+    {
+      "id": "feu-12651",
+      "intersection": "4 e Avenue / 5 e Avenue / Champlain",
+      "arrondissement": "Verdun",
+      "statut": "Permanent",
+      "lat": 45.457148009147,
+      "lng": -73.5796118936278
+    },
+    {
+      "id": "feu-13146",
+      "intersection": "Collège / Sainte-Croix",
+      "arrondissement": "Saint-Laurent",
+      "statut": "Permanent",
+      "lat": 45.5115529562045,
+      "lng": -73.6723871664054
+    },
+    {
+      "id": "feu-13284",
+      "intersection": "Côte-Vertu / Grimard",
+      "arrondissement": "Saint-Laurent",
+      "statut": "Permanent",
+      "lat": 45.527394191926,
+      "lng": -73.6697989215645
+    },
+    {
+      "id": "feu-13285",
+      "intersection": "Côte-Vertu / Hocquart",
+      "arrondissement": "Saint-Laurent",
+      "statut": "Permanent",
+      "lat": 45.5007936464254,
+      "lng": -73.6996588448013
+    },
+    {
+      "id": "feu-13291",
+      "intersection": "Côte-Vertu / Montpellier",
+      "arrondissement": "Saint-Laurent",
+      "statut": "Permanent",
+      "lat": 45.521042658042,
+      "lng": -73.6738854650603
+    },
+    {
+      "id": "feu-13332",
+      "intersection": "Couture / Lacordaire",
+      "arrondissement": "Saint-Léonard",
+      "statut": "Permanent",
+      "lat": 45.5965985384865,
+      "lng": -73.6087025445717
+    },
+    {
+      "id": "feu-13523",
+      "intersection": "David-Boyer / Dollard",
+      "arrondissement": "LaSalle",
+      "statut": "Permanent",
+      "lat": 45.4278790417013,
+      "lng": -73.6292332964447
     },
     {
       "id": "feu-17910",

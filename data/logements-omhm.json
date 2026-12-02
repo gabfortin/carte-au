@@ -412,7 +412,7 @@
         "level": "accessible",
         "ascenseur": true,
         "unitesAdaptees": 10,
-        "totalLogements": 104,
+        "totalLogements": 105,
         "repartitionAdaptees": [
           "5 × 1 ch.",
           "5 × 2 ch."
@@ -1463,7 +1463,7 @@
         "level": "accessible",
         "ascenseur": true,
         "unitesAdaptees": 6,
-        "totalLogements": 55,
+        "totalLogements": 56,
         "repartitionAdaptees": [
           "6 × 1 ch."
         ],
@@ -1509,7 +1509,7 @@
         "level": "accessible",
         "ascenseur": true,
         "unitesAdaptees": 6,
-        "totalLogements": 89,
+        "totalLogements": 90,
         "repartitionAdaptees": [
           "6 × 1 ch."
         ],
