@@ -1,25 +1,4 @@
 #!/usr/bin/env python3
-"""
-Importe les places de stationnement et les débarcadères réservés aux
-personnes handicapées de Montréal, depuis deux sources ouvertes, et les
-écrit au format utilisé par l'app (data/places-handicapes.json) :
-
-- Agence de mobilité durable (AMD) : places tarifées réservées (Places.csv,
-  sGenre = HANDICAPÉ). Le fichier n'indique pas l'arrondissement : on le
-  détermine en testant chacune des places contre les limites officielles de
-  chacun des 19 arrondissements. Une place qui ne tombe dans aucun (ex :
-  dans une ville liée comme Westmount) est ignorée.
-- Ville de Montréal, "Signalisation (stationnement sur rue)" : panneaux
-  "réservé handicapés" et "débarcadère réservé handicapés", un point par
-  poteau, avec son arrondissement (NOM_ARROND). Un poteau à moins de
-  DEDUP_METRES d'une place de l'AMD désigne la même place : son panneau est
-  ajouté aux notes de la place de l'AMD.
-
-Les places saisies à la main restent dans data/stationnements.json et
-data/debarcaderes.json ; ce fichier-ci est régénéré à chaque import.
-
-Usage: python3 scripts/import_places_handicapes.py
-"""
 import csv
 import io
 import json
@@ -39,7 +18,6 @@ SIGNALISATION_URL = (
     "signalisation_stationnement.csv"
 )
 SIGNALISATION_DATASET_URL = "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
-# Version en latitude/longitude (la version "-nad83" est en coordonnées projetées).
 LIMITES_URL = (
     "https://donnees.montreal.ca/fr/dataset/9797a946-9da8-41ec-8815-f6b276dec7e9/"
     "resource/e18bfd07-edc8-4ce8-8a5a-3b617662a794/download/"
@@ -48,14 +26,10 @@ LIMITES_URL = (
 DEDUP_METRES = 15
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "places-handicapes.json"
 
-# Panneaux qui mentionnent les personnes handicapées sans réserver de place
-# (ex. "PASSAGE D'HANDICAPES", "\P EXCEPTE HANDICAPES 10h-16h").
 EXCLUDED_TERMS = ("EXCEPT", "PASSAGE", "PRE-SIGNAL")
 
 
 def open_url(url: str):
-    # Le portail donnees.montreal.ca refuse les requêtes sans User-Agent de
-    # navigateur (redirige vers une URL signée Google Cloud Storage).
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     return urllib.request.urlopen(req)
 
@@ -66,8 +40,6 @@ def fetch_csv(url: str, encoding: str):
 
 
 def fetch_arrondissement_polygons():
-    """{slug: polygones} pour chacun des 19 arrondissements (les villes liées,
-    ex : Westmount, Mont-Royal, sont exclues : TYPE != "Arrondissement")."""
     with open_url(LIMITES_URL) as resp:
         geojson = json.load(resp)
     polygons = {}
@@ -119,8 +91,6 @@ def amd_places(arrondissement_polygons):
         if not arrondissement:
             continue
         hors_rue = row["sLocalisation"] == "H"
-        # nTarifHoraire est vide pour certains types d'exploitation (ex : "Parcojour
-        # Payez-Partez"), où le tarif n'est pas un taux horaire fixe.
         if row["nTarifHoraire"]:
             tarif_note = f"Place tarifée : {int(row['nTarifHoraire']) / 100:.2f}".replace(".", ",") + " $/h."
         else:
@@ -130,7 +100,6 @@ def amd_places(arrondissement_polygons):
                 "id": f"amd-{row['sNoPlace']}",
                 "description": "Stationnement réservé aux personnes handicapées",
                 "type": "hors-rue" if hors_rue else "sur-rue",
-                # sNomRue est le nom seul, sans générique (ex. "Parc", "Mont-Royal").
                 "address": f"Terrain {row['sNomRue']}, Montréal" if hors_rue else f"{row['sNomRue']}, Montréal",
                 "lat": lat,
                 "lng": lng,
@@ -150,7 +119,6 @@ def kind_of(description: str):
 
 
 def sign_text(description: str) -> str:
-    # "\P" désigne le pictogramme P (stationnement) sur le panneau.
     return " ".join(description.replace("\\P", "P").split())
 
 

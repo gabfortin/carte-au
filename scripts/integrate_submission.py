@@ -1,22 +1,4 @@
 #!/usr/bin/env python3
-"""
-Intègre une soumission publique créée via un des gabarits d'issue GitHub
-(« Ajouter un commerce accessible », « Ajouter un bâtiment municipal
-accessible », « Ajouter un débarcadère accessible », « Ajouter un
-stationnement accessible (gratuit) », ou « Mettre à jour un item
-existant »). La catégorie et l'action (ajout ou mise à jour) sont
-déterminées à partir des labels appliqués à l'issue par le gabarit.
-
-Appelé par le workflow .github/workflows/integrer-soumission.yml quand le
-label d'approbation `pret-a-publier` est ajouté sur une issue. Pas destiné
-à un usage manuel.
-
-Variables d'environnement attendues :
-  ISSUE_BODY    corps markdown de l'issue (rendu des réponses au gabarit)
-  ISSUE_NUMBER  numéro de l'issue
-  ISSUE_LABELS  labels de l'issue, séparés par des virgules
-  ERROR_FILE    chemin où écrire un message d'erreur lisible en cas d'échec
-"""
 import datetime
 import json
 import os
@@ -42,10 +24,8 @@ CATEGORY_META = {
     "gains-ccu": {"file": "data/gains-ccu.json", "key": "gains"},
 }
 
-# Catégories dont l'item est identifié par son champ "name" (plutôt que "description").
 CATEGORIES_PAR_NOM = {"commerces", "batiments-municipaux", "toilettes", "terrasses", "sentiers-deneiges"}
 
-# Catégories dont les notes libres sont sous accessibility.notes (plutôt qu'au niveau racine).
 CATEGORIES_NOTES_SOUS_ACCESSIBILITY = {"commerces", "batiments-municipaux", "toilettes", "terrasses"}
 
 CATEGORY_TITLE = {
@@ -67,7 +47,6 @@ LABEL_PAR_CATEGORIE_DROPDOWN = {
     "Débarcadères": "debarcaderes",
     "Stationnements gratuits": "stationnements",
     "Toilettes": "toilettes",
-    # Anciens libellés du formulaire, pour les issues ouvertes avant novembre 2026
     "Stationnement accessible (gratuit)": "stationnements",
     "Toilettes accessibles": "toilettes",
     "Gains CCU": "gains-ccu",
@@ -125,7 +104,6 @@ def aujourdhui():
 
 
 def parse_issue_body(body):
-    """Découpe le corps markdown d'une issue-form en {libellé: valeur}."""
     sections = re.split(r'(?m)^### (.+)$', body)
     valeurs = {}
     for i in range(1, len(sections), 2):
@@ -143,9 +121,6 @@ def valeur_ou_vide(valeurs, champ):
 
 
 def url_https_ou_vide(valeurs, champ):
-    """Lien soumis par le public : uniquement une adresse https:// complète, sans
-    espace ni guillemet (sinon l'intégration échoue avec un message clair). Le site
-    échappe aussi les liens à l'affichage (safeUrl() dans js/app.js) : double garde."""
     v = valeur_ou_vide(valeurs, champ)
     if v and not re.fullmatch(r'https://[^\s"\'<>]+', v):
         fail(f"« {champ} » doit être une adresse web complète qui commence par https:// (reçu : {v[:80]}).")
@@ -179,8 +154,6 @@ IMG_PATTERN = re.compile(
 
 
 def extraire_images(texte):
-    """Retourne une liste de (description, url) dans l'ordre d'apparition,
-    à partir des images glissées-déposées (markdown) ou collées (HTML)."""
     images = []
     for m in IMG_PATTERN.finditer(texte or ""):
         if m.group(2):
@@ -636,8 +609,6 @@ def ajouter_terrasse(valeurs, issue_number):
 
 
 def parser_trace(texte):
-    """Convertit le texte du champ « Tracé du sentier » (une paire
-    latitude,longitude par ligne) en liste de [lat, lng]."""
     points = []
     for i, ligne in enumerate(texte.splitlines(), start=1):
         ligne = ligne.strip()
@@ -813,9 +784,6 @@ def mettre_a_jour(valeurs, issue_number):
     nouvelle_description = valeur_ou_vide(valeurs, "Description à ajouter ou remplacer (optionnel)")
     if nouvelle_description:
         if categorie == "batiments-municipaux":
-            # Les notes d'un bâtiment sont scindées en ascenseur/équipements/autre (voir
-            # ajouter_batiment) : une mise à jour s'ajoute à "autre" plutôt que d'écraser
-            # ce découpage.
             item.setdefault("accessibility", {}).setdefault("autre", []).append(nouvelle_description)
         elif categorie in CATEGORIES_NOTES_SOUS_ACCESSIBILITY:
             item.setdefault("accessibility", {})["notes"] = nouvelle_description

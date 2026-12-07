@@ -1,21 +1,9 @@
 name: Mise à jour mensuelle des données
 
-# Relance chaque mois les scripts d'import des données ouvertes (voir README,
-# section « Mise à jour automatique ») et publie les fichiers qui ont changé.
-# Chaque source est importée et validée séparément : une source en panne ne
-# bloque pas les autres, mais fait échouer le workflow à la fin, après la
-# publication des autres.
-#
-# Chaque exécution ouvre une issue « Mise à jour des données — AAAA-MM-JJ »
-# (résultat par source + rappel de mettre à jour le CSV Spectrum à la main) :
-# GitHub l'envoie par courriel aux personnes qui suivent le dépôt.
-
 on:
   schedule:
-    # Le 1er du mois à 12:00 UTC = 7 h à Montréal en hiver, 8 h en été
-    # (le cron GitHub est toujours en UTC, il ne suit pas l'heure avancée)
     - cron: '0 12 1 * *'
-  workflow_dispatch: {}          # bouton « Run workflow » pour lancer à la main
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -30,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      PYTHONDONTWRITEBYTECODE: "1"   # pas de fichiers __pycache__ sur le runner
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@v4
 
@@ -43,7 +31,6 @@ jobs:
         run: |
           set -u
           failed=""
-          # Tableau des résultats, repris dans le résumé de l'exécution et dans l'issue
           RAPPORT="$RUNNER_TEMP/rapport.md"
           {
             echo "| Source | Fichier | Résultat |"
@@ -58,7 +45,6 @@ jobs:
               echo "| $label | \`$file\` | ✅ ${compte//$'\n'/<br>} |" >> "$RAPPORT"
             else
               echo "::error::$label : import ou validation en échec, données précédentes conservées"
-              # Remettre le fichier publié ; un fichier jamais commité est supprimé.
               git checkout -- "$file" 2>/dev/null || rm -f "$file"
               echo "| $label | \`$file\` | ❌ échec, données précédentes conservées (voir le journal) |" >> "$RAPPORT"
               failed="$failed $label;"
@@ -85,7 +71,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Aucun changement."
           else
-            # Date affichée dans la fenêtre « À propos » de la carte
             python3 scripts/date_donnees.py
             git add data/meta.json
             git commit -m "data: mise à jour mensuelle ($(date -u +%Y-%m-%d))"

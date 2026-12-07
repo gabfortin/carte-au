@@ -1,19 +1,4 @@
 #!/usr/bin/env python3
-"""
-Importe, depuis le répertoire des habitations de l'Office municipal
-d'habitation de Montréal (OMHM), les immeubles de Montréal qui comptent des
-unités adaptées, et les écrit au format utilisé par l'app
-(data/logements-omhm.json).
-
-Les fiches de l'OMHM n'ont pas de coordonnées : on les prend dans le jeu de
-données ouvertes de la Ville "Logements hors marché", par nom de projet (ce
-jeu donne aussi l'arrondissement de chaque projet).
-
-Les logements saisis à la main restent dans data/logements.json ; ce
-fichier-ci est régénéré à chaque import.
-
-Usage: python3 scripts/import_logements_omhm.py
-"""
 import csv
 import html
 import io
@@ -38,7 +23,6 @@ OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "logements-omhm.
 
 
 def fetch_text(url: str) -> str:
-    # donnees.montreal.ca refuse les requêtes sans User-Agent de navigateur.
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req) as resp:
         return resp.read().decode("utf-8")
@@ -58,7 +42,6 @@ def field_block(page: str, name: str) -> str:
 
 
 def field_items(page: str, name: str):
-    # Une fiche regroupe parfois plusieurs adresses séparées par des <br>.
     items = re.findall(r'<div class="field__item">(.*?)</div>', field_block(page, name), re.S)
     return [strip_tags(part) for item in items for part in re.split(r"<br\s*/?>", item) if strip_tags(part)]
 
@@ -98,19 +81,15 @@ def hors_marche_rows():
 
 
 def locate(building: dict, rows):
-    # "Habitations Drolet A et B" correspond au projet "Drolet A et B".
     project = normalize(re.sub(r"^Habitations\s+", "", building["name"]))
     candidates = [r for r in rows if normalize(r["nomprojet"]) == project]
     if not candidates:
         return None
-    # Les unités adaptées sont presque toujours dans la tour avec ascenseurs :
-    # on vise cette adresse si la fiche la donne, sinon la première adresse.
     target = normalize(building["elevators"] or " ".join(building["addresses"]))
     return next((r for r in candidates if normalize(r["nomrue"]) in target), candidates[0])
 
 
 def unit_label(unit: str) -> str:
-    # "7 x 1cc, unités adaptées" -> "7 × 1 ch."
     return re.sub(r"(\d+)cc", r"\1 ch.", unit.split(",")[0]).replace(" x ", " × ")
 
 
@@ -127,8 +106,6 @@ def convert(buildings, rows) -> dict:
         if not arrondissement:
             print(f"Arrondissement introuvable ou hors Montréal, ignoré : {b['name']}")
             continue
-        # Le nombre d'unités adaptées est un champ à part (mis en évidence dans le
-        # popup), plus une phrase des notes.
         notes = [
             f"Clientèle : {', '.join(b['clientele']).capitalize()}.",
         ]

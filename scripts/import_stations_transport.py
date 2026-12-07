@@ -1,31 +1,4 @@
 #!/usr/bin/env python3
-"""
-Importe les stations de métro (STM) et du REM accessibles en fauteuil roulant,
-depuis les GTFS officiels, et les écrit au format utilisé par l'app
-(data/stations-transport.json).
-
-Sources :
-- STM : https://www.stm.info/sites/default/files/gtfs/gtfs_stm.zip
-- REM : GTFS publié sur le catalogue de l'ARTM, jeu « Offres de service
-  planifié du Réseau express métropolitain » (licence CC BY 4.0).
-
-Les données sont reprises telles que publiées (voir REDACTION / « manipuler
-le moins possible ») :
-- une station est retenue si sa station mère (location_type=1) a
-  wheelchair_boarding=1 ; toutes les villes sont gardées (ex : Brossard,
-  Deux-Montagnes, Laval), avec un arrondissement seulement si la station est
-  dans un des 19 arrondissements de Montréal ;
-- nom : celui des quais (location_type=0), en casse normale (« Station
-  Berri-UQAM »), plutôt que celui de la station mère, en majuscules chez la
-  STM (« STATION BERRI-UQAM ») ;
-- lignes : déduites de stop_times (lignes qui s'arrêtent à un quai de la
-  station), avec l'accessibilité du quai de chaque ligne (wheelchair_boarding
-  du quai) ;
-- accès : noms des entrées (location_type=2) marquées accessibles, tels quels ;
-- lien : stop_url des quais (fiche de la station), quand le GTFS en donne un.
-
-Usage : python3 scripts/import_stations_transport.py
-"""
 import csv
 import io
 import json
@@ -45,7 +18,6 @@ REM_DATASET_URL = f"https://donnees.artm.quebec/catalogue/dataset/{REM_PACKAGE}"
 USER_AGENT = "Montreal Accessible (https://montrealaccessible.ca)"
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "stations-transport.json"
 
-# route_type GTFS : 0 = tramway / métro léger (REM), 1 = métro
 RAIL_ROUTE_TYPES = {"0", "1"}
 
 
@@ -71,7 +43,6 @@ def gtfs_stations(zip_bytes: bytes, reseau: str, arrondissement_polygons):
     trips = {t["trip_id"]: t["route_id"] for t in rows("trips.txt") if t["route_id"] in routes}
     stops = {s["stop_id"]: s for s in rows("stops.txt")}
 
-    # Lignes qui s'arrêtent à chaque quai
     routes_by_platform = {}
     for st in rows("stop_times.txt"):
         route_id = trips.get(st["trip_id"])
@@ -90,7 +61,7 @@ def gtfs_stations(zip_bytes: bytes, reseau: str, arrondissement_polygons):
         kids = children.get(parent["stop_id"], [])
         platforms = [k for k in kids if k["location_type"] in ("", "0") and k["stop_id"] in routes_by_platform]
         if not platforms:
-            continue  # station mère sans service ferroviaire dans ce GTFS
+            continue
         lignes = {}
         for p in platforms:
             for route_id in routes_by_platform[p["stop_id"]]:
@@ -122,11 +93,6 @@ def gtfs_stations(zip_bytes: bytes, reseau: str, arrondissement_polygons):
 
 
 def add_metro_non_accessible(rem, metro):
-    """Station du REM qui porte exactement le même nom qu'une station de métro
-    non accessible (ex : Édouard-Montpetit) : ajoute à son popup les lignes de
-    métro, avec l'accessibilité de leur quai telle que publiée par la STM, et le
-    lien vers la fiche STM. Les stations de métro accessibles (ex : McGill) ont
-    déjà leur propre marqueur."""
     by_name = {}
     for m in metro:
         by_name.setdefault(m["name"], []).append(m)

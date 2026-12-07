@@ -1,17 +1,4 @@
 #!/usr/bin/env python3
-"""
-Vérifie les fichiers de données régénérés par les scripts d'import avant que
-le robot mensuel (.github/workflows/mise-a-jour-donnees.yml) les publie.
-
-Pour chaque fichier : le JSON se lit, chaque liste attendue est non vide, et
-elle n'a pas perdu plus de la moitié de ses éléments par rapport à la version
-commitée (HEAD). Une source qui renvoie une réponse tronquée ou vide ne doit
-pas effacer les données de la carte.
-
-Usage : python3 scripts/valider_donnees.py [fichier.json ...]
-        (sans argument : tous les fichiers ci-dessous)
-Code de sortie 1 si un fichier échoue.
-"""
 import json
 import subprocess
 import sys
@@ -19,7 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# fichier → listes à contrôler (None : les clés de premier niveau elles-mêmes)
 CHECKS = {
     "data/arrondissements.json": [None],
     "data/feux-sonores.json": ["feuxSonores"],
@@ -27,8 +13,6 @@ CHECKS = {
     "data/places-handicapes.json": ["stationnements", "debarcaderes"],
     "data/stations-transport.json": ["stations"],
 }
-# En dessous de ce nombre d'éléments, une baisse de moitié peut être réelle
-# (ex : 5 débarcadères) : on vérifie seulement que la liste n'est pas vide.
 MIN_POUR_COMPARER = 20
 
 
@@ -41,7 +25,7 @@ def previous(path):
         out = subprocess.run(["git", "show", f"HEAD:{path}"], cwd=ROOT, capture_output=True, check=True)
         return json.loads(out.stdout)
     except (subprocess.CalledProcessError, json.JSONDecodeError):
-        return None  # fichier nouveau : rien à comparer
+        return None
 
 
 def main(paths):

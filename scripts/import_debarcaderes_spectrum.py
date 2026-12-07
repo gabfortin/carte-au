@@ -50,24 +50,17 @@ SIGNALISATION_DATASET_URL = "https://donnees.montreal.ca/dataset/stationnement-s
 ARRONDISSEMENT_PAR_DEFAUT = "Le Plateau-Mont-Royal"
 OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "debarcaderes.json"
 
-# Catégories de l'export Spectrum reconnues par ce script, et la description à
-# écrire dans data/debarcaderes.json pour chacune. Étendre ce dict (et la
-# logique plus bas, si une catégorie ne vise pas un débarcadère) pour couvrir
-# une nouvelle catégorie rencontrée dans un export.
 CATEGORIES_CONNUES = {
     "zone de débarcadère mobilité réduite": "Débarcadère réservé aux personnes à mobilité réduite",
 }
 
 
 def open_url(url: str):
-    # Le portail donnees.montreal.ca refuse les requêtes sans User-Agent de
-    # navigateur (redirige vers une URL signée Google Cloud Storage).
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     return urllib.request.urlopen(req)
 
 
 def lire_export_spectrum(chemin: Path):
-    """Lit un export CSV de Spectrum (';' , encodage variable selon l'export)."""
     donnees = chemin.read_bytes()
     for encodage in ("utf-8-sig", "cp1252"):
         try:
@@ -81,7 +74,6 @@ def lire_export_spectrum(chemin: Path):
 
 
 def poteaux_par_id(arrondissement: str):
-    """{POTEAU_ID_POT: (lat, lng)} pour tous les poteaux de l'arrondissement."""
     with open_url(SIGNALISATION_URL) as resp:
         lignes = csv.DictReader(io.TextIOWrapper(resp, encoding="utf-8"), delimiter=",")
         poteaux = {}

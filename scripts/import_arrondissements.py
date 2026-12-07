@@ -1,19 +1,4 @@
 #!/usr/bin/env python3
-"""
-Calcule le rectangle englobant (et le centre) de chacun des 19 arrondissements
-de Montréal, à partir du jeu de données ouvertes « Limites administratives de
-l'agglomération de Montréal » (WGS 84), et l'écrit dans data/arrondissements.json.
-
-Utilisé par js/app.js pour cadrer la carte sur l'arrondissement choisi dans le
-filtre (ou passé dans l'URL : ?arrondissement=<slug>). On ne garde que les
-rectangles (≈ 2 Ko) plutôt que les contours complets, pour ne pas alourdir la
-page.
-
-Source : https://donnees.montreal.ca/dataset/limites-administratives-agglomeration
-
-Usage : python3 scripts/import_arrondissements.py
-À relancer seulement si les limites des arrondissements changent.
-"""
 import json
 import urllib.request
 from pathlib import Path
@@ -29,14 +14,12 @@ OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "arrondissements
 
 
 def fetch_geojson(url):
-    # Le portail refuse les requêtes sans User-Agent de navigateur.
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req) as resp:
         return json.load(resp)
 
 
 def iter_points(geometry):
-    """Tous les sommets (lng, lat) d'un Polygon ou MultiPolygon."""
     coords = geometry["coordinates"]
     polygons = coords if geometry["type"] == "MultiPolygon" else [coords]
     for polygon in polygons:
@@ -50,7 +33,6 @@ def main():
     bounds = {}
     for feature in geojson["features"]:
         props = feature["properties"]
-        # Seuls les arrondissements (pas les villes liées) ont un slug.
         slug = slug_arrondissement(props.get("NOM"))
         if not slug:
             continue
@@ -68,7 +50,6 @@ def main():
         b = bounds[slug]
         out[slug] = {
             "nom": b["nom"],
-            # Format Leaflet : [[sud, ouest], [nord, est]]
             "bounds": [[round(b["s"], 5), round(b["w"], 5)], [round(b["n"], 5), round(b["e"], 5)]],
             "centre": [round((b["s"] + b["n"]) / 2, 5), round((b["w"] + b["e"]) / 2, 5)],
         }

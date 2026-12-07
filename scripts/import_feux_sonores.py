@@ -1,13 +1,4 @@
 #!/usr/bin/env python3
-"""
-Importe le jeu de données ouvertes de Montréal "Feux de circulation -
-Signaux sonores" et le convertit au format utilisé par
-l'app (data/feux-sonores.json).
-
-Source: https://donnees.montreal.ca/dataset/feux-malvoyants
-
-Usage: python3 scripts/import_feux_sonores.py
-"""
 import json
 import urllib.request
 from pathlib import Path
@@ -21,8 +12,6 @@ OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "feux-sonores.js
 
 
 def fetch_geojson(url: str) -> dict:
-    # Le portail donnees.montreal.ca refuse les requêtes sans User-Agent de
-    # navigateur (redirige vers une URL signée Google Cloud Storage).
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req) as resp:
         return json.load(resp)

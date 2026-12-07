@@ -1,43 +1,4 @@
 #!/usr/bin/env python3
-"""
-Importe la liste des projets immobiliers autorisés par le conseil
-d'arrondissement du Plateau-Mont-Royal (projets dérogatoires) qui prévoient
-des logements adaptables, et l'écrit au format de la couche « Gains CCU »
-(data/gains-ccu-logements-adaptables.json, type "logements-adaptables").
-
-Fichier distinct de data/gains-ccu.json, que remplissent les contributions
-du public (scripts/integrate_submission.py) : relancer ce script ne touche
-jamais à ces contributions.
-
-Source : un classeur Excel tenu à la main à partir des ordres du jour et des
-procès-verbaux du conseil d'arrondissement (une ligne par projet : adresse,
-nombre de logements adaptables, note, numéro du dossier décisionnel GDD, lien
-vers l'ordre du jour de la séance). Le classeur reste dans sources/ (non
-publié) ; seuls les champs ci-dessous sont publiés.
-
-Fidélité à la source :
-- Le nombre de logements, la note et le numéro GDD sont repris tels quels.
-  Une cellule vide reste vide (pas de calcul à partir d'un pourcentage).
-- L'adresse affichée est celle du classeur, avec les seules corrections de
-  ADRESSE_CORRECTIONS (trait d'union perdu au copier-coller du PDF, mot
-  tronqué). L'adresse d'origine est gardée dans "adresseSource".
-- La date de la séance est lue dans le nom du fichier de l'ordre du jour
-  (…_ORDI_AAAA-MM-JJ_…).
-
-Position : adresse cherchée dans le jeu de données ouvertes de la Ville
-« Adresse ponctuelle » (CC BY 4.0) : même rue, même orientation (Est/Ouest) et
-numéro civique compris dans la plage d'une adresse, dans les limites du
-Plateau-Mont-Royal. Pour une adresse à plusieurs numéros ou bâtiments, on
-cherche le premier (GEOCODE_REQUETES). Si le numéro n'existe pas dans le jeu
-(lot vacant, bâtiment à construire), on prend le numéro existant le plus
-proche du même côté de la rue, à 20 numéros au plus, et la fiche est marquée
-"positionApproximative". Une adresse introuvable fait échouer
-le script : ajouter alors sa position dans POSITIONS_MANUELLES. Le jeu (36 Mo)
-est téléchargé dans sources/ (non publié) s'il n'y est pas déjà.
-
-Usage :
-    python3 scripts/import_logements_adaptables.py [sources/fichier.xlsx]
-"""
 import json
 import re
 import sys
@@ -59,7 +20,6 @@ COLONNES = {
     "Lien GDD": "lien",
 }
 
-# Corrections d'adresse (affichage et géocodage). Clé : texte exact du classeur.
 ADRESSE_CORRECTIONS = {
     "SaintHubert": "Saint-Hubert",
     "SaintDenis": "Saint-Denis",
@@ -67,14 +27,11 @@ ADRESSE_CORRECTIONS = {
     "Marie-Anne Es": "Marie-Anne Est",
 }
 
-# Adresse cherchée quand le texte compte plusieurs bâtiments ou numéros : on
-# vise le premier. Clé : adresse corrigée.
 GEOCODE_REQUETES = {
     "3700, rue Berri et 3725, rue Saint-Denis": "3700, rue Berri",
     "61-63 et 69-75 Rachel Ouest": "61, rue Rachel Ouest",
 }
 
-# Positions saisies à la main, si l'adresse est introuvable. Clé : adresse corrigée.
 POSITIONS_MANUELLES = {}
 
 ADRESSES_URL = (
@@ -92,9 +49,6 @@ NS = {
 
 
 def lire_xlsx(path):
-    """Première feuille du classeur → liste de dicts (en-têtes de la ligne 1).
-    Bibliothèque standard seulement. Les liens hypertextes priment sur le texte
-    de la cellule (le texte affiché peut être raccourci)."""
     with zipfile.ZipFile(path) as z:
         partages = []
         if "xl/sharedStrings.xml" in z.namelist():
@@ -167,8 +121,6 @@ def norm(texte):
 
 
 def analyser_adresse(adresse):
-    """« 501-507, avenue Duluth Est » → (501, "avenue", "duluth", "E").
-    Le générique (rue, avenue…) est facultatif (ex. « 61 Rachel Ouest »)."""
     m = re.match(r"^(\d+)[\d\-–]*,?\s+(.*)$", adresse.strip())
     if not m:
         return None
@@ -177,7 +129,6 @@ def analyser_adresse(adresse):
     if reste and reste[-1] in ORIENTATIONS:
         orientation = ORIENTATIONS[reste.pop()]
     generique = reste.pop(0) if reste and reste[0] in GENERIQUES else None
-    # Le jeu de la Ville met « du », « de l' »… dans une colonne à part (LIEN).
     nom = " ".join(reste)
     nom = re.sub(r"^(?:de l'|d'|(?:du|de la|des|de)\s+)", "", nom)
     return numero, generique, nom, orientation
@@ -207,11 +158,6 @@ def charger_adresses():
 
 
 def geocoder(index, requete):
-    """Position de l'adresse : la plage la plus étroite qui contient le numéro,
-    du même côté de la rue (même parité). Si le numéro n'existe pas (ex. lot
-    vacant, bâtiment à construire), le numéro existant le plus proche du même
-    côté, à 20 numéros au plus : la position est alors marquée approximative.
-    Retourne (lat, lng, texte de l'adresse trouvée, approximative) ou None."""
     analyse = analyser_adresse(requete)
     if not analyse:
         return None
@@ -267,8 +213,6 @@ def main(argv):
             identifiant, i = f"{base}-{i}", i + 1
         ids.add(identifiant)
 
-        # Champs du format « Gains CCU » (README), plus logementsAdaptables, gdd,
-        # positionApproximative et adresseSource, propres à cet import.
         logement = {
             "id": identifiant,
             "description": "Logements adaptables",
