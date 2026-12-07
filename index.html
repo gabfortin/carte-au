@@ -57,12 +57,11 @@
   <script>window.goatcounter = {path: function(p) { return location.host + p }}</script>
   <script data-goatcounter="https://gabfortin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
   <link rel="stylesheet" href="fonts/polices.css">
-  <!-- Composant de carte commun (API de Leaflet dessinée par MapLibre, fond OpenFreeMap), hébergé dans le dépôt -->
   <link rel="stylesheet" href="vendor/carte/maplibre-gl.css" />
-  <link rel="stylesheet" href="vendor/carte/carte.css?v=9cd4843111" />
-  <link rel="stylesheet" href="css/style.css?v=cab77deba5" />
-  <link rel="stylesheet" href="css/chargement.css?v=fbc241999d" />
-  <link rel="stylesheet" href="css/chargement-pictos.css?v=e2879d4c55" />
+  <link rel="stylesheet" href="vendor/carte/carte.css?v=2ce9c01a71" />
+  <link rel="stylesheet" href="css/style.css?v=58c29cfeb8" />
+  <link rel="stylesheet" href="css/chargement.css?v=f5abe70903" />
+  <link rel="stylesheet" href="css/chargement-pictos.css?v=ed82ee8992" />
 </head>
 <body>
   <a class="skip-link" href="#map">Passer à la carte</a>
@@ -88,7 +87,6 @@
         <div class="brand-sub-mobile" aria-hidden="true"><span class="brand-party">Projet Montréal</span></div>
       </div>
     </div>
-
 
     <div class="header-spacer"></div>
 
@@ -118,15 +116,12 @@
       </select>
     </div>
 
-    <!-- Recherche de commerces retirée pour l'instant (Gabriel, 19 novembre 2026).
-         Le code reste en place (js/app.js) : enlever « hidden » pour la remettre. -->
     <div class="header-search" role="search" hidden>
       <label class="sr-only" for="search">Rechercher un commerce par nom, adresse ou catégorie</label>
       <input type="search" id="search" placeholder="Rechercher un commerce…" autocomplete="off" aria-controls="search-results" aria-describedby="search-status" />
       <ul class="search-results" id="search-results" aria-label="Résultats de la recherche" hidden></ul>
       <p class="sr-only" id="search-status" role="status"></p>
     </div>
-    <!-- Bouton « i » tout à droite, en dernier (MAP-DESIGN-SYSTEM.md, « Structure de la page ») -->
     <button type="button" class="about-btn" id="about-btn" aria-label="À propos de ce projet" aria-haspopup="dialog" aria-controls="about-overlay">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
         <circle cx="12" cy="7.6" r="1.4" fill="currentColor"/>
@@ -267,8 +262,8 @@
   </div>
 
   <script src="vendor/carte/maplibre-gl.js"></script>
-  <script src="vendor/carte/carte.js?v=9c713a6978"></script>
-  <script src="js/chargement.js?v=981da60f06"></script>
-  <script src="js/app.js?v=d82996345f"></script>
+  <script src="vendor/carte/carte.js?v=2fe5ce315b"></script>
+  <script src="js/chargement.js?v=c2230e4b4c"></script>
+  <script src="js/app.js?v=40c3de1faf"></script>
 </body>
 </html>

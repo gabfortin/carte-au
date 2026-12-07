@@ -5,7 +5,6 @@ const LEVEL_LABELS = {
   inconnu: "Inconnu",
 };
 
-// Pastille du niveau d'accessibilité, posée sur le coin des marqueurs de commerce.
 const LEVEL_COLORS = {
   accessible: "#2563eb",
   partiellement: "#f59e0b",
@@ -13,7 +12,6 @@ const LEVEL_COLORS = {
   inconnu: "#64748b",
 };
 
-// Pictogrammes blancs (trait) affichés dans les marqueurs et les pastilles des couches.
 function svgIcon(paths) {
   return `<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
 }
@@ -93,17 +91,8 @@ const GAIN_TYPE_LABELS = {
   autre: "Autre",
 };
 
-// Arrondissement par défaut d'un item, pour le filtre : les couches saisies à la main
-// couvrent Le Plateau-Mont-Royal. Une couche avec getArrondissement (logements,
-// stationnements payants, débarcadères, feux sonores, stations) lit plutôt le champ
-// de chaque item, fourni par les imports pour tout Montréal.
-// Voir itemArrondissement() et le filtre #arrondissement-filter.
 const DEFAULT_ARRONDISSEMENT = "le-plateau-mont-royal";
 
-// Correspondance entre la valeur brute du champ ARRONDISSEMENT du jeu « Feux sonores »
-// de la Ville et les options (slugs) du filtre. Si un import futur fait apparaître une
-// nouvelle valeur, l'ajouter ici (sinon ces items restent invisibles dès qu'un
-// arrondissement précis est choisi, mais continuent d'apparaître sous « Tous »).
 const FEUX_SONORES_ARRONDISSEMENT_SLUG = {
   "Plateau Mont-Royal": "le-plateau-mont-royal",
   "Côte-des-Neiges - Notre-Dame-de-Grâce": "cote-des-neiges-notre-dame-de-grace",
@@ -146,25 +135,18 @@ function boolLabel(value) {
 
 const NEW_TAB = `<span class="sr-only"> (s'ouvre dans un nouvel onglet)</span>`;
 
-// Sécurité : une partie des données vient de soumissions publiques (issues GitHub,
-// voir scripts/integrate_submission.py). Tout texte issu des données passe par
-// esc() avant d'être inséré dans le HTML des popups, et tout lien par safeUrl().
 function esc(value) {
   return String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 }
 
-// Liens web (http/https) et chemins relatifs du site (images) seulement :
-// jamais de « javascript: » ni de « data: ». Retourne "" si le lien est refusé.
 function safeUrl(url) {
   if (typeof url !== "string" || !url.trim()) return "";
   const u = url.trim();
   if (/^https?:\/\//i.test(u)) return esc(u);
-  if (!/^[a-z][a-z0-9+.-]*:/i.test(u) && !u.startsWith("//")) return esc(u); // chemin relatif
+  if (!/^[a-z][a-z0-9+.-]*:/i.test(u) && !u.startsWith("//")) return esc(u);
   return "";
 }
 
-// field() / bulletField() échappent leur contenu ; les variantes *Html() reçoivent
-// du HTML construit par le code (liens, pastilles), jamais un texte des données brut.
 function fieldHtml(label, html) {
   if (html === undefined || html === null || html === "") return "";
   return `<div class="popup-field"><span class="popup-field-label">${label}</span>${html}</div>`;
@@ -274,8 +256,6 @@ function terrassePopup(t) {
   `;
 }
 
-// Nombre mis en évidence en tête du popup (encadré avec le nombre en gros).
-// `adjectif` est le terme de la source, au singulier (« adapté », « adaptable »).
 function highlightHtml(n, adjectif, details) {
   if (!Number.isFinite(n) || n <= 0) return "";
   const s = n > 1 ? "s" : "";
@@ -290,8 +270,6 @@ function highlightHtml(n, adjectif, details) {
   `;
 }
 
-// Nombre de logements adaptés (OMHM : champs produits par
-// scripts/import_logements_omhm.py ; facultatifs dans data/logements.json).
 function adaptesHighlight(a) {
   const details = [
     Number.isFinite(a.totalLogements) ? `sur ${a.totalLogements} logements` : "",
@@ -300,7 +278,6 @@ function adaptesHighlight(a) {
   return highlightHtml(a.unitesAdaptees, "adapté", details);
 }
 
-// « 2024-12-02 » → « 2 décembre 2024 ». Toute autre forme (ex. « 2024-12 ») est rendue telle quelle.
 function dateLongue(iso) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(iso || "")) return iso || null;
   return new Date(`${iso}T12:00:00Z`).toLocaleDateString("fr-CA", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -416,9 +393,6 @@ function sentierPopup(s) {
   `;
 }
 
-// Gains saisis à la main (data/gains-ccu.json) ou importés des projets dérogatoires
-// (data/gains-ccu-logements-adaptables.json : logementsAdaptables, gdd et
-// positionApproximative en plus, voir scripts/import_logements_adaptables.py).
 function gainPopup(g) {
   const notes = g.notes ? esc(g.notes).replace(/\n/g, "<br>") : "";
   const position = g.positionApproximative ? "Approximative : numéro civique absent du registre des adresses de la Ville, marqueur placé au numéro voisin" : null;
@@ -438,8 +412,6 @@ function gainPopup(g) {
   `;
 }
 
-// Stations de métro et du REM : données GTFS reprises telles quelles
-// (voir scripts/import_stations_transport.py).
 const STATION_SOURCES = {
   Métro: { name: "STM", url: "https://www.stm.info/a-propos/documents-donnees/donnees-ouvertes" },
   REM: { name: "REM (données de l'ARTM)", url: "https://donnees.artm.quebec/catalogue/dataset/offres-de-service-planifie-du-reseau-express-metropolitain" },
@@ -452,8 +424,6 @@ function stationPopup(s) {
     return `${dot}${esc(l.nom)}${quai}`;
   });
   const fiche = fieldHtml("Fiche", linkHtml(s.url, `Fiche de la station (${s.reseau === "Métro" ? "STM" : "REM"})`));
-  // Station du REM qui partage son nom avec une station de métro non accessible
-  // (ex : Édouard-Montpetit) : lien vers la fiche STM de la station de métro.
   const ficheMetro = fieldHtml("Métro", linkHtml(s.ficheMetro, "Fiche de la station de métro (STM)"));
   return `
     <div class="popup-content">
@@ -486,8 +456,6 @@ function externalLink(url, text) {
 
 const ISSUE_URL = "https://github.com/gabfortin/carte-au/issues/new?template=";
 
-// Texte du panneau ⓘ de chaque catégorie : ce qu'elle montre, les données de
-// chaque fiche et d'où elles viennent. Garder à jour avec le README.
 const LAYER_INFO = {
   commerces: {
     about: "Commerces, cafés, restaurants, bars et lieux culturels dont l'accessibilité a été évaluée lors d'une visite sur place.",
@@ -647,7 +615,6 @@ const LAYER_CONFIG = [
     key: "logements",
     label: "Logements OMHM",
     group: "logement",
-    // Immeubles de l'OMHM avec unités adaptées + saisie manuelle (data/logements.json).
     files: ["data/logements.json", "data/logements-omhm.json"],
     defaultVisible: true,
     color: ["#4ade80", "#15803d"],
@@ -674,8 +641,6 @@ const LAYER_CONFIG = [
     defaultVisible: true,
     color: ["#2dd4bf", "#0f766e"],
     icon: ICONS.toilette,
-    // Les toilettes « non accessibles » restent dans data/toilettes.json (relevé complet)
-    // mais ne sont pas affichées sur la carte.
     getItems: (data) => (data.toilettes || []).filter((t) => t.accessibility?.level !== "non-accessible"),
     getBadge: (item) => LEVEL_COLORS[levelClass(item.accessibility?.level)],
     getPopup: toilettePopup,
@@ -695,9 +660,8 @@ const LAYER_CONFIG = [
     key: "stationnements",
     label: "Stationnements gratuits",
     group: "stationnement",
-    // Saisie manuelle uniquement.
     file: "data/stationnements.json",
-    defaultVisible: false, // décochée au départ : couche dense, la carte serait surchargée à l'ouverture
+    defaultVisible: false,
     color: ["#3b82f6", "#1e3a8a"],
     icon: ICONS.stationnement,
     size: 28,
@@ -708,9 +672,8 @@ const LAYER_CONFIG = [
     key: "stationnements-payants",
     label: "Stationnements payants",
     group: "stationnement",
-    // Places tarifées importées de l'Agence de mobilité durable.
     file: "data/places-handicapes.json",
-    defaultVisible: false, // décochée au départ : couche dense, la carte serait surchargée à l'ouverture
+    defaultVisible: false,
     color: ["#3b82f6", "#1e3a8a"],
     icon: ICONS.stationnementPayant,
     size: 28,
@@ -723,7 +686,7 @@ const LAYER_CONFIG = [
     label: "Débarcadères",
     group: "stationnement",
     files: ["data/debarcaderes.json", "data/places-handicapes.json"],
-    defaultVisible: false, // décochée au départ : couche dense, la carte serait surchargée à l'ouverture
+    defaultVisible: false,
     color: ["#3b82f6", "#1e3a8a"],
     getArrondissement: (item) => item.arrondissement || DEFAULT_ARRONDISSEMENT,
     icon: ICONS.debarcadere,
@@ -735,7 +698,7 @@ const LAYER_CONFIG = [
     key: "feux-sonores",
     label: "Feux sonores",
     file: "data/feux-sonores.json",
-    defaultVisible: false, // décochée au départ : couche dense, la carte serait surchargée à l'ouverture
+    defaultVisible: false,
     color: ["#f87171", "#b91c1c"],
     icon: ICONS.feu,
     getItems: (data) => data.feuxSonores || [],
@@ -747,7 +710,6 @@ const LAYER_CONFIG = [
     key: "stations-metro",
     label: "Métro",
     group: "stations",
-    // Import du GTFS de la STM : toutes les stations accessibles, y compris à Laval.
     file: "data/stations-transport.json",
     defaultVisible: true,
     color: ["#a5b4fc", "#4338ca"],
@@ -760,7 +722,6 @@ const LAYER_CONFIG = [
     key: "stations-rem",
     label: "REM",
     group: "stations",
-    // Import du GTFS du REM (ARTM) : toutes les stations, y compris hors de Montréal.
     file: "data/stations-transport.json",
     defaultVisible: true,
     color: ["#a5b4fc", "#4338ca"],
@@ -769,10 +730,6 @@ const LAYER_CONFIG = [
     getArrondissement: (item) => item.arrondissement || null,
     getPopup: stationPopup,
   },
-  // Gains CCU : un groupe, deux sous-couches réparties selon le type de gain.
-  // Logement = type « logements-adaptables » (dont tout l'import des projets
-  // dérogatoires, scripts/import_logements_adaptables.py) ; Commerce = tous les
-  // autres types (accès / rampe, stationnement, toilettes, autre).
   {
     key: "gains-ccu-logement",
     label: "Logements",
@@ -797,9 +754,6 @@ const LAYER_CONFIG = [
   },
 ];
 
-// Regroupe visuellement dans la sidebar certaines catégories de LAYER_CONFIG (celles
-// qui ont un champ "group" correspondant) sous un même en-tête, avec une case à
-// cocher qui bascule les sous-catégories ensemble. Voir buildLayerToggles().
 const LAYER_GROUPS = {
   commerce: {
     label: "Commerces",
@@ -828,14 +782,11 @@ const LAYER_GROUPS = {
   },
 };
 
-// Vue de départ (Plateau-Mont-Royal), utilisée aussi pour « Tous les arrondissements ».
 const DEFAULT_VIEW = { center: [45.5247742, -73.5855742], zoom: 14 };
 const map = L.map("map", { zoomControl: false, attributionControl: false }).setView(DEFAULT_VIEW.center, DEFAULT_VIEW.zoom);
 
 L.control.zoom({ position: "bottomright", zoomInTitle: "Zoom avant", zoomOutTitle: "Zoom arrière" }).addTo(map);
 L.control.attribution({ position: "bottomright" }).addTo(map);
-
-// Fond de carte : OpenFreeMap (Positron, ou Dark en mode sombre), posé par vendor/carte/carte.js
 
 const SAFE_MARGIN = 12;
 
@@ -843,8 +794,6 @@ function headerBottom() {
   return document.querySelector(".site-header").getBoundingClientRect().bottom;
 }
 
-// Zone de la carte réellement visible : sous l'en-tête flottant et, sur ordinateur,
-// à droite du panneau latéral quand il est ouvert.
 function visibleMapArea() {
   const sidebarRight = !isMobile() && isSidebarOpen() ? document.getElementById("sidebar").getBoundingClientRect().right : 0;
   return {
@@ -855,8 +804,6 @@ function visibleMapArea() {
   };
 }
 
-// Déplace la carte pour que la popup ouverte ne soit ni hors champ ni cachée sous
-// l'en-tête ou le panneau. Si elle est trop grande, on garde son haut et sa gauche visibles.
 function keepPopupInView(popup) {
   const rect = popup.getElement().getBoundingClientRect();
   const area = visibleMapArea();
@@ -869,8 +816,6 @@ function keepPopupInView(popup) {
   if (dx || dy) map.panBy([dx, dy]);
 }
 
-// Ouverte au clavier (ou depuis la recherche), la fiche reçoit le focus pour être lue par
-// les lecteurs d'écran; à la fermeture, le focus revient sur le marqueur.
 let focusPopupOnOpen = false;
 
 map.on("popupopen", (e) => {
@@ -912,16 +857,11 @@ function markerIcon(config, badgeColor, offset) {
       popupAnchor: [dx, -9 + dy],
     });
   }
-  // Goutte de 34px (comme Avant / Après) pivotée de -45° : la pointe se retrouve ~41px sous le coin haut.
-  // Les proportions (ancre, pointe) sont conservées au prorata pour les tailles réduites.
   const size = config.size || 34;
   const sizeClass = size !== 34 ? " pin-marker-sm" : "";
   const anchorX = size / 2;
   const anchorY = Math.round((size * 41) / 34);
   const popupY = -Math.round((size * 39) / 34);
-  // Décalage purement visuel (quelques px) quand un marqueur partage exactement les
-  // coordonnées d'un autre : la position géographique réelle (lat/lng) n'est jamais
-  // modifiée, seul le rendu de la goutte sur l'écran est déplacé. Voir computeMarkerOffsets().
   return L.divIcon({
     className: "",
     html: `<div class="pin-marker${sizeClass}" style="width:${size}px;height:${size}px"><div class="pin" style="${style}">${config.icon}</div>${badge}</div>`,
@@ -931,11 +871,6 @@ function markerIcon(config, badgeColor, offset) {
   });
 }
 
-// Quand deux lieux de couches différentes partagent exactement les mêmes coordonnées
-// (ex : la toilette d'un bâtiment municipal, à la même adresse que le bâtiment), leurs
-// gouttes se superposent pile l'une sur l'autre. On les éloigne visuellement de
-// quelques pixels en éventail autour du point réel, sans jamais toucher au lat/lng
-// stocké : calculé une fois que toutes les couches sont chargées (voir plus bas).
 let markerOffsets = new Map();
 const MARKER_OFFSET_RADIUS = 9;
 
@@ -968,22 +903,20 @@ function computeMarkerOffsets(layerResults) {
 }
 
 const layerGroups = new Map(LAYER_CONFIG.map((c) => [c.key, L.layerGroup()]));
-const markersById = new Map(); // commerces only, pour le lien résultats de recherche <-> carte
+const markersById = new Map();
 let allCommerces = [];
 
 const searchInput = document.getElementById("search");
 const searchResultsEl = document.getElementById("search-results");
 const layerTogglesEl = document.getElementById("layer-toggles");
 
-// Sur téléphone, la popup prend la largeur de l'écran moins les marges, et défile
-// si elle est plus haute que l'espace sous l'en-tête.
 function popupOptions() {
   const width = window.innerWidth - 2 * SAFE_MARGIN;
   return {
     maxWidth: Math.min(420, width),
     minWidth: Math.min(340, width),
     maxHeight: window.innerHeight - headerBottom() - 4 * SAFE_MARGIN,
-    autoPan: false, // remplacé par keepPopupInView, qui tient compte de l'en-tête et du panneau
+    autoPan: false,
   };
 }
 
@@ -997,8 +930,6 @@ function renderLayerMarkers(config, items) {
     const badgeColor = config.getBadge?.(item);
     const offset = markerOffsets.get(`${config.key}:${item.id}`);
     const marker = L.marker([item.lat, item.lng], { icon: markerIcon(config, badgeColor, offset) }).bindPopup(config.getPopup(item), popupOptions());
-    // Le marqueur est un bouton (Leaflet) sans texte : on lui donne un nom qui inclut
-    // la catégorie et le niveau d'accessibilité, sinon indiqué seulement par la couleur.
     const markerLabel = markerName(config, item);
     marker.on("add", () => marker.getElement()?.setAttribute("aria-label", markerLabel));
     marker.addTo(group);
@@ -1013,11 +944,6 @@ function markerName(config, item) {
   return parts.join(" — ");
 }
 
-// Dessine le tracé réel de chaque sentier, en plus du marqueur posé à son point milieu
-// par renderLayerMarkers (qui porte le popup et l'aria-label accessibles au clavier).
-// Pas de marqueur pour les sentiers : le tracé lui-même porte le popup. On lui ajoute
-// cependant tabindex + aria-label pour rester accessible au clavier (un <path> SVG
-// n'est, contrairement à un marqueur, pas focusable ni annoncé par défaut).
 function renderLayerPaths(config, items) {
   const group = layerGroups.get(config.key);
   group.clearLayers();
@@ -1091,7 +1017,6 @@ function renderSearchResults(commerces) {
   });
 }
 
-// Flèches haut/bas pour passer du champ aux résultats et d'un résultat à l'autre.
 function searchResultButtons() {
   return [...searchResultsEl.querySelectorAll("button")];
 }
@@ -1119,8 +1044,6 @@ searchResultsEl.addEventListener("keydown", (e) => {
   }
 });
 
-// Les résultats se ferment quand on tabule hors de la zone de recherche (le clic
-// ailleurs est géré plus bas; relatedTarget est vide lors d'un clic dans Safari).
 document.querySelector(".header-search").addEventListener("focusout", (e) => {
   if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) hideSearchResults();
 });
@@ -1173,9 +1096,6 @@ searchInput.addEventListener("keydown", (e) => {
   }
 });
 
-// Au début d'une recherche, on désactive les autres couches pour ne garder que
-// les commerces à l'écran, en notant celles qui étaient actives pour les
-// resélectionner quand la recherche se termine (champ vidé).
 let searchWasEmpty = true;
 let layersBeforeSearch = [];
 searchInput.addEventListener("input", () => {
@@ -1203,16 +1123,12 @@ searchInput.addEventListener("input", () => {
   searchWasEmpty = isEmpty;
 });
 
-// La recherche ne concerne que les commerces : on la masque quand cette couche est désactivée.
 function setCommercesUiVisible(visible) {
   document.documentElement.classList.toggle("commerces-hidden", !visible);
 }
 
-// groupKey -> { checkbox, checkboxes: [cases des sous-catégories], ul }
 const uiGroups = new Map();
 
-// La case d'un groupe est cochée si toutes ses sous-catégories le sont, décochée si
-// aucune ne l'est, et indéterminée (tiret) si c'est mélangé.
 function syncGroupCheckbox(groupKey) {
   const uiGroup = uiGroups.get(groupKey);
   if (!uiGroup) return;
@@ -1247,10 +1163,6 @@ function buildLayerGroupHeader(groupKey) {
   const collapseBtn = li.querySelector(".layer-group-collapse");
   const uiGroup = { checkbox, checkboxes: [], ul };
   checkbox.addEventListener("change", (e) => {
-    // On fige l'état demandé avant la boucle : chaque sous-case déclenche
-    // syncGroupCheckbox(), qui modifie checkbox.checked (donc e.target.checked, le
-    // même élément) en cours de route — le relire à chaque itération ferait sauter
-    // des sous-catégories.
     const shouldCheck = e.target.checked;
     uiGroup.checkboxes.forEach((input) => {
       if (input.checked === shouldCheck) return;
@@ -1317,8 +1229,6 @@ function buildLayerToggles() {
   });
 }
 
-// Panneau ⓘ : non modal, il reçoit le focus à l'ouverture et le rend au bouton à la
-// fermeture (Échap, ✕, clic ailleurs). Tab au-delà du panneau reprend dans la liste.
 const layerInfoEl = document.getElementById("layer-info");
 const layerInfoBody = document.getElementById("layer-info-body");
 const layerInfoClose = document.getElementById("layer-info-close");
@@ -1333,11 +1243,9 @@ function positionLayerInfo() {
   let left;
   let top;
   if (sidebarRight + gap + w <= window.innerWidth - gap) {
-    // À droite du panneau latéral, aligné sur la catégorie.
     left = sidebarRight + gap;
     top = btn.top - 14;
   } else {
-    // Pas la place (téléphone) : sous la catégorie, ou au-dessus si l'écran est trop court.
     left = btn.right - w;
     top = btn.bottom + 6 + h <= window.innerHeight - gap ? btn.bottom + 6 : btn.top - 6 - h;
   }
@@ -1375,7 +1283,7 @@ layerInfoClose.addEventListener("click", () => closeLayerInfo());
 
 layerInfoEl.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
-    e.stopPropagation(); // ne pas fermer aussi le panneau latéral sur téléphone
+    e.stopPropagation();
     closeLayerInfo();
     return;
   }
@@ -1406,8 +1314,6 @@ document.getElementById("sidebar").addEventListener("scroll", positionLayerInfo)
 
 buildLayerToggles();
 
-// Bascule entre « Tout désélectionner » (au moins une couche active) et
-// « Tout sélectionner » (aucune couche active).
 const layersClearBtn = document.getElementById("layers-clear");
 
 function anyLayerChecked() {
@@ -1443,7 +1349,6 @@ function isSidebarOpen() {
   return isMobile() ? sidebarEl.classList.contains("open") : !document.body.classList.contains("sidebar-collapsed");
 }
 
-// Panneau fermé : retiré de l'ordre de tabulation et des lecteurs d'écran (inert).
 function syncSidebarState() {
   const open = isSidebarOpen();
   sidebarEl.inert = !open;
@@ -1458,7 +1363,6 @@ function openSidebar() {
     document.body.classList.remove("sidebar-collapsed");
   }
   syncSidebarState();
-  // Sur téléphone, le panneau recouvre la carte : on y place le focus.
   if (isMobile()) layerTogglesEl.querySelector("input")?.focus();
 }
 
@@ -1484,15 +1388,12 @@ document.addEventListener("keydown", (e) => {
 window.matchMedia("(max-width: 760px)").addEventListener("change", syncSidebarState);
 syncSidebarState();
 
-// Le lien d'évitement « Passer aux catégories » ouvre le panneau s'il est fermé.
 document.querySelector('.skip-link[href="#sidebar"]').addEventListener("click", (e) => {
   e.preventDefault();
   if (!isSidebarOpen()) openSidebar();
   layerTogglesEl.querySelector("input")?.focus();
 });
 
-// Pendant qu'une fenêtre modale (À propos, Suggestion) est ouverte, le reste de la
-// page est inerte : le focus y reste, Échap ou un clic hors de la fenêtre la ferme.
 const backgroundEls = [".skip-link", ".site-header", "#sidebar", "#map"].flatMap((sel) => [...document.querySelectorAll(sel)]);
 
 function setupModal({ overlay, closeBtn, openTrigger, focusReturnTo, onOpen }) {
@@ -1531,11 +1432,6 @@ const aboutModal = setupModal({
   focusReturnTo: aboutBtn,
 });
 
-// Le lien « Suggérer une fonctionnalité » vit dans le panneau À propos (voir
-// index.html) plutôt que comme bouton séparé dans l'en-tête : on ferme donc le
-// panneau À propos avant d'ouvrir la fenêtre de suggestion, pour ne jamais avoir
-// deux fenêtres modales ouvertes en même temps; au retour, le focus va au bouton
-// ⓘ, seul point d'entrée stable vers ce flux.
 const suggestionModal = setupModal({
   overlay: document.getElementById("suggestion-overlay"),
   closeBtn: document.getElementById("suggestion-modal-close"),
@@ -1548,10 +1444,6 @@ document.getElementById("about-suggest-link").addEventListener("click", () => {
   suggestionModal.open();
 });
 
-// Date de la dernière mise à jour des données, dans la fenêtre À propos.
-// data/meta.json est écrit par scripts/date_donnees.py (robot mensuel,
-// intégration des soumissions, stamp_assets.py). Sans ce fichier, la phrase
-// reste masquée plutôt que d'afficher une date inventée.
 fetch("data/meta.json", { cache: "no-cache" })
   .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
   .then(({ donneesMisesAJour }) => {
@@ -1565,9 +1457,6 @@ fetch("data/meta.json", { cache: "no-cache" })
   })
   .catch(() => {});
 
-// Formulaire de suggestion : purement client (pas de serveur), ouvre le client
-// courriel du visiteur avec un mailto: pré-rempli plutôt que d'envoyer quoi que ce
-// soit depuis la page. Le visiteur doit encore cliquer « Envoyer » dans son client.
 function suggestionMailtoUrl(texte, nom) {
   const corps = nom ? `${texte}\n\n— ${nom}` : texte;
   const sujet = "Suggestion - Montréal Accessible";
@@ -1581,10 +1470,6 @@ document.getElementById("suggestion-form").addEventListener("submit", (e) => {
   location.href = suggestionMailtoUrl(texte, nom);
 });
 
-// Filtre d'arrondissement (en-tête, à gauche de la recherche) : narrows down which
-// items are rendered, without re-fetching the data files. L'URL ?arrondissement=<slug>
-// permet un lien direct vers une carte déjà filtrée; elle est tenue à jour (sans
-// ajouter d'entrée à l'historique) quand on change le filtre.
 const arrondissementSelect = document.getElementById("arrondissement-filter");
 const validArrondissements = new Set(Array.from(arrondissementSelect.options, (o) => o.value));
 
@@ -1596,7 +1481,6 @@ function arrondissementFromUrl() {
 let selectedArrondissement = arrondissementFromUrl();
 arrondissementSelect.value = selectedArrondissement;
 
-// Items tels que chargés depuis data/*.json, avant filtrage par arrondissement.
 let loadedLayers = [];
 
 function visibleItems(config, items) {
@@ -1604,11 +1488,6 @@ function visibleItems(config, items) {
   return items.filter((item) => itemArrondissement(config, item) === selectedArrondissement);
 }
 
-// Compteur d'une catégorie dans le panneau. Une catégorie dont les fichiers ne
-// contiennent encore aucun item (ex. terrasses avant la première saisie) garde sa
-// place dans le panneau avec un badge « à venir » plutôt qu'un 0, qui laisserait
-// croire à une erreur. On regarde le total avant le filtre d'arrondissement : une
-// couche du Plateau vide dans un autre arrondissement affiche bien 0.
 function updateLayerCount(config, total, visible, erreur) {
   const countEl = document.getElementById(`layer-count-${config.key}`);
   const badge = countEl.parentElement;
@@ -1635,9 +1514,6 @@ function renderAllLayers() {
   });
 }
 
-// Rectangles englobants des 19 arrondissements (data/arrondissements.json, généré par
-// scripts/import_arrondissements.py) : la carte se cadre sur l'arrondissement choisi,
-// au centre de la zone visible (sous l'en-tête, à droite du panneau latéral ouvert).
 let arrondissementBounds = {};
 const arrondissementBoundsReady = fetch("data/arrondissements.json")
   .then((res) => res.json())
@@ -1660,7 +1536,6 @@ function frameArrondissement(slug, animate) {
   });
 }
 
-// Lien direct ?arrondissement=<slug> : cadrage dès le chargement, sans animation.
 if (selectedArrondissement !== "tous") {
   arrondissementBoundsReady.then(() => frameArrondissement(selectedArrondissement, false));
 }
@@ -1675,11 +1550,6 @@ arrondissementSelect.addEventListener("change", () => {
   frameArrondissement(selectedArrondissement, true);
 });
 
-// On attend que toutes les couches soient chargées avant de poser les marqueurs, pour
-// pouvoir détecter les lieux qui partagent exactement les mêmes coordonnées entre
-// couches (ex : bâtiment municipal et sa toilette) et les décaler visuellement.
-// Animation d'attente (base commune js/chargement.js, scène css/chargement-pictos.css) :
-// un pictogramme s'allume à chaque couche reçue.
 const SCENE_PICTOS = '<span class="p-rues"></span><span class="p-onde"></span><span class="p-onde p-onde-2"></span>' +
   '<span class="p-onde p-onde-3"></span><span class="p-feu">🔊</span><span class="p-picto p-1"><b>♿</b></span>' +
   '<span class="p-picto p-2"><b>WC</b></span><span class="p-picto p-3"><b>P</b></span><span class="p-picto p-4"><b>M</b></span>' +

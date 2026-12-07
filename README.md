@@ -140,6 +140,8 @@ sa date) si un service externe est ajouté.
 - Données © Ville de Montréal, Agence de mobilité durable, STM, ARTM, OMHM, sous leurs licences respectives ; avis de Promo-Accès
 - Données du fond de carte © les contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL)
 
+Repères dans le code : [`CODE.md`](CODE.md) (le code publié n'a pas de commentaires ; les fichiers communs sont expliqués dans `outils/communs/CODE.md`).
+
 ## Auteur
 
 Développé par [Gabriel Fortin](https://gabfortin.com).

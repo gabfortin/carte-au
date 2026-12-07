@@ -1,7 +1,3 @@
-/* ── Scène d’attente « accessibilité » (base : css/chargement.css, modèle outils/communs/) ──
-   Sur un plan de rues qui défile, un feu sonore émet des ondes ; les
-   pictogrammes des couches apparaissent un à un, à mesure que chaque couche
-   arrive (vraie progression, --ch-p). */
 .p-rues {
   inset: -30%;
   background:
@@ -10,7 +6,7 @@
   transform: rotate(-34deg);
   animation: p-defile 6s linear infinite;
 }
-.p-feu {                                            /* feu sonore au centre */
+.p-feu {
   left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%;
   display: grid; place-items: center; font-size: 12px;
   background: var(--ch-accent); color: #fff; box-shadow: 0 0 16px rgba(var(--ch-rgb), .9);
@@ -33,5 +29,4 @@
 .p-4 { top: 78%; left: 64%; --p-i: 3; } .p-5 { top: 50%; left: 16%; --p-i: 4; } .p-6 { top: 52%; left: 86%; --p-i: 5; }
 @keyframes p-defile { to { background-position: 0 72px, 96px 0; } }
 @keyframes p-onde { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(4.2); opacity: 0; } }
-/* Couleur de marque de la carte (bleu) */
 .ch-pictos { --ch-rgb: 37, 99, 235; --ch-clair: #93c5fd; }
