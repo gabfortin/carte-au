@@ -1,0 +1,6002 @@
+{
+  "commerces": [
+    {
+      "id": "pa-pharmaprix",
+      "name": "Pharmaprix",
+      "category": null,
+      "address": "1 Avenue du Mont-Royal E, Montréal, QC H2T 1N4, Canada",
+      "lat": 45.520419,
+      "lng": -73.586455,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Vestibule de 3 portes électriques\nCaisse libre service\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-intermarche-boyer",
+      "name": "INTERMARCHE BOYER",
+      "category": null,
+      "address": "1000 Avenue du Mont-Royal E, Montreal, QC H2J 1X6, Canada",
+      "lat": 45.52742,
+      "lng": -73.57937,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "stationnement": true,
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-03",
+        "reviewText": "Terminal de paiement fixe\nCaisse libre service\nPas de toilettes\nVestibule avec 3 portes électriques\nStationnement accessible avec paramètre",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-mont-royal-hot-dog",
+      "name": "Restaurant Mont-Royal Hot Dog",
+      "category": null,
+      "address": "1001 Avenue du Mont-Royal E, Montréal, QC H2J 1X7, Canada",
+      "lat": 45.5275137,
+      "lng": -73.5798293,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Rampe courte\nVestibule\nAllée étroite\nTerminal amovible\nTerrasse l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-l-entrepot-mont-royal",
+      "name": "L’Entrepôt Mont-Royal",
+      "category": null,
+      "address": "1019 Avenue du Mont-Royal E, Montréal, QC H2J 1X7, Canada",
+      "lat": 45.5276358,
+      "lng": -73.5797401,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cool-simple-epicerie-de-produits-surgeles",
+      "name": "Cool&Simple - Épicerie de produits surgelés",
+      "category": null,
+      "address": "1024 Avenue du Mont-Royal E, Montréal, QC H2J 1X6, Canada",
+      "lat": 45.5276042,
+      "lng": -73.5793781,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-03",
+        "reviewText": "Panier d'épicerie facilement déplaçable\nTerminale de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-grand-cormoran",
+      "name": "Le Grand Cormoran",
+      "category": null,
+      "address": "1034 Avenue du Mont-Royal E, Montréal, QC H2J 1X6, Canada",
+      "lat": 45.5276429,
+      "lng": -73.5791944,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-03",
+        "reviewText": "Chaises et tables amovibles\nAllées restreintes\nTerminal sans fil\nTerrasse accessible l'été\nToilettes sans barre d'appuie\nRampe étroite pouvant causer certains enjeux, voir la photo",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sqdc-montreal-metro-mont-royal",
+      "name": "SQDC - Montréal — Métro Mont-Royal",
+      "category": null,
+      "address": "1037 Avenue du Mont-Royal E, Montréal, QC H2J 1X7, Canada",
+      "lat": 45.527853,
+      "lng": -73.579676,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Monte-escalier",
+          "Comptoirs abaissés",
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Monte charge actionné par la sécurité\nTerminal fixé au comptoir\nCartable des produits amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-neon-mont-royal",
+      "name": "NEON Mont-Royal",
+      "category": null,
+      "address": "1039 Avenue du Mont-Royal E, Montréal, QC H2J 1X7, Canada",
+      "lat": 45.5278747,
+      "lng": -73.5795444,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-01",
+        "reviewText": "Porte d'entrée toujours ouvertes sauf l'hiver\nRampe longue de 1:9\nTerminal amovible\nPas d'accès aux toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-couche-tard",
+      "name": "Couche-Tard",
+      "category": null,
+      "address": "1050 Avenue du Mont-Royal E, Montréal, QC H2J 1X6, Canada",
+      "lat": 45.52788,
+      "lng": -73.579169,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-03",
+        "reviewText": "Terminal de paiement amovible\nSonnette extérieure\nGuichet automatique accessible avec prise pour écouteurs\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-laurentian-bank",
+      "name": "Laurentian Bank",
+      "category": null,
+      "address": "1100 Avenue du Mont-Royal E, Montréal, QC H2J 1X8, Canada",
+      "lat": 45.528048,
+      "lng": -73.578904,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles",
+          "Spacieux",
+          "Fonctions automatiques",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:13\nVestibule de 2 portes électriques\nDistributeur accessible avec prise casque\nToilettes pour les clients",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-bmo-bank-of-montreal",
+      "name": "BMO Bank of Montreal",
+      "category": null,
+      "address": "1101 Mont-Royal Ave E Estate, Montreal, QC H2J 1X9, Canada",
+      "lat": 45.5282419,
+      "lng": -73.5793639,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Guichet bas, avec braille et prise écouteurs\nGrand vestibule",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-vegateau",
+      "name": "Vegâteau",
+      "category": null,
+      "address": "1215 Avenue du Mont-Royal E, Montréal, QC H2J 1Y2, Canada",
+      "lat": 45.529027,
+      "lng": -73.5784896,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Pas de toilettes\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ramen-isshin-mont-royal",
+      "name": "Ramen Isshin Mont-Royal",
+      "category": null,
+      "address": "1217 Avenue du Mont-Royal E, Montréal, QC H2J 1Y2, Canada",
+      "lat": 45.529044,
+      "lng": -73.5785391,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Toilettes en rénovation lors de notre passage\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-kemmi-mont-royal",
+      "name": "KEMMI - Mont-Royal",
+      "category": null,
+      "address": "1221 Avenue du Mont-Royal E, Montréal, QC H2J 1Y2, Canada",
+      "lat": 45.5291213,
+      "lng": -73.578522,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Rampe courte 1:12\nPrésentoirs bas\nTerminal amovible\n2 salles d'essayage petites\n1 salle d'essayage grande avec entrée étroite",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-soleil-de-saigon",
+      "name": "Soleil de Saigon",
+      "category": null,
+      "address": "1227 Avenue du Mont-Royal E, Montréal, QC H2J 1Y2, Canada",
+      "lat": 45.5291095,
+      "lng": -73.578354,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Rampe abîmée\nEspace très restraint\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-india-rosa",
+      "name": "India Rosa",
+      "category": null,
+      "address": "1241 Avenue du Mont-Royal E, Montréal, QC H2J 1Y2, Canada",
+      "lat": 45.5292766,
+      "lng": -73.5782363,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Rampe courte de 1:14\nAllées étroites\nTables et chaises amovibles\nTables hautes et basses\nTerminal amovible\nTerrasse l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pizzedelic-mont-royal",
+      "name": "Pizzédélic Mont-Royal",
+      "category": null,
+      "address": "1250 Avenue du Mont-Royal E, Montréal, QC H2J 1Y3, Canada",
+      "lat": 45.529351,
+      "lng": -73.5777851,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Tables et chaises amovibles\nTerminal de paiement amovible\nTerrasse accessible l'été\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-point-g-plaisirs-gourmands",
+      "name": "Point G ''Plaisirs Gourmands''",
+      "category": null,
+      "address": "1255 Avenue du Mont-Royal E, Montréal, QC H2J 1Y3, Canada",
+      "lat": 45.529512,
+      "lng": -73.5780196,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe longue avec alcôve étroite\nTerminal amovible\nTables et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-new-look-eyewear",
+      "name": "New Look Eyewear",
+      "category": null,
+      "address": "1257 Avenue du Mont-Royal E, Montréal, QC H2J 1Y4, Canada",
+      "lat": 45.5295582,
+      "lng": -73.5780972,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe longue de 1:23\nTerminal amovible\nMiroirs et Présentoirs bas",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-epicerie-les-3-gourmets-canada",
+      "name": "Epicerie Les 3 Gourmets Canada",
+      "category": null,
+      "address": "1266 Avenue du Mont-Royal E, Montréal, QC H2J 1Y3, Canada",
+      "lat": 45.5294081,
+      "lng": -73.577518,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mixorus",
+      "name": "MIXORUS",
+      "category": null,
+      "address": "1269 Avenue du Mont-Royal E, Montréal, QC H2J 1Y4, Canada",
+      "lat": 45.5296162,
+      "lng": -73.5779128,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe intérieure longue et douce\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-steal-strt",
+      "name": "Steal Strt",
+      "category": null,
+      "address": "1269 Avenue du Mont-Royal E, Montréal, QC H2J 1Y4, Canada",
+      "lat": 45.5296162,
+      "lng": -73.5779128,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe intérieure longue et douce\nTerminal amovible\nPas de toilettes\nSalle d'essayage avec rideaux et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ojeux",
+      "name": "Ojeux",
+      "category": null,
+      "address": "1278 Avenue du Mont-Royal E, Montréal, QC H2J 1Y3, Canada",
+      "lat": 45.529603,
+      "lng": -73.577477,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure\nSous-sol non accessible\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-odyssee-salon-spa",
+      "name": "Odyssée Salon Spa",
+      "category": null,
+      "address": "1281 Avenue du Mont-Royal E, Montréal, QC H2J 1Y4, Canada",
+      "lat": 45.5297251,
+      "lng": -73.5777664,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe intérieure avec tapis antidérapant\nTerminal amovible\nMobilier amovible incluant les fauteuils devant les lavabos",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-la-boutique-les-petits-freres-mont-royal",
+      "name": "La Boutique Les Petits Frères - Mont-Royal",
+      "category": null,
+      "address": "1284 Avenue du Mont-Royal E, Montréal, QC H2J 1Y4, Canada",
+      "lat": 45.5296437,
+      "lng": -73.5774583,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:13\nAllées étroites\nTerminal de paiement amovible\nToilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-vivaldi-sac",
+      "name": "Vivaldi Sac",
+      "category": null,
+      "address": "1301 Avenue du Mont-Royal E, Montréal, QC H2J 1Y6, Canada",
+      "lat": 45.5300427,
+      "lng": -73.5775889,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe extérieure de 1:8 av3c tapis amovible\nEspace restreint à cause des valises mais elles peuvent toutes déplacées\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pignon-sur-roues",
+      "name": "Pignon Sur Roues",
+      "category": null,
+      "address": "1308 Avenue du Mont-Royal E, Montréal, QC H2J 1Y5, Canada",
+      "lat": 45.5298852,
+      "lng": -73.5772216,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:23\nRampe intérieure\nPossible de réparer les pneus de fauteuil roulant\nTerminal de paiement amovible\nToilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-eden-mobilier",
+      "name": "Eden Mobilier",
+      "category": null,
+      "address": "1317 Avenue du Mont-Royal E, Montréal, QC H2J 1Y6, Canada",
+      "lat": 45.530114,
+      "lng": -73.5775298,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Longue rampe intérieure\nTerminal amovible\nPas de toilettes\nPorte électrique qui ne fonctionnait pas lors de notre visite\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mat-max-avenue-mont-royal",
+      "name": "Mat&Max - Avenue Mont-Royal",
+      "category": null,
+      "address": "1327 Avenue du Mont-Royal E, Montréal, QC H2J 1Y6, Canada",
+      "lat": 45.5301033,
+      "lng": -73.5774086,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Longue rampe extérieure et intérieure\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-les-salons-golden-men-s-barbershop-plateau-mont-royal",
+      "name": "Les Salons Golden Men's BarberShop Plateau-Mont-Royal",
+      "category": null,
+      "address": "1329 Avenue du Mont-Royal E, Montréal, QC H2J 1Y6, Canada",
+      "lat": 45.5301794,
+      "lng": -73.5773656,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:30\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-fripe-prix-renaissance-plateau",
+      "name": "Fripe-Prix Renaissance Plateau",
+      "category": null,
+      "address": "1330 Avenue du Mont-Royal E, Montréal, QC H2J 1Y5, Canada",
+      "lat": 45.5301032,
+      "lng": -73.5769951,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:20\nVestibule de 2 portes électriques\nSortie non accessible (3 marches), il faut ressortir par la porte d'entrée qui de s'ouvre pas par l'intérieur, demandez aux employés\nAllées très étroites\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-amir-mont-royal",
+      "name": "Amir (Mont-Royal)",
+      "category": null,
+      "address": "1337 Avenue du Mont-Royal E, Montréal, QC H2J 1Y6, Canada",
+      "lat": 45.5302597,
+      "lng": -73.5772717,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients",
+          "Spacieux",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe courte de 1:6 avec tapis antidérapant\nVestibule avec 2 portes\nTerminal amovible\nTables et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-subway",
+      "name": "Subway",
+      "category": null,
+      "address": "1350 Avenue du Mont-Royal E, Montréal, QC H2J 1Y7, Canada",
+      "lat": 45.5302721,
+      "lng": -73.5768108,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:6\nVestibule de 2 portes avec enjeux\nTables et chaises amovibles\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pjc-001",
+      "name": "PJC 001",
+      "category": null,
+      "address": "1370 Avenue du Mont-Royal E, Montreal, QC H2J 1Y7, Canada",
+      "lat": 45.53037,
+      "lng": -73.57653,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:15\nVestibule de 3 portes électriques\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-aux-33-tours",
+      "name": "Aux 33 Tours",
+      "category": null,
+      "address": "1373 Avenue du Mont-Royal E, Montréal, QC H2J 1Y8, Canada",
+      "lat": 45.5306279,
+      "lng": -73.5769373,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe intérieure de 1:36\nTourniquet et entrée réservée aux personnes handicapées et famille avec poussette\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-physioextra",
+      "name": "PhysioExtra",
+      "category": null,
+      "address": "1374 Mont-Royal Ave E bureau 104, Montreal, QC H2J 1Y7, Canada",
+      "lat": 45.5304736,
+      "lng": -73.5764306,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "ascenseur": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:9\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mont-royal-dental-center",
+      "name": "Mont-Royal Dental Center",
+      "category": null,
+      "address": "1374 Mont-Royal Ave E suite 105, Montreal, QC H2J 1Y7, Canada",
+      "lat": 45.5304578,
+      "lng": -73.5764276,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "ascenseur": true,
+        "mainsCourantes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:9\nRampe intérieure avec tapis\nAllées très étroites\nCabine de traitement non accessible\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-comptoir-d-or",
+      "name": "Le Comptoir d'Or",
+      "category": null,
+      "address": "1381 Avenue du Mont-Royal E, Montréal, QC H2J 1Y8, Canada",
+      "lat": 45.5307022,
+      "lng": -73.5768536,
+      "accessibility": {
+        "level": "partiellement",
+        "animauxAssistance": true
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Comptoir haut\nLe personnel ne peut pas vous assister pour ouvrir la porte, le commis est derrière un comptoir verrouillé\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-studio-gus-tattoo-montreal",
+      "name": "Studio Gus Tattoo Montreal",
+      "category": null,
+      "address": "1387 Avenue du Mont-Royal E, Montréal, QC H2J 1Y8, Canada",
+      "lat": 45.5308259,
+      "lng": -73.5769298,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Alcôve d'entrée étroite\nRampe extérieure 1:16\nTerminal amovible\nEspace d'entrée se rendant au salon de tatouage est restreint\nTable de tatouage déplaçable\nToilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-daoust-nettoyeurs-ecoperformants",
+      "name": "Daoust Nettoyeurs Écoperformants",
+      "category": null,
+      "address": "1389 Avenue du Mont-Royal E, Montréal, QC H2J 1Y7, Canada",
+      "lat": 45.530868,
+      "lng": -73.5768899,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe extérieure de 1:14\nTerminal amovible\nToilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-joubec-mont-royal",
+      "name": "Joubec Mont-Royal",
+      "category": null,
+      "address": "1390 Avenue du Mont-Royal E, Montréal, QC H2J 1Y7, Canada",
+      "lat": 45.5305693,
+      "lng": -73.5764143,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:14 avec tapis\nNavigation peut avoir des enjeux\nTerminal de paiement amovible\nPetite toilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-fleuriste-opera",
+      "name": "Fleuriste Opéra",
+      "category": null,
+      "address": "1391 Avenue du Mont-Royal E, Montréal, QC H2J 1Y8, Canada",
+      "lat": 45.5308705,
+      "lng": -73.5767362,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe extérieure de 1:26 avec tapis antidérapant\nTerminal amovible\nPas de Toilettes\nCouloir restreint",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cora",
+      "name": "Cora",
+      "category": null,
+      "address": "1396 Avenue du Mont-Royal E, Montréal, QC H2J 1Y7, Canada",
+      "lat": 45.530719,
+      "lng": -73.576485,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe intérieure de 1:8\nVestibule de 2 portes\nChaises et tables amovibles, présence de banquette\nAllées restreintes\nTerminal sans fil",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ohayo-cafe",
+      "name": "Ohayo Café",
+      "category": null,
+      "address": "145 Avenue du Mont-Royal E, Montréal, QC H2T 1N9, Canada",
+      "lat": 45.521587,
+      "lng": -73.5851816,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:23\nTerminal de paiement amovible\nTables et chaises hautes\nTables et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-plein-air-entrepot",
+      "name": "Plein Air Entrepôt",
+      "category": null,
+      "address": "1451 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5310452,
+      "lng": -73.5766277,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "stationnement": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe extérieure de 1:8\nTerminal amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-chez-victoire",
+      "name": "Chez Victoire",
+      "category": null,
+      "address": "1453 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5310971,
+      "lng": -73.5765207,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "stationnement": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Rampe extérieure de 1:6\nTerminal amovible\nBanquette et comptoir haut\nTables et chaises amovibles,\nmoins de 10 tables accessibles, il est conseillé de réserver au moins 1h avant en mentionnant les tables accessibles\nMenu en ligne, change chaque semaine\nAllées restreintes pour se rendre aux toilettes\nTerrasse accessible l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-pho-mont-royal",
+      "name": "Restaurant Pho Mont Royal",
+      "category": null,
+      "address": "1459 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5311406,
+      "lng": -73.5764545,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Vestibule 2 portes, porte intérieure s'ouvre des deux côtés\nTable et chaises amovibles, avec présence de banquette\nTerminal amovible\n2 toilettes accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-bleu-persille",
+      "name": "Bleu & Persillé",
+      "category": null,
+      "address": "1475 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5312466,
+      "lng": -73.5763518,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe douce de 1:14\nTerminal amovible\nPas de Toilettes\nPetite terrasse l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-freeson-rock",
+      "name": "Freeson Rock",
+      "category": null,
+      "address": "1477 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5313146,
+      "lng": -73.5762725,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe douce de 1:16\nProduit disponible sur leur site web\nTerminal amovible\nPas de Toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-les-moulins-lafayette",
+      "name": "Les Moulins Lafayette",
+      "category": null,
+      "address": "1481 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5313658,
+      "lng": -73.5762038,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe douce de 1:14\nVestibule de 2 portes, celle d'intérieur n'est pas ouverte l'hiver\nTable et chaises amovibles\nTables hautes et basses\nTerminal amovible\nTable extérieures l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-fruiterie-val-mont-montreal",
+      "name": "Fruiterie Val-Mont - Montreal",
+      "category": null,
+      "address": "1495 Avenue du Mont-Royal E, Montréal, QC H2J 1Z1, Canada",
+      "lat": 45.5314887,
+      "lng": -73.5761079,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe courte de 1:11 avec tapis antidérapant\nEntrée et certaines allées très étroite\nTerminal non amovible\nPas de Toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dormez-vous",
+      "name": "Dormez-vous",
+      "category": null,
+      "address": "1551 Avenue du Mont-Royal E, Montréal, QC H2J 1Z3, Canada",
+      "lat": 45.5317711,
+      "lng": -73.5759708,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Terminal amovible\nUne petite section du commerce a deux marches",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-binmart-mont-royal",
+      "name": "Binmart Mont-Royal",
+      "category": null,
+      "address": "1563 Avenue du Mont-Royal E, Montréal, QC H2J 1Z3, Canada",
+      "lat": 45.5318213,
+      "lng": -73.5757963,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:9\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-home-decor-montreal",
+      "name": "Home Decor Montreal",
+      "category": null,
+      "address": "1575 Avenue du Mont-Royal E, Montréal, QC H2J 1Z3, Canada",
+      "lat": 45.5319198,
+      "lng": -73.5757055,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe longue de 1:20\nAllées très étroites\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boucherie-champfleuri",
+      "name": "Boucherie Champfleuri",
+      "category": null,
+      "address": "1577 Avenue du Mont-Royal E, Montréal, QC H2J 1Z2, Canada",
+      "lat": 45.5319697,
+      "lng": -73.5756715,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe intérieure douce et longue\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-o-petit-paris",
+      "name": "Ô Petit Paris",
+      "category": null,
+      "address": "1592 Avenue du Mont-Royal E, Montréal, QC H2J 1Z2, Canada",
+      "lat": 45.5319649,
+      "lng": -73.5753165,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:9\nTables et chaises amovibles\nTerminal de paiement amovible\nPetite toilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-jonachloe-mtl",
+      "name": "​Jonachloe MTL",
+      "category": null,
+      "address": "1595 Avenue du Mont-Royal E, Montréal, QC H2J 1Z3, Canada",
+      "lat": 45.532121,
+      "lng": -73.5756611,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe intérieure de 1:20\nTerminal amovible\nAllées étroites\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-chicha",
+      "name": "Chicha",
+      "category": null,
+      "address": "162 Avenue du Mont-Royal E, Montréal, QC H2T 1P1, Canada",
+      "lat": 45.521693,
+      "lng": -73.5848122,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Terminal de paiement amovible\nAllées étroites\nPrésentoirs dans le chemin mais possible de les bouger\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dollarama",
+      "name": "Dollarama",
+      "category": null,
+      "address": "1665 Avenue du Mont-Royal E, Montréal, QC H2J 1Z6, Canada",
+      "lat": 45.5325125,
+      "lng": -73.5752469,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Caisses libres service et caisses avec caissiers\nVestibule avec portes électriques\nTerminal amovible\nSalle d'essayage adaptée",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-reitmans",
+      "name": "Reitmans",
+      "category": null,
+      "address": "1679 Avenue du Mont-Royal E, Montréal, QC H2J 1Z6, Canada",
+      "lat": 45.5327035,
+      "lng": -73.5750277,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Vestibule avec portes électriques\nTerminal amovible\nSalle d'essayage adaptée",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sampson-eco-shop",
+      "name": "Sampson Eco Shop",
+      "category": null,
+      "address": "168 Avenue du Mont-Royal E, Montréal, QC H2T 1P1, Canada",
+      "lat": 45.5217722,
+      "lng": -73.5847306,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Rampe extérieure de 1:18\nPetit cadre de porte en métal\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-saq-selection-mont-royal-est-papineau",
+      "name": "SAQ Sélection-Mont-Royal Est - Papineau",
+      "category": null,
+      "address": "1690 Avenue du Mont-Royal E, Montréal, QC H2J 1Z5, Canada",
+      "lat": 45.532599,
+      "lng": -73.574699,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:12\nVestibule de 4 portes non électriques\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-banque-royale",
+      "name": "BANQUE ROYALE",
+      "category": null,
+      "address": "1801 Avenue du Mont-Royal E, Montreal, QC H2H 1J2, Canada",
+      "lat": 45.53315,
+      "lng": -73.57466,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Guichet automatique accessible avec entrée pour écouteurs\nSonnette en hauteur pour appeler l'ascenseur à partir du rez-de-chaussée,  un employé vous aidera à monter\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-centre-de-services-desjardins-le-1809",
+      "name": "Centre de services Desjardins Le 1809",
+      "category": null,
+      "address": "1809 Avenue du Mont-Royal E, Montréal, QC H2H 1J2, Canada",
+      "lat": 45.5332683,
+      "lng": -73.5745518,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Braille",
+          "Service clients",
+          "Spacieux",
+          "Comptoirs abaissés",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe extérieure 1:12\nGuichet automatique accessible avec braille et entrée pour ecouteurs",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mr-puffs-plateau",
+      "name": "Mr. Puffs Plateau",
+      "category": null,
+      "address": "1810 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.5330619,
+      "lng": -73.5741982,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe intérieure de 1:47\nPetit vestibule de 2 portes\nChaises amovibles, grande table fixe\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-tony-pappas-inc",
+      "name": "Tony Pappas Inc",
+      "category": null,
+      "address": "1822 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.533161,
+      "lng": -73.574233,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:14\nPorte électrique non activée lors de notre visite en novembre 2024, activée à notre départ.\nTerminal de paiement amovible\nPetites toilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boulangerie-la-tuile-rie",
+      "name": "Boulangerie La Tuile'rie",
+      "category": null,
+      "address": "1828 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.5331677,
+      "lng": -73.5741272,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:8\nTapis a l'entrée\nTables et chaises amovibles\nTerminal de paiement amovible\nPetites toilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-republique-collection",
+      "name": "Republique Collection",
+      "category": null,
+      "address": "1836 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.533273,
+      "lng": -73.573967,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:35\nTerminal de paiement amovible\nCabine d'essayage non accessible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-peche-glace",
+      "name": "Péché Glacé",
+      "category": null,
+      "address": "1843 Avenue du Mont-Royal E, Montréal, QC H2H 1J2, Canada",
+      "lat": 45.5335797,
+      "lng": -73.5741501,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe extérieure de 1:10\nComptoir de service extérieur\nTable et chaises amovibles\nTerminal amovible\nToilettes non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-inkadd-tattoo",
+      "name": "Inkadd Tattoo",
+      "category": null,
+      "address": "1846 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.5333615,
+      "lng": -73.5739962,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-repair-squad",
+      "name": "Repair Squad",
+      "category": null,
+      "address": "1848 Avenue du Mont-Royal E, Montréal, QC H2H 1J1, Canada",
+      "lat": 45.5333594,
+      "lng": -73.5739771,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pizza-mega",
+      "name": "Pizza Mega",
+      "category": null,
+      "address": "1856 Mont-Royal Ave E, Montreal, Quebec H2H 1J1, Canada",
+      "lat": 45.5334919,
+      "lng": -73.5739365,
+      "accessibility": {
+        "level": "partiellement"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Seuil de porte",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-terminal",
+      "name": "Le Terminal",
+      "category": null,
+      "address": "1875 Mont-Royal Avenue East, Montreal, QC, Canada",
+      "lat": 45.533802,
+      "lng": -73.57398060000003,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:8\nTables et chaises basses amovibles\nTables et chaises hautes\nTerminal de paiement amovible\nPas de toilettes\nTerrasse accessible l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boucherie-comtoise",
+      "name": "Boucherie Comtoise",
+      "category": null,
+      "address": "1881 Avenue du Mont-Royal E, Montréal, QC H2H 1J3, Canada",
+      "lat": 45.5338469,
+      "lng": -73.5738904,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe de 1:10",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-kyoto-fleurs",
+      "name": "Kyoto Fleurs",
+      "category": null,
+      "address": "1893 Avenue du Mont-Royal E, Montréal, QC H2H 1J3, Canada",
+      "lat": 45.5339051,
+      "lng": -73.5738116,
+      "accessibility": {
+        "level": "non-accessible"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boutique-modeco",
+      "name": "boutique modéco",
+      "category": null,
+      "address": "1899 Avenue du Mont-Royal E, Montréal, QC H2H 1J3, Canada",
+      "lat": 45.5339578,
+      "lng": -73.5737624,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe longue 1:6\nTerminal amovible\nPetites salles d'essayage\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-baguette-doree-ltee",
+      "name": "Baguette Doree Ltee",
+      "category": null,
+      "address": "191 Avenue du Mont-Royal E, Montréal, QC H2T 1P2, Canada",
+      "lat": 45.5221506,
+      "lng": -73.5847072,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:15\nTables et chaises amovibles\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-william-j-walter-mont-royal-saucissier-bieres-locales",
+      "name": "William J Walter Mont-Royal - Saucissier / Bières locales",
+      "category": null,
+      "address": "1957 Avenue du Mont-Royal E, Montréal, QC H2H 1J5, Canada",
+      "lat": 45.5342898,
+      "lng": -73.5734707,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Longue rampe intérieure\nAllées étroites\nTerminal amovible\nPortes de frigo coulissantes\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-salon-de-coiffure-loft-206",
+      "name": "Salon de coiffure - Loft 206",
+      "category": null,
+      "address": "1957-A Avenue du Mont-Royal E, Montréal, QC H2H 1J5, Canada",
+      "lat": 45.5342576,
+      "lng": -73.5735663,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Longue rampe intérieure\nTerminal amovible\nChaises de coiffure amovible\nFauteuils pour laver la tête non amovible\nLavabos pouvant monter et descendre",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pjc-094",
+      "name": "PJC 094",
+      "category": null,
+      "address": "1990 Avenue du Mont-Royal E, Montreal, QC H2H 1J4, Canada",
+      "lat": 45.53429,
+      "lng": -73.5729,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:14\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-billard-mont-royal-scoop",
+      "name": "Billard Mont-Royal Scoop",
+      "category": null,
+      "address": "200 Avenue du Mont-Royal E, Montréal, QC H2T 1P2, Canada",
+      "lat": 45.5220095,
+      "lng": -73.5845124,
+      "accessibility": {
+        "level": "partiellement",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:21\nTables et chaises amovibles\nMarche pour se rendre aux jeux",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-chico",
+      "name": "Chico",
+      "category": null,
+      "address": "2016 Avenue du Mont-Royal E, Montréal, QC H2H 1J6, Canada",
+      "lat": 45.5347267,
+      "lng": -73.572738,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:6\nAllées étroites\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-l-oeufrier-mont-royal-est",
+      "name": "L'Oeufrier (Mont-Royal Est)",
+      "category": null,
+      "address": "2017 Avenue du Mont-Royal E, Montréal, QC H2H 1J6, Canada",
+      "lat": 45.5348517,
+      "lng": -73.5730346,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe de 1:7\nVestibule à 2 portes\nTerminal amovible\nTables et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-institut-de-beaute-claude-de-france",
+      "name": "Institut De Beauté Claude De France",
+      "category": null,
+      "address": "2023 Avenue du Mont-Royal E, Montréal, QC H2H 1J7, Canada",
+      "lat": 45.5348794,
+      "lng": -73.5729064,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure longue et abrupte\nTerminal amovible\nToilettes avec 2 marches\n1 salle de soin avec large ouverture de porte, préférable de la réserver",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-banque-nationale-du-canada",
+      "name": "BANQUE NATIONALE DU CANADA",
+      "category": null,
+      "address": "2100 Avenue du Mont-Royal E, Montreal, QC H2H 1J8, Canada",
+      "lat": 45.53519,
+      "lng": -73.57204,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles",
+          "Spacieux",
+          "Toilettes non sexistes",
+          "Fonctions automatiques"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:8\nRampe intérieure de 1:9\nToilettes accessibles pour les clients\nDistributeur avec prise pour écouteurs",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pizza-hut",
+      "name": "Pizza Hut",
+      "category": null,
+      "address": "2101 Avenue du Mont-Royal E, Montréal, QC H2H 1J8, Canada",
+      "lat": 45.5353767,
+      "lng": -73.5725145,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:7\nPetit Vestibule à 2 portes\nTerminal amovible\nTables et chaises amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-depanneur-jeanne",
+      "name": "Depanneur Jeanne",
+      "category": null,
+      "address": "2108 Avenue du Mont-Royal E, Montréal, QC H2H 1J8, Canada",
+      "lat": 45.5353536,
+      "lng": -73.57211,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:39\nAllées très étroites\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-dollar-royal",
+      "name": "Le Dollar Royal +",
+      "category": null,
+      "address": "2119 Avenue du Mont-Royal E, Montréal, QC H2H 1J9, Canada",
+      "lat": 45.5355854,
+      "lng": -73.5724461,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:10\nAllées très étroites\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-fromagerie-hamel-plateau-mont-royal",
+      "name": "Fromagerie Hamel (Plateau Mont-Royal)",
+      "category": null,
+      "address": "2129 Avenue du Mont-Royal E, Montréal, QC H2H 1J9, Canada",
+      "lat": 45.5355799,
+      "lng": -73.5722417,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:7\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-rona-quincaillerie-delorimier-inc",
+      "name": "RONA Quincaillerie Delorimier Inc.",
+      "category": null,
+      "address": "2140 Avenue du Mont-Royal E, Montréal, QC H2H 1J8, Canada",
+      "lat": 45.5355014,
+      "lng": -73.571776,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Entrée alternative",
+          "Service clients",
+          "Accès extérieur uniquement"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:12 avec une sonnette pour entrer,  sonnette en hauteur difficilement accessible\nSeul la zone de paiement est accessible\n3 escaliers de 4 marches pour se rendre aux allées\nPas de toilettes\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-timpano-percussion",
+      "name": "Timpano-percussion",
+      "category": null,
+      "address": "2174 Avenue du Mont-Royal E, Montréal, QC H2H 1K3, Canada",
+      "lat": 45.5360629,
+      "lng": -73.5714197,
+      "accessibility": {
+        "level": "non-accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Deux marches intérieures pour se rendre à la boutique.\nEntrée accessible à l'arrière mais arrivant encore sur 2 marches\nPas de toilettes\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-esthetique-plateau",
+      "name": "Esthétique Plateau",
+      "category": null,
+      "address": "2184 Avenue du Mont-Royal E, Montréal, QC H2H 1K3, Canada",
+      "lat": 45.536197,
+      "lng": -73.571285,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:9\nTerminal de paiement amovible\nToilettes non accessibles\nFauteuil et sieges amovibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dollarama-2",
+      "name": "Dollarama",
+      "category": null,
+      "address": "2185 Avenue du Mont-Royal E, Montréal, QC H2H 1K2, Canada",
+      "lat": 45.536318,
+      "lng": -73.571688,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "stationnement": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:8\nTerminaux fixes\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-magique-optique-lunetterie",
+      "name": "Magique Optique Lunetterie",
+      "category": null,
+      "address": "220 Avenue du Mont-Royal E, Montréal, QC H2T 1P4, Canada",
+      "lat": 45.5221599,
+      "lng": -73.5843644,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:6\nVestibule de 2 portes\nSalle d'examen accessible\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-martin-rooseboom-velo",
+      "name": "MARTIN ROOSEBOOM VÉLO",
+      "category": null,
+      "address": "2200 Avenue du Mont-Royal E, Montréal, QC H2H 1K4, Canada",
+      "lat": 45.536545,
+      "lng": -73.5709515,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:6\nVestibule de 2 portes\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pizzeria-la-focaccia",
+      "name": "Pizzeria la focaccia",
+      "category": null,
+      "address": "2202 Avenue du Mont-Royal E, Montréal, QC H2H 1K4, Canada",
+      "lat": 45.5365737,
+      "lng": -73.5709431,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:6\nVestibule de 2 portes\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cinoche-video",
+      "name": "Cinoche Video",
+      "category": null,
+      "address": "2210 Avenue du Mont-Royal E, Montréal, QC H2H 1K4, Canada",
+      "lat": 45.5366165,
+      "lng": -73.5708546,
+      "accessibility": {
+        "level": "partiellement"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:11",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-coiffure-sizo",
+      "name": "Coiffure Sizo",
+      "category": null,
+      "address": "2214 Avenue du Mont-Royal E, Montréal, QC H2H 1K4, Canada",
+      "lat": 45.5366586,
+      "lng": -73.5708101,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-01",
+        "reviewText": "Rampe extérieure de 1:7\nTapis au sol\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-metro-beaulieu-mont-royal",
+      "name": "Metro Beaulieu Mont-Royal",
+      "category": null,
+      "address": "2275 Avenue du Mont-Royal E, Montréal, QC H2H 1K7, Canada",
+      "lat": 45.5373305,
+      "lng": -73.5708294,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes",
+          "Surfaces tactiles",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:20",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-les-barbiers",
+      "name": "Les Barbiers",
+      "category": null,
+      "address": "2292 Avenue du Mont-Royal E, Montréal, QC H2H 1K6, Canada",
+      "lat": 45.5373033,
+      "lng": -73.5702389,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cafe-des-bois",
+      "name": "Café des Bois",
+      "category": null,
+      "address": "2296 Avenue du Mont-Royal E, Montréal, QC H2H 1K6, Canada",
+      "lat": 45.5373388,
+      "lng": -73.5701628,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:16\nTables et chaises amovibles\nTables et chaises extérieures\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boswell-brasserie-artisanale",
+      "name": "Boswell Brasserie Artisanale",
+      "category": null,
+      "address": "2407 Avenue du Mont-Royal E, Montréal, QC H2H 1L2, Canada",
+      "lat": 45.5383372,
+      "lng": -73.5695906,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes",
+          "Évier sans barrière",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-22",
+        "reviewText": "Rampe extérieure de 1:8\nGrand vestibule à 2 portes\nTerminal amovible\nTables et chaises amovibles\nTables hautes et basses\nTerrasse extérieure",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-trunkshop",
+      "name": "Le Trunkshop",
+      "category": null,
+      "address": "251 Avenue du Mont-Royal E, Montréal, QC H2T 1P6, Canada",
+      "lat": 45.5225554,
+      "lng": -73.5843854,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:15\nSalle d'essayage non accessible\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boutique-palmo-goods",
+      "name": "Boutique Palmo Goods",
+      "category": null,
+      "address": "263 Avenue du Mont-Royal E, Montréal, QC H2T 1P6, Canada",
+      "lat": 45.5226293,
+      "lng": -73.5842947,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:15\nSalle d'essayage non accessible\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-librairie-le-port-de-tete",
+      "name": "Librairie Le Port de tête",
+      "category": null,
+      "address": "269, 222 Avenue du Mont-Royal E et, Montréal, QC H2T 1P5, Canada",
+      "lat": 45.5222144,
+      "lng": -73.5843501,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:6\nPetit vestibule de 2 portes\nTerminal de paiement amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-trip-de-bouffe",
+      "name": "Trip de bouffe",
+      "category": null,
+      "address": "277 Avenue du Mont-Royal E, Montréal, QC H2T 1P6, Canada",
+      "lat": 45.5226955,
+      "lng": -73.5841593,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:28\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ongles-et-corps",
+      "name": "Ongles et Corps",
+      "category": null,
+      "address": "28 Avenue du Mont-Royal E, Montréal, QC H2T 1N5, Canada",
+      "lat": 45.520282,
+      "lng": -73.5860251,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Terminal de paiement amovible\nPersonnel pas coopératif\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-hoya",
+      "name": "Hoya",
+      "category": null,
+      "address": "300 Avenue du Mont-Royal E, Montréal, QC H2T 1P7, Canada",
+      "lat": 45.5229207,
+      "lng": -73.5836775,
+      "accessibility": {
+        "level": "non-accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Marche à l'entrée",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-hadio-friperie-vintage",
+      "name": "Hadio - Friperie Vintage",
+      "category": null,
+      "address": "308-314 Avenue du Mont-Royal E, Montréal, QC H2T 1P7, Canada",
+      "lat": 45.5230371,
+      "lng": -73.5835812,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure\nDifficile de circuler à cause des vêtements\nRampe intérieure pour se rendre au palier supérieur\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mont-eclair",
+      "name": "Mont éclair",
+      "category": null,
+      "address": "33 Avenue du Mont-Royal E, Montréal, QC H2T 1N4, Canada",
+      "lat": 45.5205777,
+      "lng": -73.5861985,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Tables et chaises amovibles\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-imagine-le-fun",
+      "name": "Imagine Le Fun",
+      "category": null,
+      "address": "34 Avenue du Mont-Royal E, Montréal, QC H2T 1N5, Canada",
+      "lat": 45.520393,
+      "lng": -73.585978,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Rampe intérieure longue\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-velours-studio",
+      "name": "Velours Studio",
+      "category": null,
+      "address": "3455 Boul. Saint-Laurent, Montréal, QC H2X 2T6, Canada",
+      "lat": 45.5130211,
+      "lng": -73.5702899,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Spacieux",
+          "Service clients",
+          "Éclairage - lumineux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-10",
+        "reviewText": "Rampe extérieure de 1:7\nPas de lève-personne pour se rendre sur les tables de tatouage.\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-le-514",
+      "name": "Restaurant Le 514",
+      "category": null,
+      "address": "3509 Boul. Saint-Laurent, Montréal, QC H2X 2T6, Canada",
+      "lat": 45.5133778,
+      "lng": -73.5710742,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-10",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-la-fabrique-de-bagel-de-montreal-balfour",
+      "name": "La Fabrique de Bagel de Montréal (Balfour)",
+      "category": null,
+      "address": "3563 Boul. Saint-Laurent, Montréal, QC H2X 2T6, Canada",
+      "lat": 45.5138229,
+      "lng": -73.5720235,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Toilettes non sexistes",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-10",
+        "reviewText": "Rampe extérieure abrupte, porte lourde\nTables et chaises hautes et amovibles\nTerminal de paiement tactile\nToilettes accessibles mais un meuble en bois peut gêner aux déplacements",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-el-furniture-warehouse-montreal",
+      "name": "El Furniture Warehouse - Montreal",
+      "category": null,
+      "address": "3565 Boul. Saint-Laurent, Le Plateau-Mont-Royal, QC H2X 2T6, Canada",
+      "lat": 45.5138725,
+      "lng": -73.5720659,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Éclairage - faible",
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-10",
+        "reviewText": "Rampe extérieure douce\nTables et chaises amovibles\nTerminal de paiement tactile\nToilettes accessibles (nous n'avons pas pu les voir lors de notre visite)\nTerrasse accessible avec une allée étroite",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-montreal-images",
+      "name": "Montreal images",
+      "category": null,
+      "address": "3620 Boul. Saint-Laurent, Montréal, QC H2X 2V4, Canada",
+      "lat": 45.5140032,
+      "lng": -73.5730939,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe extérieure douce avec tapis à l'entrée\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-vetements-common-sort-le-plateau",
+      "name": "Vêtements Common Sort - Le Plateau",
+      "category": null,
+      "address": "3667 Boul. Saint-Laurent, Montréal, QC H2X 2V5, Canada",
+      "lat": 45.5145769,
+      "lng": -73.5737899,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Porte électrique\nRampe extérieure abrupte\nSeuil de porte pouvant être difficile à franchir en fauteuil roulant\nCabine d'essayage adaptée\nAllées étroites\nTerminal de paiement à boutons\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-epicerie-loco-plateau",
+      "name": "Épicerie LOCO Plateau",
+      "category": null,
+      "address": "368 Avenue du Mont-Royal E, Montréal, QC H2T 1P9, Canada",
+      "lat": 45.5235565,
+      "lng": -73.5831327,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Rampe extérieure de 1:10\nTerminal de paiement amovible\nAchat en ligne possible\nCertaines allées pouvant être étroites\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-la-main",
+      "name": "La Main",
+      "category": null,
+      "address": "3695 Boul. Saint-Laurent, Montréal, QC H2X 2V7, Canada",
+      "lat": 45.514911,
+      "lng": -73.574206,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe avec petit seuil de porte\nVestibule de 4 portes non électriques\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-les-folles-alliees",
+      "name": "Les Folles Alliees",
+      "category": null,
+      "address": "371 Avenue du Mont-Royal E, Montréal, QC H2T 1R1, Canada",
+      "lat": 45.5237675,
+      "lng": -73.5832403,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:20\nAllées étroites\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-burger-bros-plateau",
+      "name": "Burger Bros (Plateau)",
+      "category": null,
+      "address": "3711 Boul. Saint-Laurent, Montréal, QC H2X 2V7, Canada",
+      "lat": 45.5149665,
+      "lng": -73.5746116,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Surfaces tactiles",
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Portes d'entrée etroites\nTablettes tactiles pour commander mais sans option d'accessibilité\nTables et chaises amovibles\nToilettes non accessibles\nTerminal de paiement tactile\nCommande en ligne",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pizza-pizza",
+      "name": "Pizza Pizza",
+      "category": null,
+      "address": "3714 St Laurent Blvd, Montreal, Quebec H2X 1A1, Canada",
+      "lat": 45.5146658,
+      "lng": -73.5745824,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe extérieure de 1:28 avec porte lourde\nTables et chaises amovibles\nTerminal de paiement à boutons\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sammi-soupe-dumpling-plateau",
+      "name": "Sammi & Soupe Dumpling - (Plateau)",
+      "category": null,
+      "address": "376 Avenue du Mont-Royal E, Montréal, QC H2T 1R1, Canada",
+      "lat": 45.5236511,
+      "lng": -73.5830342,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Grand vestibule de 3 portes électriques\nTables et chaises amovibles\nPetites toilettes\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-presotea-mont-royal",
+      "name": "Presotea Mont-Royal",
+      "category": null,
+      "address": "376A Avenue du Mont-Royal E, Montréal, QC H2T 1R1, Canada",
+      "lat": 45.5236511,
+      "lng": -73.5830342,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Grand vestibule de 3 portes électriques\nTables et chaises amovibles\nSurface tactile non accessible\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-a-w-canada",
+      "name": "A&W Canada",
+      "category": null,
+      "address": "3780 Boul. Saint-Laurent, Montréal, QC H2W 1X6, Canada",
+      "lat": 45.5152807,
+      "lng": -73.5759451,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "rampes extérieures et intérieures abruptes\nenjeu pour ouvrir la porte avec un fauteuil roulant\nTerminal de paiement à boutons et sur tige\nToilettes accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mon-coin-d-ici-d-ailleurs",
+      "name": "Mon Coin D'Ici & D'Ailleurs",
+      "category": null,
+      "address": "3806 Boul. Saint-Laurent, Montréal, QC H2W 1X6, Canada",
+      "lat": 45.5154592,
+      "lng": -73.5763792,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Terminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dollarama-3",
+      "name": "Dollarama",
+      "category": null,
+      "address": "3817 Boul. Saint-Laurent, Montréal, QC H2W 1X9, Canada",
+      "lat": 45.515675,
+      "lng": -73.576207,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Sous-sol non accessible\nTerminal de paiement à boutons\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-familiprix-clinique",
+      "name": "Familiprix Clinique",
+      "category": null,
+      "address": "3826 R. Saint-Denis, Montréal, QC H2W 2M2, Canada",
+      "lat": 45.519551,
+      "lng": -73.573183,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe abrupte de 1:06 avec tapis fixé au sol\nAllées très étroites, circulation difficile en fauteuil roulant\nTerminal de paiement tactile et amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-tacos-tin-tan-st-denis",
+      "name": "Tacos Tin Tan (St Denis)",
+      "category": null,
+      "address": "3828 R. Saint-Denis, Montréal, QC H2W 2M2, Canada",
+      "lat": 45.5193737,
+      "lng": -73.5732574,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "Rampe extérieure abrupte de 1:09\nCirculation pouvant être difficile dans le restaurant\nTables et chaises amovibles\nTerrasse accessible avec tables et chaises amovibles\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-harbin-dumpling",
+      "name": "HARBIN DUMPLING",
+      "category": null,
+      "address": "3829 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5197084,
+      "lng": -73.5729963,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Rampe extérieure de 1:29\nTables et chaises intérieures et extérieures amovibles\nTerminal de paiement amovible et tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-zettis-cremerie-creperie",
+      "name": "Zettis crémerie crêperie",
+      "category": null,
+      "address": "3839 Boul. Saint-Laurent, Montréal, QC H2W 1X9, Canada",
+      "lat": 45.515867,
+      "lng": -73.576528,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Seuil de porte haut\nAllées étroites\nTables et chaises amovibles\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-slice-soda",
+      "name": "Slice + Soda",
+      "category": null,
+      "address": "3845 Boul. Saint-Laurent, Montréal, QC H2W 1X6, Canada",
+      "lat": 45.5159852,
+      "lng": -73.5766241,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Tables et chaises hautes uniquement\nTerminal de paiement tactile\nPas de toilettes\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-banque-nationale-du-canada-2",
+      "name": "BANQUE NATIONALE DU CANADA",
+      "category": null,
+      "address": "3850 Boulevard St-Laurent, Montreal, QC H2W 1X6, Canada",
+      "lat": 45.51571,
+      "lng": -73.57707,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles",
+          "Éclairage - lumineux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Toilettes accessibles pour les clients",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-futon-d-or-matelas-naturels",
+      "name": "Futon d'or - Matelas naturels",
+      "category": null,
+      "address": "3855 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5198699,
+      "lng": -73.5733127,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-13",
+        "reviewText": "Rampe extérieure de 1:24\nVestibule de 2 portes vitrées pouvant être maintenues ouvertes par des crochets\nDeuxième étage non accessibles (6 marches), les employés peuvent vous présenter les produits.\nTerminal de paiement tactile et amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dantech",
+      "name": "Dantech",
+      "category": null,
+      "address": "3857 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5198964,
+      "lng": -73.573282,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-26",
+        "reviewText": "Rampe extérieure de 1:12\nEn raison de l’espace restreint, les produits sont présentés par le personnel\nTerminal de paiement amovible et tactile\nAchat en ligne possible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-entrainement-x-fit-saint-laurent",
+      "name": "Entraînement X-Fit Saint-Laurent",
+      "category": null,
+      "address": "3863 Boul. Saint-Laurent studio 201, Montreal, QC H2W 1Y4, Canada",
+      "lat": 45.5161379,
+      "lng": -73.5772577,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "ascenseur": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Ascenseur disponible\nPas de machine d'exercice adaptée\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-manana",
+      "name": "Restaurant Mañana",
+      "category": null,
+      "address": "3863 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5198887,
+      "lng": -73.5734647,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "Rampe extérieure de 1:07\nAccès aux tables extérieures à enjeu  à cause d'une dénivellation entre la rampe extérieure et la terrasse\nFermé lors de notre visite",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ophelie-hats",
+      "name": "Ophelie Hats",
+      "category": null,
+      "address": "3868 Boul. Saint-Laurent, Montréal, QC H2W 1Y2, Canada",
+      "lat": 45.5159592,
+      "lng": -73.5776223,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe abrupte donnant sur un vestibule de 2 portes, difficile d'utilisation en fauteuil roulant.\nPas de toilettes\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-unicone-creme-glacee-a-montreal",
+      "name": "Unicone - Crème glacée à Montréal",
+      "category": null,
+      "address": "3873 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5199381,
+      "lng": -73.5735978,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-26",
+        "reviewText": "Rampe extérieure de 1:13\nVestibule avec 2 portes pouvant être maintenues ouvertes à l’aide de cales et de crochets.\nTables et chaises amovibles dans la véranda\nTerminal de paiement tactile et amovible\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-miracolo",
+      "name": "Miracolo",
+      "category": null,
+      "address": "3891 Boul. Saint-Laurent, Montréal, QC H2W 1X9, Canada",
+      "lat": 45.5162928,
+      "lng": -73.5774731,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Vestibule de 2 portes vitrées, en angle droit\nTables et chaises amovibles\nTerrasse accessible\nRampe longue et abrupte avec main courante pour se rendre aux toilettes\nToilettes accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-theatre-d-aujourd-hui",
+      "name": "Théâtre d'Aujourd'hui",
+      "category": null,
+      "address": "3900 R. Saint-Denis, Montréal, QC H2W 2M2, Canada",
+      "lat": 45.519797,
+      "lng": -73.574158,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Le théâtre était fermé lors de notre visite, nous ne pouvons pas vous fournir les détails.\nLe théâtre s'est engagé dans l'accessibilité universelle, plus d'informations sur son site internet.",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-rotisserie-coco-rico",
+      "name": "Rôtisserie Coco Rico",
+      "category": null,
+      "address": "3907 Boul. Saint-Laurent, Montréal, QC H2W 1Y4, Canada",
+      "lat": 45.5164701,
+      "lng": -73.5777592,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rotisserie et café partageant les mêmes locaux\nTables et chaises amovibles\nToilettes non accessibles\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-brocard",
+      "name": "Brocard",
+      "category": null,
+      "address": "3910 Boul. Saint-Laurent, Montréal, QC H2W 1Y2, Canada",
+      "lat": 45.5163157,
+      "lng": -73.5782889,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Vestibule de 2 portes étroites\nTables et chaises amovibles\nTerrasse accessible\n2 marches pour se rendre aux toilettes non accessible\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-atelier-cone10-cours-de-poterie-pottery-classes",
+      "name": "Atelier Cône10 | Cours de poterie • Pottery classes",
+      "category": null,
+      "address": "3941 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5203897,
+      "lng": -73.5745471,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Rampe extérieure de 1:23\nPorte très lourde, il faut l'ouvrir avec le bouton d'ouverture de porte\nAteliers difficilement accessibles pour les personnes en fauteuil roulant\nPetites toilettes non accessible\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-casa-minhota-resto-portugais-tapas-seafood",
+      "name": "CASA MINHOTA - Resto Portugais - Tapas / Seafood",
+      "category": null,
+      "address": "3959 Boul. Saint-Laurent, Montréal, QC H2W 1Y4, Canada",
+      "lat": 45.5165084,
+      "lng": -73.578133,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Vestibule de 2 portes étroites\nTables et chaises amovibles\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-josephine",
+      "name": "Joséphine",
+      "category": null,
+      "address": "4007 R. Saint-Denis, Montréal, QC H2W 2M4, Canada",
+      "lat": 45.5208826,
+      "lng": -73.5756215,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Rampe extérieure de 1:13\nVestibule en angle de 2 portes\nPassage étroit dans les allées\nTables et chaises amovibles\nTerminal de paiement amovible et tactile\nToilettes trop petites pour se déplacer en fauteuil roulant",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dispatch-coffee",
+      "name": "Dispatch Coffee",
+      "category": null,
+      "address": "4021 Boul. Saint-Laurent, Montréal, QC H2W 1Y4, Canada",
+      "lat": 45.5170266,
+      "lng": -73.5790839,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "mainsCourantes": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe d'entrée abrupte et courte\nUn rampe intérieure longue et abrupte avec main courante permet de se rendre à des tables\nTables et chaises amovibles au rez-de-chaussée\nToilettes accessibles\nTerminal de paiement tactile\nTerrasse accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-logo-sports",
+      "name": "Logo Sports",
+      "category": null,
+      "address": "4040 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5169658,
+      "lng": -73.5796863,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "mainsCourantes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Éclairage - lumineux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Rampe intérieure pour se rendre au commerce\nTerminal de paiement à boutons\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-animalerie-too-zoo-animal-vert-saint-laurent",
+      "name": "Animalerie Too Zoo (Animal vert Saint-Laurent)",
+      "category": null,
+      "address": "4066 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5170902,
+      "lng": -73.580016,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Vestibule étroit\nTerminal de paiement tactile\nPas de toilettes\nBol d'eau disponible à l'extérieur, avec des chaises",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-frenco-cafe-et-vrac",
+      "name": "Frenco Café et Vrac",
+      "category": null,
+      "address": "4072 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5171656,
+      "lng": -73.5801236,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Vestibule étroit avec tapis antidérapant\nTables et chaises amovibles\nPrésence de balançoires\nPartie épicerie difficilement accessible aux personnes ayant des aides à la mobilité (Allées étroites)\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sapa",
+      "name": "Sapa",
+      "category": null,
+      "address": "4074 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5171776,
+      "lng": -73.5802043,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-11",
+        "reviewText": "Tapis antidérapant\nTables et chaises amovibles\nTerminal de paiement à boutons\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-lole-saint-denis",
+      "name": "Lolë Saint-Denis",
+      "category": null,
+      "address": "4075 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5210612,
+      "lng": -73.5762097,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Rampe extérieure de 1:07\nPas de salle d'essayage accessible\nTerminal de paiement amovible et à bouton\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-librairie-planete-bd",
+      "name": "Librairie Planète Bd",
+      "category": null,
+      "address": "4077 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5211129,
+      "lng": -73.5763202,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Allées étroites et obstacle pouvant etre bougé, la circulation peut être difficile\nTerminal de paiement à bouton\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-408-cafe-crepes",
+      "name": "Le 408 café/crêpes",
+      "category": null,
+      "address": "408 Avenue du Mont-Royal E, Montréal, QC H2J 1W1, Canada",
+      "lat": 45.5241559,
+      "lng": -73.5825775,
+      "accessibility": {
+        "level": "accessible",
+        "caracteristiques": [
+          "Accès extérieur uniquement"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-19",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-visique-montreal-rue-st-denis",
+      "name": "Visique - Montréal - rue St-Denis",
+      "category": null,
+      "address": "4081 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5211555,
+      "lng": -73.5762817,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Rampe extérieure de 1:46\nChaises amovibles\nTerminal de paiement tactile et amovible\nSalle d'examen non accessible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-centre-medical-le-plateau",
+      "name": "Centre médical le Plateau",
+      "category": null,
+      "address": "4084 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5171184,
+      "lng": -73.5803533,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-18",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-rona-bois-ideal-inc",
+      "name": "RONA Bois Idéal Inc.",
+      "category": null,
+      "address": "4100 Boul. Saint-Laurent, Montréal, QC H2W 1Y8, Canada",
+      "lat": 45.5171207,
+      "lng": -73.5808387,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-19",
+        "reviewText": "Terminal de paiement à bouton\nTout le commerce n'est pas accessible. Il y a des marches pour se rendre à certaines sections\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-signature-cuts-barber-shop",
+      "name": "Signature Cuts Barber Shop",
+      "category": null,
+      "address": "4122 R. Saint-Denis, Montréal, QC H2W 2M5, Canada",
+      "lat": 45.5210994,
+      "lng": -73.5771127,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe extérieure de 1:14\nSièges amovibles\nFermé lors de notre passage",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-urbanista-resto-bar",
+      "name": "URBANISTA RESTO BAR",
+      "category": null,
+      "address": "4127 Boul. Saint-Laurent, Montréal, QC H2W 1Y7, Canada",
+      "lat": 45.5177001,
+      "lng": -73.5808029,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-19",
+        "reviewText": "Seuil de porte de 150mm pouvant causer des enjeuxSeuil de porte de 150mm pouvant causer des enjeux\nTables et chaises amovibles basses au fond du café. Tables et chaises amovibles hautes à l'avant.\nAllées étroites\nToilettes non accessibles\nTerrasses l'été avec rampe  de 1:7\nCommande en ligne",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-montek-solutions",
+      "name": "Montek Solutions",
+      "category": null,
+      "address": "4129 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5215031,
+      "lng": -73.5772118,
+      "accessibility": {
+        "level": "partiellement",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Rampe extérieure de 1:11\nRampe intérieure et seuil de porte ne suivant pas les normes, abrupte\nTerminal de paiement amovible\nPersonnel sensibilité et très serviable\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-espace-kine-cafe",
+      "name": "Espace Kine Café",
+      "category": null,
+      "address": "4130 R. Saint-Denis, Montréal, QC H2W 2M5, Canada",
+      "lat": 45.5211158,
+      "lng": -73.5772692,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Terminal de paiement amovible et tactile\nGrandes toilettes\nGrande cabinet de traitement avec rable de massage\nPas de lève-personne\nPersonnel formé aux soins pour les personnes handicapées\nMachines d'exercice non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-depanneur-5-lumieres",
+      "name": "Dépanneur 5 Lumières",
+      "category": null,
+      "address": "414 Avenue du Mont-Royal E, Montréal, QC H2J 1W1, Canada",
+      "lat": 45.5241831,
+      "lng": -73.5825485,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Éclairage - faible",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-19",
+        "reviewText": "Assistance requise pour certaines zones\nPas de toilettes\nComptoir élève\nTerminal de paiement non amovible\nPetit seuil de porte",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-piri-piri-plateau",
+      "name": "Piri Piri Plateau",
+      "category": null,
+      "address": "415 Avenue du Mont-Royal E, Montréal, QC H2J 2W1, Canada",
+      "lat": 45.5242726,
+      "lng": -73.5828183,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Toilettes non sexistes",
+          "Évier sans barrière",
+          "Fonctions automatiques"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure\nTables et chaises amovibles\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sqdc-montreal-saint-denis-rachel",
+      "name": "SQDC - Montréal - Saint-Denis - Rachel",
+      "category": null,
+      "address": "4156 R. Saint-Denis, Montréal, QC H2W 2M5, Canada",
+      "lat": 45.521235,
+      "lng": -73.577695,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "Terminal de paiement amovible et à bouton\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-leviter",
+      "name": "Léviter",
+      "category": null,
+      "address": "4159 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5217932,
+      "lng": -73.5775691,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Rampe extérieure de 1:20\nSalle d'essayage non accessible\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-la-binerie-mont-royal",
+      "name": "La Binerie Mont-Royal",
+      "category": null,
+      "address": "4167 R. Saint-Denis, Montréal, QC H2W 2M7, Canada",
+      "lat": 45.5217603,
+      "lng": -73.5776943,
+      "accessibility": {
+        "level": "partiellement"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Fermé lors de notre passage\nLes tables et chaises sont fixées au sol",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-la-petite-dinette",
+      "name": "Restaurant La Petite Dinette",
+      "category": null,
+      "address": "4186 R. Saint-Denis, Montréal, QC H2W 2M5, Canada",
+      "lat": 45.5215845,
+      "lng": -73.5780521,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients",
+          "Fonctions automatiques",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Tables et chaises amovibles\nTerminal de paiement amovible et tactile\nCommande en ligne possible\nGrandes toilettes sans obstacles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-saq-saint-denis-rachel",
+      "name": "SAQ-Saint-Denis - Rachel",
+      "category": null,
+      "address": "4190 R. Saint-Denis, Montréal, QC H2W 2M5, Canada",
+      "lat": 45.521618,
+      "lng": -73.578143,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Vestibule de 2 portes électriques\nRampe extérieure de 1:09\nÉcran tactile pour commander\nPlusieurs terminaux de paiement à bouton fixé, 1 est amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-m-fitness",
+      "name": "M Fitness",
+      "category": null,
+      "address": "4200 Boul. Saint-Laurent, Montréal, QC H2W 1Z3, Canada",
+      "lat": 45.5180007,
+      "lng": -73.5821896,
+      "accessibility": {
+        "level": "accessible",
+        "ascenseur": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-21",
+        "reviewText": "Pas de machines d'exercice adaptées",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-aux-merveilleux-de-fred",
+      "name": "Aux Merveilleux de Fred",
+      "category": null,
+      "address": "4200 R. Saint-Denis, Montréal, QC H2J 2K8, Canada",
+      "lat": 45.5217488,
+      "lng": -73.5784244,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "mainsCourantes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Fonctions automatiques",
+          "Table à langer",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe extérieure de 1:10\nRampe intérieure longue et abrupte avec tapis\nTerminal de paiement tactile et amovible\nAllée étroite\nTables et chaises amovibles\nLe lieu a une accessibilité diminuée par choix d'ajouter des tables et chaises, bloquant l'accès aux toilettes accessibles et rendant la circulation difficile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-trek-bicycle-montreal-plateau-mont-royal",
+      "name": "Trek Bicycle Montreal Plateau Mont-Royal",
+      "category": null,
+      "address": "4210 R. Saint-Denis, Montréal, QC H2J 2K8, Canada",
+      "lat": 45.5217928,
+      "lng": -73.5785959,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "ascenseur": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Évier sans barrière",
+          "Fonctions automatiques",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "2 marches pour se rendre aux vélos et autres produits\nMonte-charge disponible mais en panne lors de notre passage\nAbreuvoir accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-descary-descary-opticiens-et-optometristes",
+      "name": "Descary & Descary Opticiens et Optométristes",
+      "category": null,
+      "address": "4233 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5222268,
+      "lng": -73.5785909,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe extérieure de 1:16\nTables et chaises amovibles\nFermé lors de notre passage",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-caisse-populaire",
+      "name": "CAISSE POPULAIRE",
+      "category": null,
+      "address": "4244 Boulevard St-Laurent, Montreal, QC H2W 1Z3, Canada",
+      "lat": 45.5182,
+      "lng": -73.583,
+      "accessibility": {
+        "level": "accessible",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Surfaces tactiles",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-21",
+        "reviewText": "Seuil de porte pouvant créer des enjeux\nToilettes adaptées pour la clientèle",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-neon-st-denis",
+      "name": "NEON St-Denis",
+      "category": null,
+      "address": "4251 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5222831,
+      "lng": -73.5788868,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-14",
+        "reviewText": "Rampe extérieure de 1:07 avec seuil de porte pouvant causer des enjeux\n\nTerminal de paiement à bouton et amovible\n\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-renaissance-librairie-saint-denis",
+      "name": "Renaissance Librairie Saint-Denis",
+      "category": null,
+      "address": "4257 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5223951,
+      "lng": -73.5789629,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-14",
+        "reviewText": "Rampe extérieure de 1:09\n\nTerminal de paiement à bouton et fixé, il peut se balancer vers l'avant\n\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-garderie-la-cloche",
+      "name": "Garderie La Cloche",
+      "category": null,
+      "address": "4261 Boul. Saint-Laurent, Montréal, QC H2W 1Z4, Canada",
+      "lat": 45.518654,
+      "lng": -73.582706,
+      "accessibility": {
+        "level": "partiellement"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-19",
+        "reviewText": "Nous n'avons pas pu voir l'intérieur",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-thriftstop",
+      "name": "ThriftStop",
+      "category": null,
+      "address": "4261 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5224417,
+      "lng": -73.5790068,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-14",
+        "reviewText": "Seuil de porte pouvant causer des enjeux\nCertaines allées étroites\nSalle d'essayage non accessible\nPas de toilettes\nTerminal de paiement tactile et amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-interversion",
+      "name": "Interversion",
+      "category": null,
+      "address": "4273 Boul. Saint-Laurent, Montréal, QC H2W 1Z4, Canada",
+      "lat": 45.5186786,
+      "lng": -73.5829521,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Éclairage - lumineux",
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe extérieure de 1:12\nToilettes au sous-sol sans ascenseur",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-safiot",
+      "name": "Restaurant SAFIOT",
+      "category": null,
+      "address": "4304 R. Saint-Denis, Montréal, QC H2J 2K8, Canada",
+      "lat": 45.5223338,
+      "lng": -73.5799352,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Spacieux",
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Rampe extérieure de 1:08 (abrupte)\nTables et chaises amovibles\nTerminal de paiement amovible et tactile\nToilettes non accessibles\nTables et chaises extérieures accessibles\nCommande en ligne et livraison possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-carre-blanc-montreal",
+      "name": "Carré Blanc Montréal",
+      "category": null,
+      "address": "4311 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5227157,
+      "lng": -73.5797765,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-14",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-l-arepa-country-inc",
+      "name": "L'Arepa country inc",
+      "category": null,
+      "address": "4319 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.5227507,
+      "lng": -73.5798399,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Terminal de paiement tactile et amovible\nTables et chaises intérieures et extérieures amovibles\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-bar-darling",
+      "name": "Le Bar Darling",
+      "category": null,
+      "address": "4328 Boul. Saint-Laurent, Montréal, QC H2W 1Z3, Canada",
+      "lat": 45.518842,
+      "lng": -73.584071,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Entrée alternative",
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-10-10",
+        "reviewText": "Entrée accessible sur le côté avec une rampe amovible abrupte\nTables et chaises amovibles\nTerrasse accessible l'été\nToilettes accessibles à l'entrée\nCirculation pouvant être difficile selon l'achalandage\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cyber-vintage",
+      "name": "Cyber Vintage ★",
+      "category": null,
+      "address": "4329 R. Saint-Denis, Montréal, QC H2J 2K9, Canada",
+      "lat": 45.522903,
+      "lng": -73.580071,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-05",
+        "reviewText": "Rampe extérieure de 1:34\nPorte automatique avec bouton situé à gauche\nSalle d'essayage non accessible\nTerminal de paiement amovible de type Square relié à un cellulaire\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ceramic-cafe-studio-montreal",
+      "name": "Céramic Café Studio Montréal",
+      "category": null,
+      "address": "4338 R. Saint-Denis, Montréal, QC H2J 2K8, Canada",
+      "lat": 45.5226123,
+      "lng": -73.5804882,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-31",
+        "reviewText": "Rampe extérieure de 1:03\nAllées très étroites, circulation très difficile en fauteuil\nTables séparées par des cloisons basses, pas accessible pour les personnes en fauteuil roulant, préférez les tables qui ne le sont pas\nLa plupart des accessoires pour faire de la céramique ne sont pas accessibles\nTerminal de paiement amovible\nRecommandé de réserver d'avance et de choisir des heures à faible affluence\nNous n'avons pas pu vérifier les toilettes mais elles ont le pictogramme ♿️",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-caisse-populaire-2",
+      "name": "CAISSE POPULAIRE",
+      "category": null,
+      "address": "435 Avenue du Mont-Royal E, Montreal, QC H2J 1W2, Canada",
+      "lat": 45.52459,
+      "lng": -73.58293,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles",
+          "Braille",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-02",
+        "reviewText": "Rampe extérieure de 1:20\nRampe intérieure\nDistributeurs tactiles avec prise casque et braille\nToilettes accessibles pour les clients",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-artist-alley-shop",
+      "name": "Artist Alley Shop",
+      "category": null,
+      "address": "4357 Boul. Saint-Laurent, Montréal, QC H2W 1Z8, Canada",
+      "lat": 45.5192608,
+      "lng": -73.5841736,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "2ème étage non accessible avec un escalier pour se rendre\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-schreter-s-clothing-and-footwear",
+      "name": "Schreter's Clothing and Footwear",
+      "category": null,
+      "address": "4358 Boul. Saint-Laurent, Montréal, QC H2W 1Z5, Canada",
+      "lat": 45.5189709,
+      "lng": -73.5842998,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Vestibule de 4 portes non électriques\nCertaines allées étroites\nPas de toilettes\nTerminal de paiement tactile\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-meubles-chevous",
+      "name": "Meubles Chévous",
+      "category": null,
+      "address": "4375 Boul. Saint-Laurent, Montréal, QC H2W 1Z8, Canada",
+      "lat": 45.5193369,
+      "lng": -73.5842722,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Vestibule étroit de 4 portes\n2ème etage non accessible\nTerminal de paiement tactile\nPas de toilettes\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-renaud-bray",
+      "name": "Renaud-Bray",
+      "category": null,
+      "address": "4380 R. Saint-Denis, Montréal, QC H2J 2L1, Canada",
+      "lat": 45.522977,
+      "lng": -73.581083,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "ascenseur": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Vestibule avec deux portes électriques à l'entrée et à la sortie\nAllées très étroites\nLarge monte-charge à l'arrière du commerce, derrière une porte barrée, utilisable avec un employé du magazin\nTerminal de paiement à boutons\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sarah-tom",
+      "name": "Sarah & Tom",
+      "category": null,
+      "address": "4383 R. Saint-Denis, Montréal, QC H2J 2L2, Canada",
+      "lat": 45.5232842,
+      "lng": -73.5810217,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-05",
+        "reviewText": "Rampe extérieure de 1:15\nTerminal de paiement amovible à bouton\nPrésence de 1 table et 4 chaises amovibles\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-kelli",
+      "name": "Kelli",
+      "category": null,
+      "address": "4396 Boul. Saint-Laurent, Montréal, QC H2W 1Z5, Canada",
+      "lat": 45.5192576,
+      "lng": -73.5849851,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Terminal de paiement tactile\nToilettes accessibles mais avec des obstacles amovibles pour se rendre\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-nail-art",
+      "name": "Nail Art",
+      "category": null,
+      "address": "4398 R. Saint-Denis, Montréal, QC H2J 2L1, Canada",
+      "lat": 45.5231865,
+      "lng": -73.5815305,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Rampe extérieure de 1:16\nIntérieure étroit et il est difficile de circuler en fauteuil roulant\nToilettes non accessibles\nTerminal de paiement amovible et tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-shop-sante-montreal",
+      "name": "Shop Santé Montréal",
+      "category": null,
+      "address": "4399 R. Saint-Denis, Montréal, QC H2J 2L2, Canada",
+      "lat": 45.5234512,
+      "lng": -73.5813155,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-05",
+        "reviewText": "Rampe extérieure de 1:13 située à plusieurs mètres de l'entrée du commerce (devant le 4415)\nCirculation pouvant être difficile dans certaines allées\nTerminal de paiement tactile et amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-couche-tard-2",
+      "name": "Couche - Tard",
+      "category": null,
+      "address": "440 Avenue du Mont-Royal E, Montréal, QC H2J 1W1, Canada",
+      "lat": 45.524407,
+      "lng": -73.5823186,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-19",
+        "reviewText": "Assistance requise pour certaines zones\nPas de toilettes\nRampe longue à pente douce 1:15 ou 7%\nSonnette sur la porte d'entrée\nComptoir élève\nTerminal de paiement non amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-bijouterie-flora",
+      "name": "Bijouterie Flora",
+      "category": null,
+      "address": "4406 R. Saint-Denis, Montréal, QC H2J 2L1, Canada",
+      "lat": 45.5232391,
+      "lng": -73.5816968,
+      "accessibility": {
+        "level": "accessible",
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Porte fermée et s'ouvre avec une sonnette\nTerminal de paiement amovible et tactile\nPas de toilettes\nAchat en ligne disponible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-valet-d-coeur",
+      "name": "Le Valet d'Coeur",
+      "category": null,
+      "address": "4408 R. Saint-Denis, Montréal, QC H2J 2L1, Canada",
+      "lat": 45.523281,
+      "lng": -73.581742,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-30",
+        "reviewText": "Rampe extérieure de 1:19\nTerminal de paiement amovible et avec des boutons\nAllées étroites\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-rogers",
+      "name": "Rogers",
+      "category": null,
+      "address": "4413 R. Saint-Denis, Montréal, QC H2J 2L2, Canada",
+      "lat": 45.5235061,
+      "lng": -73.5814668,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Rampe extérieure de 1:13 située à plusieurs mètres de l'entrée du commerce (devant le 4415)\nVestibule de 2 portes vitrées\n2ème porte fermée en tout temps, il faut appuyer sur la sonnette pour entrer.\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-studio-k-dermo-esthetique",
+      "name": "Studio K Dermo -esthétique",
+      "category": null,
+      "address": "4439 R. Saint-Denis, Montréal, QC H2J 2L2, Canada",
+      "lat": 45.5236976,
+      "lng": -73.5819224,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Grande salle de traitement pouvant accueillir une personne en fauteuil roulant\nPas de lève-personne\nTerminal de paiement amovible et tactile\nToilettes non accessibles\nMarches pour se rendre aux toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-allo-mon-coco-plateau-mont-royal",
+      "name": "Allô mon Coco Plateau-Mont-Royal",
+      "category": null,
+      "address": "4448 Boul. Saint-Laurent, Montréal, QC H2W 1Z5, Canada",
+      "lat": 45.519748,
+      "lng": -73.586052,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Longue rampe extérieure de 1:18\nVestibule de 2 portes\nTables et chaises amovibles et bancs fixes\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mcdonald-s",
+      "name": "McDonald’s",
+      "category": null,
+      "address": "4490 R. Saint-Denis, Montréal, QC H2J 2L1, Canada",
+      "lat": 45.523748,
+      "lng": -73.582889,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Surfaces tactiles",
+          "Fonctions automatiques",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-19",
+        "reviewText": "Rampe courte et abrupte.\nPorte électrique avec bouton, celui de l'intérieur était brisé lors de notre visite.\nPrésence de banquette, de chaise amovible, de tables fixes et de tables hautes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-a-w-canada-2",
+      "name": "A&W Canada",
+      "category": null,
+      "address": "4501 R. Saint-Denis, Montréal, QC H2J 2L4, Canada",
+      "lat": 45.524128,
+      "lng": -73.582952,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-19",
+        "reviewText": "Petit seuil de porte\nSonnette extérieure brisée lors de notre visite\nTables et chaises non amovibles\nTerminal de paiement non amovible lors de notre visite",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mont-tacos-saint-denis",
+      "name": "Mont Tacos - Saint-Denis",
+      "category": null,
+      "address": "4505 R. Saint-Denis, Montréal, QC H2J 2L4, Canada",
+      "lat": 45.5242734,
+      "lng": -73.5830168,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-14",
+        "reviewText": "Banquette en bois\nQuelques tables et chaises amovibles situées au fond du restaurant\nTerminal de paiement tactile\nToilettes accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-national-bank",
+      "name": "National Bank",
+      "category": null,
+      "address": "4506 R. Saint-Denis, Montréal, QC H2J 2L3, Canada",
+      "lat": 45.5239113,
+      "lng": -73.5834019,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "assistanceAuditive": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Braille",
+          "Comptoirs abaissés",
+          "Service clients",
+          "Spacieux",
+          "Surfaces tactiles",
+          "Fonctions automatiques",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-07-16",
+        "reviewText": "Prise pour écouteurs",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-hof-kelsten",
+      "name": "Hof Kelsten",
+      "category": null,
+      "address": "4524 Boul St-Laurent, Montréal, QC H2T 1R3, Canada",
+      "lat": 45.52038,
+      "lng": -73.58701510000003,
+      "accessibility": {
+        "level": "accessible",
+        "menuNumerique": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Vestibule en angle droit étroit avec 2 portes\nTables et chaises amovibles\nComptoir haut\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-planete-claw",
+      "name": "Planète Claw",
+      "category": null,
+      "address": "4526 R. Saint-Denis, Montréal, QC H2J 2L3, Canada",
+      "lat": 45.5240521,
+      "lng": -73.583697,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "Rampe extérieure de 1:10\n2 rampes intérieures en aluminium\nMachine de jeux difficilement accessibles pour une personne en fauteuil roulant\nTerminal de paiement amovible tactile\nToilettes en réparation lors de notre passage",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-aliments-viens",
+      "name": "Aliments Viens",
+      "category": null,
+      "address": "4556b Boul. Saint-Laurent, Montréal, QC H2T 1R3, Canada",
+      "lat": 45.520657,
+      "lng": -73.5879266,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Terminal de paiement tactile\nPas de toilettes\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-fat-cat-bar-billard",
+      "name": "Fat Cat bar billard",
+      "category": null,
+      "address": "4560 Boul. Saint-Laurent, Montréal, QC H2T 1R3, Canada",
+      "lat": 45.5207235,
+      "lng": -73.5879788,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe extérieure de 1:7\nTables et chaises hautes\nIl y a une zone avec des tables basses avec 1 marche pour se rendre\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-structube-saint-denis",
+      "name": "Structube Saint-Denis",
+      "category": null,
+      "address": "4560 Rue Saint-Denis, Avenue du Mont-Royal E, Montréal, QC H2J 2L3, Canada",
+      "lat": 45.524233,
+      "lng": -73.584163,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Comptoirs abaissés",
+          "Éclairage - lumineux",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-16",
+        "reviewText": "Toilettes accessibles, des obstacles amovibles étaient sur le chemin lors de notre passage\nTerminal de paiement amovible et à bouton",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-nantel-musique",
+      "name": "Nantel Musique",
+      "category": null,
+      "address": "4590 Boul. Saint-Laurent, Montréal, QC H2T 1R3, Canada",
+      "lat": 45.520751,
+      "lng": -73.58829,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe intérieure abrupte de 1:8 avec tapis\nLong vestibule avec 2 portes\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-dollarama-4",
+      "name": "Dollarama",
+      "category": null,
+      "address": "4590 R. Saint-Denis, Montréal, QC H2J 2L3, Canada",
+      "lat": 45.524773,
+      "lng": -73.584961,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Vestibule de 3 portes vitrées et électrique avec boutons d'ouverture de porte\nTerminals de paiement fixes et à bouton\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-la-matraca",
+      "name": "La Matraca",
+      "category": null,
+      "address": "4607 R. Saint-Denis, Montréal, QC H2J 2L4, Canada",
+      "lat": 45.5247333,
+      "lng": -73.5841722,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-05",
+        "reviewText": "Rampe extérieure de 1:26\nTables et chaises amovibles\nGrandes toilettes accessibles\nTerrasse accessible avec tables et chaises amovibles\nTerminal de paiement à bouton et amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cafe-melbourne",
+      "name": "Café Melbourne",
+      "category": null,
+      "address": "4615 Boul St-Laurent, Montréal, QC H2T 1R2, Canada",
+      "lat": 45.5211281,
+      "lng": -73.58808060000001,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe extérieure\nNous n'avons pas pu voir l'intérieur, les allées semblent étroites et les déplacements difficiles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mala-mtl",
+      "name": "Mala Mtl",
+      "category": null,
+      "address": "4665 Boul. Saint-Laurent, Montréal, QC H2T 1R2, Canada",
+      "lat": 45.5214706,
+      "lng": -73.5889171,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Porte d'entrée lourde\nVestibule de 2 portes avec un banc qui peut gêner à se déplacer\nSalle d'essayage pouvant s'agrandir pour devenir accessible\nTerminal de paiement tactile\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mr-crousty",
+      "name": "Mr. Crousty",
+      "category": null,
+      "address": "4675 Boul. Saint-Laurent, Montréal, QC H2T 1R2, Canada",
+      "lat": 45.5215338,
+      "lng": -73.5890893,
+      "accessibility": {
+        "level": "partiellement",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Surfaces tactiles",
+          "Sièges accessibles",
+          "Service clients",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Porte d'entrée sans poignée à notre passage\nComptoir haut\nTablette tactile sans mode Accessibilité\nTables et chaises amovibles\nTerminal de paiement tactile\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-restaurant-spicy-grille",
+      "name": "Restaurant Spicy Grille",
+      "category": null,
+      "address": "4723 R. Saint-Denis, Montréal, QC H2J 2L5, Canada",
+      "lat": 45.5254298,
+      "lng": -73.5854767,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe extérieure longue et abrupte de 1:06\nFermé lors de notre passage",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-centre-de-sante-dentaire-st-denis",
+      "name": "Centre de Santé Dentaire St-Denis",
+      "category": null,
+      "address": "4729 R. Saint-Denis, Montréal, QC H2J 2L5, Canada",
+      "lat": 45.5254767,
+      "lng": -73.5856833,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-20",
+        "reviewText": "Rampe extérieure de 1:09\nFermé lors de notre passage",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-salon-m2",
+      "name": "Salon M2",
+      "category": null,
+      "address": "4733 R. Saint-Denis, Montréal, QC H2J 2L6, Canada",
+      "lat": 45.5256022,
+      "lng": -73.5857645,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Rampe extérieure de 1:16\nTerminal de paiement amovible et tactile\nIl y a une marche pour se rendre à la zone de lavage des cheveux\nLes toilettes ne sont pas accessibles, elles sont au fond du salon, il faut franchir la zone de lavage des cheveux pour s'y rendre",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ongles-sailor-moon",
+      "name": "Ongles Sailor Moon",
+      "category": null,
+      "address": "4745 R. Saint-Denis, Montréal, QC H2J 2L5, Canada",
+      "lat": 45.5255069,
+      "lng": -73.585922,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-10-17",
+        "reviewText": "Le salon était fermé lors de passage\nRampe extérieure de 1:31\nEspace suffisant pour circuler en fauteuil roulant",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-rachelle-bery",
+      "name": "RACHELLE BÉRY",
+      "category": null,
+      "address": "4810 Boulevard St-Laurent, Montreal, QC H2T 1R5, Canada",
+      "lat": 45.52143,
+      "lng": -73.58976,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Comptoirs abaissés"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Certaines allées étroites\nTerminal de paiement à boutons et fixés à la caisse\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-tendances-concept-montreal",
+      "name": "Tendances Concept Montréal",
+      "category": null,
+      "address": "4823 Boul. Saint-Laurent, Montréal, QC H2T 1R6, Canada",
+      "lat": 45.5219838,
+      "lng": -73.5901034,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe extérieure de 1:24\nCertaines allées étroites\nTerminal de paiement à bouton\nPas de toilettes\nCommande en ligne possible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-casa-del-popolo",
+      "name": "Casa del Popolo",
+      "category": null,
+      "address": "4873 Boul Saint-Laurent, Montréal QC, Canada",
+      "lat": 45.5220694,
+      "lng": -73.5902681,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe intérieure abrupte\nTables et chaises amovibles\nCouloir pour se rendre à la salle de spectacle très étroit\nToilettes non accessible\nTerrasse accessible mais avec une rampe courte très abrupte\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-theatre-espace-go",
+      "name": "Théâtre ESPACE GO",
+      "category": null,
+      "address": "4890 Boul. Saint-Laurent, Montréal, QC H2T 1R5, Canada",
+      "lat": 45.5220224,
+      "lng": -73.5909498,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "ascenseur": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Comptoir de vente haut\nSalle de spectacle accessible via un monte-charge\nSièges larges disponibles et espaces réservés",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-couche-tard-3",
+      "name": "Couche-Tard",
+      "category": null,
+      "address": "4910 Boul. Saint-Laurent, Montréal, QC H2T 1R5, Canada",
+      "lat": 45.5222206,
+      "lng": -73.5912732,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Rampe extérieure de 1:8\nAllées étroites\nTables et chaises amovibles\nTerminal de paiement à bouton et fixé\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pjc-061",
+      "name": "PJC 061",
+      "category": null,
+      "address": "501 Avenue du Mont-Royal E, Montreal, QC H2J 1W6, Canada",
+      "lat": 45.52524,
+      "lng": -73.58221,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:11\nGrand vestibule de 3 portes électriques\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-medicus-st-laurent",
+      "name": "Médicus St-Laurent",
+      "category": null,
+      "address": "5050 Boul. Saint-Laurent, Montréal, QC H2T 1R7, Canada",
+      "lat": 45.5228043,
+      "lng": -73.5926144,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "stationnement": true,
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Évier sans barrière",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Tables et chaises basses et amovibles\nCertaines allées étroites\nTerminal de paiement tactile",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sqdc-montreal-saint-laurent-mile-end",
+      "name": "SQDC - Montréal - Saint-Laurent (Mile End)",
+      "category": null,
+      "address": "5060 Boul. Saint-Laurent, Montréal, QC H2T 1R7, Canada",
+      "lat": 45.522854,
+      "lng": -73.592761,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "mainsCourantes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2026-09-22",
+        "reviewText": "Terminal de paiement à bouton\nCatalogue portatif disponible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-55-mont-royale",
+      "name": "55 MONT ROYALE",
+      "category": null,
+      "address": "55 Avenue du Mont-Royal E, Montreal, QC H2T 1N6, Canada",
+      "lat": 45.52079,
+      "lng": -73.58603,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-librairie-l-echange",
+      "name": "Librairie l'Échange",
+      "category": null,
+      "address": "713 Avenue du Mont-Royal E, Montréal, QC H2J 1W7, Canada",
+      "lat": 45.5254644,
+      "lng": -73.5818584,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-30",
+        "reviewText": "Rampe courte 1:9\nTerminal amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-seduction-plateau",
+      "name": "Séduction (Plateau)",
+      "category": null,
+      "address": "723 Avenue du Mont-Royal E, Montréal, QC H2J 1W7, Canada",
+      "lat": 45.525575,
+      "lng": -73.581716,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-11",
+        "reviewText": "Vestibule de 2 portes, la porte intérieure est toujours ouverte\nRampe longue de 1:8\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-taverne-les-torches",
+      "name": "Taverne Les Torchés",
+      "category": null,
+      "address": "74 Avenue du Mont-Royal E, Montréal, QC H2T 1N7, Canada",
+      "lat": 45.5208499,
+      "lng": -73.5855943,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Évier sans barrière"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-02",
+        "reviewText": "Rampe extérieure de 1:11\nTerminal de paiement amovible\nPetite zone accessible en fauteuil roulant\nTables et chaises hautes\nLes tables et chaises basses sont sur un palier d'une marche, il est possible de les bouger dans la zone accessible.\nIl est conseillé de réserver d'avance et d'indiquer ses besoins\nTerrasse accessible l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-starbucks",
+      "name": "Starbucks",
+      "category": null,
+      "address": "751 Avenue du Mont-Royal E, Montréal, QC H2J 1W8, Canada",
+      "lat": 45.5256919,
+      "lng": -73.5816177,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cafe-neve",
+      "name": "Café Névé",
+      "category": null,
+      "address": "781 Avenue du Mont-Royal E, Montréal, QC H2J 1W8, Canada",
+      "lat": 45.5259243,
+      "lng": -73.5814209,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Terminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-panda-thai",
+      "name": "Panda Thai",
+      "category": null,
+      "address": "783 Avenue du Mont-Royal E, Montréal, QC H2J 1W8, Canada",
+      "lat": 45.5259771,
+      "lng": -73.581489,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Terminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-bouquinerie-du-plateau-la",
+      "name": "Bouquinerie Du Plateau (La)",
+      "category": null,
+      "address": "799 Avenue du Mont-Royal E, Montréal, QC H2J 1W9, Canada",
+      "lat": 45.5261456,
+      "lng": -73.5812961,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Rampe longue à pente douce\nVestibule à deux portes\nAllée étroite\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-l-intervalle-mont-royal",
+      "name": "L'Intervalle Mont Royal",
+      "category": null,
+      "address": "806 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.525795,
+      "lng": -73.580966,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:7 avec petite marche, de l'aide peut etre requis pour la franchir\nTerminal de paiement amovible\nPas de toilettes\nAchat en ligne",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-easyfinanciere",
+      "name": "easyfinanciere",
+      "category": null,
+      "address": "809 Mont-Royal Ave E #807, Montreal, QC H2J 1W9, Canada",
+      "lat": 45.526196,
+      "lng": -73.581202,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-hexagone",
+      "name": "Hexagone",
+      "category": null,
+      "address": "819 Avenue du Mont-Royal E, Montréal, QC H2J 1W9, Canada",
+      "lat": 45.5262676,
+      "lng": -73.5811615,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Comptoirs abaissés",
+          "Service clients",
+          "Spacieux"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-01",
+        "reviewText": "Rampe courte de 1:8",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-multimags",
+      "name": "Multimags",
+      "category": null,
+      "address": "825 Avenue du Mont-Royal E, Montréal, QC H2J 1W9, Canada",
+      "lat": 45.5262742,
+      "lng": -73.5810297,
+      "accessibility": {
+        "level": "partiellement",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Vestibule à deux portes\nAllée étroite\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-acuitis-opticien-optometriste-mont-royal",
+      "name": "ACUITIS Opticien & Optométriste Mont-Royal",
+      "category": null,
+      "address": "829 Avenue du Mont-Royal E, Montréal, QC H2J 1W9, Canada",
+      "lat": 45.5263643,
+      "lng": -73.581027,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Langage des signes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-09-27",
+        "reviewText": "Interprète en lsq sur rendez-vous\nDeux marches intérieures pour accéder aux examens\nRampe amovible courte et abrupte\nToilettes non accessibles\nTerminal sans fil",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-patio-bar-laitier",
+      "name": "Le Patio bar laitier",
+      "category": null,
+      "address": "836 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.525982,
+      "lng": -73.58075,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:11\nFermée lors de notre visite en novembre 2024",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-kinton-ramen-mont-royal",
+      "name": "KINTON RAMEN MONT-ROYAL",
+      "category": null,
+      "address": "837 Avenue du Mont-Royal E, Montréal, QC H2J 1W9, Canada",
+      "lat": 45.5264495,
+      "lng": -73.5810496,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Éclairage - faible",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-01",
+        "reviewText": "Rampe longue de 1:7\nToilettes au sous-sol sans ascenseur\nChaises et tables amovibles\nTerminal sans fil\nTerrasse accessible l'été",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-ciao-amore-cafe",
+      "name": "Ciao Amore Café",
+      "category": null,
+      "address": "838 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.5260495,
+      "lng": -73.5808193,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Spacieux",
+          "Table à langer",
+          "Toilettes non sexistes"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure 1:13\nLes propriétaires ont fait attention à rendre leur café accessibles\nÉvier de la toilettes avec une petite armoires en dessous\nTerminal de paiement portable",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-boudoir-cafe-bar-inc",
+      "name": "Le Boudoir café-bar Inc",
+      "category": null,
+      "address": "850 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.5261797,
+      "lng": -73.5806365,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "menuNumerique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Éclairage - faible"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:15\nPeut être difficile de circuler quand il y a du monde\nToilettes adaptées n'étant pas au norme et difficile d'accès (par les toilettes des hommes)\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-boulangerie-premiere-moisson-plateau-mont-royal",
+      "name": "Boulangerie Première Moisson - Plateau-Mont-Royal",
+      "category": null,
+      "address": "860 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.5263418,
+      "lng": -73.5805786,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients",
+          "Toilettes non sexistes",
+          "Évier sans barrière",
+          "Table à langer"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:6\nGrand vestibule de 4 portes\nTables et chaises amovibles\nTerminal de paiement amovible\nToilettes ouvrables par une clé",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-inter-marche",
+      "name": "INTER-MARCHE",
+      "category": null,
+      "address": "89 Avenue du Mont-Royal E, Montreal, QC H2T 1N6, Canada",
+      "lat": 45.52109,
+      "lng": -73.58584,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:12\nVestibule de 3 portes électriques\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-notre-boeuf-de-grace",
+      "name": "Notre-Boeuf-De-Grâce",
+      "category": null,
+      "address": "900 Avenue du Mont-Royal E, Montréal, QC H2J 1X2, Canada",
+      "lat": 45.5264899,
+      "lng": -73.580349,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "toilettes": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure de 1:9\nGrand rideau coupe froid l'hiver derrière la porte d'entrée\nTables et chaises amovibles\nTerminal de paiement amovible\n2e étage non accessible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-paris-pas-cher",
+      "name": "Paris Pas Cher",
+      "category": null,
+      "address": "916 Avenue du Mont-Royal E, Montréal, QC H2J 1X2, Canada",
+      "lat": 45.5265646,
+      "lng": -73.5803278,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Pas de toilettes\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-le-mekong",
+      "name": "Le Mēkong",
+      "category": null,
+      "address": "921 Avenue du Mont-Royal E, Montréal, QC H2J 1X3, Canada",
+      "lat": 45.5268438,
+      "lng": -73.5804779,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "plain-pied",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-12-31",
+        "reviewText": "Rampe extérieure de 1:14\nTables et chaises amovibles\nTerminal de paiement amovible",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-l-avenue",
+      "name": "L'Avenue",
+      "category": null,
+      "address": "922 Avenue du Mont-Royal E, Montréal, QC H2J 1X1, Canada",
+      "lat": 45.526695,
+      "lng": -73.580273,
+      "accessibility": {
+        "level": "partiellement"
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Seuil de porte pouvant être monté avec de l'aide",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-sushi-depanneur",
+      "name": "Sushi Dépanneur",
+      "category": null,
+      "address": "928 Avenue du Mont-Royal E, Montréal, QC H2J 1X2, Canada",
+      "lat": 45.5267046,
+      "lng": -73.5801786,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe intérieure avec tapis\nPlastique bloquant le froid à l'entrée\nTerminal de paiement amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-spicebros-mont-royal",
+      "name": "Spicebros Mont-Royal",
+      "category": null,
+      "address": "929 Avenue du Mont-Royal E, Montréal, QC H2J 1X3, Canada",
+      "lat": 45.5269273,
+      "lng": -73.5804466,
+      "accessibility": {
+        "level": "partiellement",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-01",
+        "reviewText": "Grand Vestibule à 2 portes\nRampe longue de 1:7\nTerminal sans fil\nTables et chaises amovibles\nTables hautes et basses\nMenu numérique et toilettes en construction lors de la visite",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-alberto-bijoux",
+      "name": "Alberto Bijoux",
+      "category": null,
+      "address": "930 Avenue du Mont-Royal E, Montréal, QC H2J 1X2, Canada",
+      "lat": 45.5267855,
+      "lng": -73.5801092,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Rampe extérieure et intérieure\nTerminal amovible\nPas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-saq-express",
+      "name": "SAQ Express",
+      "category": null,
+      "address": "940 Avenue du Mont-Royal E, Montréal, QC H2J 1X2, Canada",
+      "lat": 45.52683,
+      "lng": -73.579994,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "porteAutomatique": true,
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-11-29",
+        "reviewText": "Pas de toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-cafe-americano",
+      "name": "Café Americano",
+      "category": null,
+      "address": "957 Avenue du Mont-Royal E, Montréal, QC H2J 1X4, Canada",
+      "lat": 45.5272568,
+      "lng": -73.5802125,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "menuNumerique": true,
+        "caracteristiques": [
+          "Service clients",
+          "Table à langer",
+          "Toilettes non sexistes",
+          "Sièges accessibles"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-01",
+        "reviewText": "Rampe courte de 1:9\nTables et chaises amovibles\nTerminal amovible\nTerrasse accessible l'été avec une rampe courte",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-mayhem-traiteur-catering",
+      "name": "Mayhem Traiteur Catering",
+      "category": null,
+      "address": "H2j2l2, 4433 Saint Denis St, Montreal, QC H2J 2L2, Canada",
+      "lat": 45.5236775,
+      "lng": -73.5818662,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Sièges accessibles",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-07",
+        "reviewText": "Rampe extérieure de 1:19\nVestibule de 2 portes vitrées\nTables et chaises amovibles\nTerrasse non accessible\nTerminal de paiement amovible et tactile\nToilettes non accessibles",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-magasin-videotron",
+      "name": "Magasin Vidéotron",
+      "category": null,
+      "address": "Pignon sur rue, 1465 Avenue du Mont-Royal E, Montréal, QC H2J 1Y9, Canada",
+      "lat": 45.5311814,
+      "lng": -73.5764757,
+      "accessibility": {
+        "level": "accessible",
+        "entree": "rampe",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Spacieux",
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2024-10-18",
+        "reviewText": "Rampe intérieure douce de 1:13\nBol d'eau disponible pour les chiens\nTerminal amovible\nPas de Toilettes",
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "pa-pierres-d-ailleurs",
+      "name": "Pierres d'Ailleurs",
+      "category": null,
+      "address": "R. Saint-Denis #4377, Montréal, QC H2J 2L2, Canada",
+      "lat": 45.523297,
+      "lng": -73.580922,
+      "accessibility": {
+        "level": "accessible",
+        "animauxAssistance": true,
+        "caracteristiques": [
+          "Service clients"
+        ]
+      },
+      "source": {
+        "reviewer": "Promo-Accès",
+        "date": "2025-09-06",
+        "reviewText": "Rampe extérieure de 1:18\nForte odeur d'encens\nAllées étroites\nBeaucoup de pierres et bijoux fragiles dans les étagère\nTerminal de paiement amovible tactile\n2ème étage non accessible, le personnel peut vous apporter les produits",
+        "reviewUrl": null
+      }
+    }
+  ]
+}

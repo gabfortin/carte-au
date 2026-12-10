@@ -36,7 +36,7 @@ ici, par fichier ; chacune est rattachée à la ligne de code qu'elle précédai
 ## `index.html`
 
 - `<link rel="stylesheet" href="vendor/carte/maplibre-gl.css" />` : Composant de carte commun (API de Leaflet dessinée par MapLibre, fond OpenFreeMap), hébergé dans le dépôt
-- `<div class="header-search" role="search" hidden>` : Recherche de commerces retirée pour l'instant (Gabriel, 19 novembre 2026). Le code reste en place (js/app.js) : enlever « hidden » pour la remettre.
+- `<div class="header-search" role="search">` : Recherche de commerces, remise le 10 décembre 2026 (masquée du 19 novembre au 10 décembre).
 - `<button type="button" class="about-btn" id="about-btn" aria-label="À p` : Bouton « i » tout à droite, en dernier (MAP-DESIGN-SYSTEM.md, « Structure de la page »)
 
 ## `js/app.js`

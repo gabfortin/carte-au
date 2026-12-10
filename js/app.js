@@ -233,8 +233,9 @@ function commercePopup(c) {
       ${field("Assistance auditive", boolLabel(a.assistanceAuditive))}
       ${field("Toilettes accessibles", boolLabel(a.toilettes))}
       ${field("Stationnement", boolLabel(a.stationnement))}
+      ${bulletField("Autres caractéristiques", a.caracteristiques)}
       ${field("Notes", a.notes)}
-      ${reviewBlock(c.source?.reviewText, c.source?.reviewer, c.source?.reviewUrl)}
+      ${reviewBlock(c.source?.reviewText, c.source?.reviewer, null)}
       ${imagesGallery(c.images)}
     </div>
   `;
@@ -470,7 +471,7 @@ const LAYER_INFO = {
       "Toilettes, terrasse, salle d'essayage, terminal de paiement, menu numérique, assistance auditive",
       "Extrait de l'avis et photos, lorsque disponibles",
     ],
-    process: `Chaque fiche reprend un avis d'accessibilité publié par ${externalLink("https://www.google.com/maps/contrib/100918280676331873494", "Promo-Accès sur Google Maps")}. L'avis est retranscrit à la main ; un point qu'il ne mentionne pas est laissé vide.`,
+    process: `Chaque fiche reprend un avis d'accessibilité de Promo-Accès, mandaté par l'arrondissement du Plateau-Mont-Royal pour visiter les commerces de la rue Saint-Denis, du boulevard Saint-Laurent et de l'avenue du Mont-Royal. Le texte de l'avis est repris tel quel, avec la cote et les caractéristiques notées lors de la visite. Quelques avis viennent de ${externalLink("https://www.google.com/maps/contrib/100918280676331873494", "Promo-Accès sur Google Maps")}. Un point que l'avis ne mentionne pas est laissé vide.`,
     template: "ajouter-commerce.yml",
   },
   terrasses: {
@@ -596,7 +597,7 @@ const LAYER_CONFIG = [
     key: "commerces",
     label: "Commerces Promo-Accès",
     group: "commerce",
-    file: "data/commerces.json",
+    files: ["data/commerces.json", "data/commerces-promo-acces.json"],
     defaultVisible: true,
     color: ["#7dd3fc", "#0284c7"],
     icon: ICONS.commerce,
@@ -977,7 +978,7 @@ function renderLayerPaths(config, items) {
   });
 }
 
-const MAX_SEARCH_RESULTS = 20;
+const MAX_SEARCH_RESULTS = 100;
 
 const searchStatusEl = document.getElementById("search-status");
 
@@ -1061,16 +1062,21 @@ function hideSearchResults() {
   searchResultsEl.hidden = true;
 }
 
+function normaliserRecherche(texte) {
+  return (texte || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[-'’]/g, " ").replace(/\s+/g, " ").trim();
+}
+
 function applySearch() {
   const query = searchInput.value.trim().toLowerCase();
+  const cle = normaliserRecherche(query);
 
   const filtered = allCommerces.filter((c) => {
     const categoryLabel = CATEGORY_LABELS[c.category] || c.category || "";
     return (
-      !query ||
-      c.name.toLowerCase().includes(query) ||
-      c.address.toLowerCase().includes(query) ||
-      categoryLabel.toLowerCase().includes(query)
+      !cle ||
+      normaliserRecherche(c.name).includes(cle) ||
+      normaliserRecherche(c.address).includes(cle) ||
+      normaliserRecherche(categoryLabel).includes(cle)
     );
   });
 

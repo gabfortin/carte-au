@@ -27,9 +27,7 @@ python3 scripts/import_arrondissements.py   # à relancer seulement si les limit
 
 ## Recherche
 
-**Masquée pour l'instant** (19 novembre 2026) : le bloc `.header-search` porte `hidden` dans `index.html`, voir `NOTES.md`. Le fonctionnement ci-dessous reste valable quand on la remet.
-
-La barre de recherche (nom ou adresse) ne porte que sur les commerces : elle affiche les résultats correspondants dans un dropdown sous la barre, et filtre les marqueurs commerces affichés sur la carte. Cliquer un résultat centre la carte sur le commerce et ouvre son popup. Cette barre est masquée quand la couche Commerces est désactivée.
+La barre de recherche (nom ou adresse) ne porte que sur les commerces : elle affiche les résultats correspondants (100 au plus) dans une liste déroulante sous la barre, sans tenir compte des accents, des majuscules ni des traits d'union, et filtre les marqueurs commerces affichés sur la carte. Cliquer un résultat centre la carte sur le commerce et ouvre son popup. Cette barre est masquée quand la couche Commerces est désactivée.
 
 Quand on commence une recherche, les autres couches sont désactivées pour ne garder que les commerces sur la carte. On peut les réactiver à la main pendant la recherche.
 

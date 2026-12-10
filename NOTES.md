@@ -104,9 +104,9 @@ Une catégorie sans aucun item reste dans le panneau avec un badge « à venir �
 
 La fenêtre « À propos » affiche la date de la dernière mise à jour des données, exigée par `~/Developer/REDACTION.md`. GitHub Pages donne la même date de modification à tous les fichiers à chaque mise en ligne : la date est donc écrite dans `data/meta.json` par `scripts/date_donnees.py`, appelé aux trois endroits qui modifient `data/` (robot mensuel, intégration des soumissions, `stamp_assets.py` pour les changements à la main). Une seule date pour toute la carte : simple, mais une couche peut être plus ancienne que la date affichée (ex. robot sans changement pour une source).
 
-### Recherche de commerces masquée (19 novembre 2026)
+### Recherche de commerces masquée (19 novembre 2026), puis remise (10 décembre 2026)
 
-Gabriel a demandé de retirer le champ « Rechercher un commerce… » de l'en-tête pour l'instant. Le bloc `.header-search` porte l'attribut `hidden` dans `index.html` ; le code de la recherche reste dans `js/app.js` et fonctionne avec un champ vide (tous les commerces affichés). Pour la remettre : enlever `hidden`.
+Gabriel avait demandé de retirer le champ « Rechercher un commerce… » de l'en-tête. Il l'a fait remettre le 10 décembre 2026, quand la couche est passée de 4 à 261 commerces. À la remise : jusqu'à 100 résultats dans la liste qui défile (au lieu de 20), et une recherche qui ignore les accents, les majuscules, les traits d'union et les apostrophes (« cafe » trouve « Café », « mont royal » trouve « Mont-Royal »).
 
 ### Bouton « i » tout à droite (19 novembre 2026)
 
@@ -132,3 +132,10 @@ Relevé des 89 ordres du jour du conseil d'arrondissement de 2018 à décembre 2
 - Champ `secteur` ajouté (`commerce` ou `logement`), comme le proposait la section sur les logements adaptables plus haut : une place de stationnement réservée dans un immeuble de logements s'affiche sous Logements, même si son type n'est pas `logements-adaptables`. Sans `secteur`, la répartition par type reste la même.
 - L'extrait de l'ordre du jour est repris tel quel dans les notes. La colonne `nature` du CSV distingue une condition imposée d'un engagement décrit dans le dossier.
 - Le CSV est suivi par git, contrairement au reste de `sources/` : il ne contient que des extraits de documents publics, et l'import doit pouvoir être relancé sur un autre ordinateur.
+
+## Visites de commerces de Promo-Accès (décembre 2026)
+
+- **Fichier séparé** (`data/commerces-promo-acces.json`) chargé par la même couche que `data/commerces.json` : le script réécrit son fichier sans toucher aux fiches saisies à la main.
+- **Les fiches à la main l'emportent** : les 4 lieux déjà saisis depuis Google Maps (L'Express, Bar L'Barouf, Marché Floh, Théâtre du Rideau Vert) ne sont pas repris.
+- **Pas de `false` déduit** : seule la présence d'une caractéristique est notée ; son absence ne prouve rien.
+- **Laurier** : aucun avis de Promo-Accès sur cette avenue au 10 décembre 2026.

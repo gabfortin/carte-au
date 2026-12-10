@@ -57,3 +57,8 @@ Choix de méthode (géocodage, termes, corrections) : voir [NOTES.md](../NOTES.m
 
   Colonnes et méthode : [DONNEES.md](../DONNEES.md#gains-relevés-dans-les-ordres-du-jour-datagains-ccu-odjjson)
   et [RELEVE-ODJ.md](../RELEVE-ODJ.md).
+
+## Visites de Promo-Accès (Commerces Promo-Accès)
+
+Script, CSV et notes de méthode gardés ici, hors dépôt : voir
+`sources/RELEVE-PROMO-ACCES.md` sur le poste de travail.

@@ -14,7 +14,7 @@ manuelle), l'arrondissement d'où le projet est parti.
 
 | Couche | Couverture | Source |
 |---|---|---|
-| **Commerces Promo-Accès** | Plateau | Avis d'accessibilité de Promo-Accès (Google Maps) |
+| **Commerces Promo-Accès** | Plateau | Avis d'accessibilité de Promo-Accès, mandaté par l'arrondissement pour visiter les commerces |
 | **Terrasses inspectées** | Plateau | Inspections de l'arrondissement, saisie manuelle |
 | **Sentiers déneigés** | Plateau | Arrondissement, saisie manuelle (tracés) |
 | **Logements OMHM** | Tout Montréal | Répertoire de l'OMHM + jeu « Logements hors marché » de la Ville |
@@ -28,7 +28,7 @@ manuelle), l'arrondissement d'où le projet est parti.
 | **Gains CCU** (logements, commerces) | Plateau | Ordres du jour du conseil d'arrondissement (CCU), saisie, classeur et relevé de 2018 à 2026 |
 
 Filtre par arrondissement (avec lien direct `?arrondissement=<slug>`, qui
-cadre aussi la carte), recherche de commerces par nom ou adresse (masquée pour l'instant), mode sombre
+cadre aussi la carte), recherche de commerces par nom ou adresse, mode sombre
 selon l'appareil. Description complète de chaque couche :
 [DONNEES.md](DONNEES.md) ; comportements de la carte :
 [ARCHITECTURE.md](ARCHITECTURE.md).

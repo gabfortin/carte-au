@@ -10,7 +10,7 @@ Chaque source est importée puis vérifiée par [`scripts/valider_donnees.py`](s
 
 ## Les couches
 
-- **Commerces Promo-Accès** — basé sur les avis d'accessibilité de [Promo-Accès](https://www.google.com/maps/contrib/100918280676331873494) sur Google Maps. Plateau-Mont-Royal seulement.
+- **Commerces Promo-Accès** — basé sur les avis d'accessibilité de Promo-Accès, mandaté par l'arrondissement pour visiter les commerces (`data/commerces-promo-acces.json`), et sur ses avis [Google Maps](https://www.google.com/maps/contrib/100918280676331873494) (`data/commerces.json`, à la main). Plateau-Mont-Royal seulement.
 - **Terrasses inspectées** — saisie manuelle à partir des inspections de l'arrondissement. Plateau-Mont-Royal seulement.
 
   Ces deux couches apparaissent regroupées dans la sidebar sous « Commerces ».
@@ -85,6 +85,15 @@ Champs calqués sur le format des avis Promo-Accès. Laisser un champ à `null` 
   }
 }
 ```
+
+### Visites de Promo-Accès (`data/commerces-promo-acces.json`)
+
+Avis des visites de commerces faites par Promo-Accès, mandaté par l'arrondissement, sur la rue Saint-Denis, le boulevard Saint-Laurent et l'avenue du Mont-Royal. Fichier écrit par un script local (hors dépôt), ne pas modifier à la main. Même format que `data/commerces.json`, avec ces différences :
+
+- `level` vient de la cote de l'avis ; les caractéristiques notées remplissent les champs qui leur correspondent (entrée, porte automatique, toilettes, animaux d'assistance, mains courantes, ascenseur, menu numérique, stationnement, assistance auditive), les autres vont dans `caracteristiques` (liste affichée « Autres caractéristiques »).
+- Une caractéristique non notée reste vide, jamais `false`.
+- Texte de l'avis repris tel quel ; les retours à la ligne sont affichés. Pas de catégorie (`category: null`) ni de lien (`reviewUrl: null`).
+- Un lieu déjà dans `data/commerces.json` n'est pas repris.
 
 ### Terrasses inspectées (`data/terrasses.json`)
 
