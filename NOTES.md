@@ -6,7 +6,7 @@ Décisions non évidentes. Le fonctionnement et les commandes sont dans le [READ
 
 ### Où ils s'affichent
 
-Dans le groupe **Gains CCU** (jaune), sous-couche **Logements**, et non dans le groupe Logements. Une première version en faisait une sous-couche « Logements adaptables » du groupe Logement ; Gabriel a demandé de les déplacer dans Gains CCU, qui prévoyait déjà ce type de gain.
+Dans le groupe **Gains CCU** (ambre ; la sous-couche Commerces est orange depuis le 10 décembre 2026), sous-couche **Logements**, et non dans le groupe Logements. Une première version en faisait une sous-couche « Logements adaptables » du groupe Logement ; Gabriel a demandé de les déplacer dans Gains CCU, qui prévoyait déjà ce type de gain.
 
 Gains CCU est devenu un groupe à deux sous-couches (`group: "gains-ccu"`, clés `gains-ccu-logement` et `gains-ccu-commerce`), réparties selon le champ `type` des gains :
 
@@ -123,3 +123,12 @@ Pour uniformiser avec les autres sites et suivre `MAP-DESIGN-SYSTEM.md`, le bout
 - Le popup des stationnements a reçu le lien Street View des débarcadères, puisque ces places n'ont pas d'adresse.
 
 **Terrasses inspectées** : liste des 24 terrasses inspectées en 2026, fournie par Gabriel (nom, numéro, rue). Toutes au niveau « accessible » (choix de Gabriel : la liste regroupe les terrasses jugées conformes). Géocodées avec le jeu « Adresse ponctuelle » (`geocoder()` de `import_logements_adaptables.py`), toutes en correspondance exacte. Rues complétées : Duluth, Mont-Royal et St-Viateur → Est (83 St-Viateur n'existe exactement qu'à l'est) ; Laurier : 115 → Ouest (confirmé par Gabriel), 1602 → Est (seule adresse existante). 376B Mont-Royal est placé sur le bâtiment 372-382.
+
+## Gains relevés dans les ordres du jour (décembre 2026)
+
+Relevé des 89 ordres du jour du conseil d'arrondissement de 2018 à décembre 2026 pour y trouver les gains en accessibilité universelle des commerces et des logements. Méthode, résultats, cas écartés et points à décider : [RELEVE-ODJ.md](RELEVE-ODJ.md).
+
+- Fichier à part, `data/gains-ccu-odj.json`, écrit par `scripts/import_gains_ccu_odj.py` à partir de `sources/gains-ccu-odj.csv` : comme pour les logements adaptables, un import ne doit jamais écraser les contributions de `data/gains-ccu.json`.
+- Champ `secteur` ajouté (`commerce` ou `logement`), comme le proposait la section sur les logements adaptables plus haut : une place de stationnement réservée dans un immeuble de logements s'affiche sous Logements, même si son type n'est pas `logements-adaptables`. Sans `secteur`, la répartition par type reste la même.
+- L'extrait de l'ordre du jour est repris tel quel dans les notes. La colonne `nature` du CSV distingue une condition imposée d'un engagement décrit dans le dossier.
+- Le CSV est suivi par git, contrairement au reste de `sources/` : il ne contient que des extraits de documents publics, et l'import doit pouvoir être relancé sur un autre ordinateur.

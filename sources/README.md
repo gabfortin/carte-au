@@ -2,8 +2,9 @@
 
 Ce dossier reçoit les exports bruts qui servent à alimenter `data/*.json` à la main,
 mais qui ne doivent **jamais être commités tels quels** : `.gitignore` exclut tout
-sauf ce fichier. Contrairement à `data/`, qui est publié publiquement par GitHub
-Pages, rien ici ne se retrouve en ligne.
+sauf ce fichier et `gains-ccu-odj.csv` (extraits de documents publics, voir plus bas).
+Contrairement à `data/`, qui est publié publiquement par GitHub Pages, rien d'autre ici
+ne se retrouve en ligne.
 
 ## Exports de « la carte interactive » (Spectrum)
 
@@ -43,3 +44,16 @@ refaire la correspondance à la main.
   pour obtenir la version la plus récente (nouveaux bâtiments).
 
 Choix de méthode (géocodage, termes, corrections) : voir [NOTES.md](../NOTES.md#logements-adaptables-des-projets-dérogatoires-novembre-2026).
+
+## Gains relevés dans les ordres du jour (Gains CCU → Commerces et Logements)
+
+- `gains-ccu-odj.csv` : gains en accessibilité universelle relevés dans les ordres du jour
+  du conseil d'arrondissement (2018 à 2026). **Suivi par git**, contrairement au reste du
+  dossier : il ne contient que des extraits de documents publics. Après chaque modification :
+
+  ```bash
+  python3 scripts/import_gains_ccu_odj.py
+  ```
+
+  Colonnes et méthode : [DONNEES.md](../DONNEES.md#gains-relevés-dans-les-ordres-du-jour-datagains-ccu-odjjson)
+  et [RELEVE-ODJ.md](../RELEVE-ODJ.md).

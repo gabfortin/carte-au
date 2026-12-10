@@ -25,7 +25,7 @@ manuelle), l'arrondissement d'où le projet est parti.
 | **Toilettes** | Plateau | Saisie manuelle |
 | **Feux sonores** | Tout Montréal | Ville de Montréal |
 | **Stations de métro et du REM** | Tout le réseau | GTFS de la STM et du REM (ARTM, CC BY 4.0) |
-| **Gains CCU** (logements, commerces) | Plateau | Comité consultatif d'urbanisme, saisie et classeur |
+| **Gains CCU** (logements, commerces) | Plateau | Ordres du jour du conseil d'arrondissement (CCU), saisie, classeur et relevé de 2018 à 2026 |
 
 Filtre par arrondissement (avec lien direct `?arrondissement=<slug>`, qui
 cadre aussi la carte), recherche de commerces par nom ou adresse (masquée pour l'instant), mode sombre

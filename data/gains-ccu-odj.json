@@ -1,0 +1,383 @@
+{
+  "source": "Ordres du jour du conseil d'arrondissement du Plateau-Mont-Royal (2018 à 2026), dossiers d'urbanisme relus à la main",
+  "gains": [
+    {
+      "id": "odj-1170691007",
+      "description": "Café-terrasse accessible aux personnes à mobilité réduite",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "225, rue Sherbrooke Ouest",
+      "lat": 45.509816,
+      "lng": -73.570991,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2018-05-07",
+      "logementsAdaptables": null,
+      "notes": "ATTENDU QUE la terrasse, bien délimitée et conçue comme un ensemble en lien avec l’architecture de l’immeuble, est accessible aux personnes à mobilité réduite.",
+      "gdd": "1170691007",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2018-05-07_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1180691005",
+      "description": "Bâtiment commercial accessible universellement",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "175, avenue Laurier Ouest",
+      "lat": 45.521245,
+      "lng": -73.594763,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2018-11-05",
+      "logementsAdaptables": null,
+      "notes": "Le projet assurera aussi l'accessibilité universelle de l'immeuble.",
+      "gdd": "1180691005",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2018-11-05_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1180691009",
+      "description": "Accès universel à l'établissement",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "351-359, avenue du Mont-Royal Est",
+      "lat": 45.523584,
+      "lng": -73.583464,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2019-03-11",
+      "logementsAdaptables": null,
+      "notes": "Qu'un accès à l'établissement soit construit de manière à ce que celui-ci soit accessible universellement.",
+      "gdd": "1180691009",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2019-03-11_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1180691010",
+      "description": "Accès universel à la clinique médicale",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "518, avenue Duluth Est",
+      "lat": 45.521957,
+      "lng": -73.574586,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2019-04-01",
+      "logementsAdaptables": null,
+      "notes": "Que l’accès à la clinique médicale soit aménagé de manière à être accessible universellement",
+      "gdd": "1180691010",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2019-04-01_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1192583004",
+      "description": "Place réservée aux personnes à mobilité réduite",
+      "type": "stationnement",
+      "secteur": "commerce",
+      "address": "5355, avenue Papineau",
+      "lat": 45.537407,
+      "lng": -73.583326,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2019-07-02",
+      "logementsAdaptables": null,
+      "notes": "Que soit aménagée ou maintenue une unité de stationnement réservée pour les personnes à mobilité réduite",
+      "gdd": "1192583004",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2019-07-02_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1196652010",
+      "description": "Entrée à accès universel",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "29, avenue Laurier Ouest",
+      "lat": 45.522722,
+      "lng": -73.593421,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2020-06-01",
+      "logementsAdaptables": null,
+      "notes": "Qu’une entrée offrant un accès universel au commerce soit aménagée",
+      "gdd": "1196652010",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2020-06-01_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1196652011",
+      "description": "Case de stationnement pour personnes handicapées",
+      "type": "stationnement",
+      "secteur": "logement",
+      "address": "5480, avenue Henri-Julien",
+      "lat": 45.527908,
+      "lng": -73.595619,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2020-09-08",
+      "logementsAdaptables": null,
+      "notes": "Que le nombre d’unités de stationnement pour automobile soit d’au plus 37 unités dont au moins 1 case pour personnes handicapées et 3 cases dotées de connexions électriques permettant l’installation de bornes pour le chargement de véhicules électriques",
+      "gdd": "1196652011",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2020-09-08_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1207510006",
+      "description": "Cases de stationnement pour personnes handicapées",
+      "type": "stationnement",
+      "secteur": "logement",
+      "address": "3760, rue Saint-Denis",
+      "lat": 45.518801,
+      "lng": -73.572306,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2020-12-07",
+      "logementsAdaptables": null,
+      "notes": "Que le nombre d’unités de stationnement pour automobile soit d’au plus 10 unités, dont au moins 2 cases pour personnes handicapées et 3 cases dotées de connexions électriques permettant l’installation de bornes pour le chargement de véhicules électriques",
+      "gdd": "1207510006",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2020-12-07_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1239239003",
+      "description": "Logement accessible universellement",
+      "type": "autre",
+      "secteur": "logement",
+      "address": "4531, avenue de l'Hôtel-de-Ville",
+      "lat": 45.522679,
+      "lng": -73.585062,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2024-02-05",
+      "logementsAdaptables": null,
+      "notes": "Qu’un minimum de deux logements soit aménagé et que l’un des logements soit accessible universellement; […] L’ajout d’une plate-forme élévatrice verticale et d’une entrée de plain-pied pour les locaux du Studio 303 rendra l’espace accessible universellement.",
+      "gdd": "1239239003",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2024-02-05_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1248398003",
+      "description": "Ascenseur",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "5157-59 et 5161-63, avenue du Parc",
+      "lat": 45.520288,
+      "lng": -73.596849,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2024-06-03",
+      "logementsAdaptables": null,
+      "notes": "L’amélioration de l’accessibilité universelle grâce à l’installation d’un ascenseur",
+      "gdd": "1248398003",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2024-06-03_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1249239004",
+      "description": "Entrée accessible universellement",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "4351, avenue de l'Esplanade",
+      "lat": 45.517554,
+      "lng": -73.585657,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2024-10-07",
+      "logementsAdaptables": null,
+      "notes": "Qu’une entrée accessible universellement soit aménagée pour l’établissement galerie d’art",
+      "gdd": "1249239004",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2024-10-07_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1259239001",
+      "description": "Rampe d'accès en façade",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "3968 à 3984, rue Saint-Denis",
+      "lat": 45.520217,
+      "lng": -73.575162,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2025-04-07",
+      "logementsAdaptables": null,
+      "notes": "L’intervention permettra de rendre les principaux espaces du Livart accessibles universellement par l’ajout d’une rampe d’accès en façade et par la création d’ouvertures reliant les deux bâtiments.",
+      "gdd": "1259239001",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2025-04-07_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1252583004",
+      "description": "Place réservée aux personnes à mobilité réduite",
+      "type": "stationnement",
+      "secteur": "commerce",
+      "address": "5355, avenue Papineau",
+      "lat": 45.537407,
+      "lng": -73.583326,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2025-06-02",
+      "logementsAdaptables": null,
+      "notes": "Qu’au moins une unité de stationnement, d'une largeur minimale de 3,5 m, soit réservée pour les personnes à mobilité réduite",
+      "gdd": "1252583004",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2025-06-02_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1252583006",
+      "description": "Places réservées aux personnes à mobilité réduite",
+      "type": "stationnement",
+      "secteur": "logement",
+      "address": "3700, rue Berri et 3725, rue Saint-Denis",
+      "lat": 45.519482,
+      "lng": -73.57068,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2025-10-01",
+      "logementsAdaptables": null,
+      "notes": "un minimum de 4 unités de stationnement soient réservées aux personnes à mobilité réduite, devant être localisées à proximité de l’accès à un ascenseur menant au rez-de-chaussée et devant identifiées par une signalisation appropriée;",
+      "gdd": "1252583006",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2025-10-01_19h00_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1259240018",
+      "description": "Entrées et toilettes sans obstacle",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "235A-245, rue Sherbrooke Ouest",
+      "lat": 45.509816,
+      "lng": -73.570991,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-03-09",
+      "logementsAdaptables": null,
+      "notes": "Que soient aménagés des dispositifs sans obstacle conforme aux exigences de la section 3.8 du Code de construction du Québec, Chapitre I – Bâtiment, et du Code national du bâtiment – Canada 2015, incluant : deux entrées sans obstacle comprenant chacune un bouton-poussoir; un parcours sans obstacle d’une entrée de l’établissement jusqu’aux toilettes; une salle de toilettes universelle comprenant un bouton-poussoir; un comptoir accessible",
+      "gdd": "1259240018",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-03-09_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1259240022",
+      "description": "Ouvre-portes, cabines d'essayage et toilette accessibles",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "371-375, avenue Laurier Ouest",
+      "lat": 45.519273,
+      "lng": -73.596424,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-04-13",
+      "logementsAdaptables": null,
+      "notes": "Que des mesures visant à renforcer l’accessibilité universelle du bâtiment soient réalisées, incluant : L’installation de deux ouvre-portes automatiques à l’entrée; L’aménagement d’une cabine d’essayage accessible par étage, comportant chacune une barre d'appui ainsi qu'une aire libre d'au moins 1 500 mm de diamètre; L’aménagement d’une toilette universelle conforme à l'article 3.8.3.12 du Code de construction du Québec, Chapitre I – Bâtiment et Code national du bâtiment – Canada 2015 et incluant un bouton poussoir; La refonte du comptoir incluant une section accessible d'une hauteur maximale de 865 mm et ayant un dégagement libre sous le comptoir d’au moins de 760 mm de largeur, 685 mm de hauteur et 485 mm de profondeur. L’intégration d’un monte-personne.",
+      "gdd": "1259240022",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-04-13_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1269240007",
+      "description": "Ouvre-porte, comptoir et toilette accessibles",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "1875 et 1881, avenue du Mont-Royal Est",
+      "lat": 45.533803,
+      "lng": -73.573988,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-09-08",
+      "logementsAdaptables": null,
+      "notes": "Que soient aménagés des dispositifs sans obstacle conforme aux exigences de la section 3.8 du Code de construction du Québec, Chapitre I – Bâtiment, et du Code national du bâtiment – Canada 2015, incluant : L’installation d’un ouvre-porte automatique et de boutons-poussoirs à la porte d’entrée existante; L’aménagement d’un comptoir accessible au bar; L’ajout d’une toilette accessible comprenant un bouton-poussoir.",
+      "gdd": "1269240007",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-09-08_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1269239013",
+      "description": "Suites d'hôtel sans obstacle",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "4090-4114, boulevard Saint-Laurent",
+      "lat": 45.517285,
+      "lng": -73.580518,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-12-09",
+      "logementsAdaptables": null,
+      "notes": "Que des mesures visant à renforcer l’accessibilité universelle du bâtiment soient réalisées, incluant : o La répartition des suites sans obstacle parmi les différentes typologies de suites, le cas échéant; o L’aménagement d'une douche dans l’ensemble des suites sans obstacle.",
+      "gdd": "1269239013",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-12-09_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1269508002",
+      "description": "Rampe amovible à l'entrée",
+      "type": "acces-rampe",
+      "secteur": "commerce",
+      "address": "4376, avenue Papineau",
+      "lat": 45.531948,
+      "lng": -73.572938,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-12-09",
+      "logementsAdaptables": null,
+      "notes": "Dans ce contexte, l’installation d’une rampe amovible à l’entrée principale constitue une solution adaptée permettant d’améliorer l’accessibilité du local tout en tenant compte des contraintes propres au site.",
+      "gdd": "1269508002",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-12-09_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1269508004",
+      "description": "Barres d'appui et rampes",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "4918, rue Saint-Denis",
+      "lat": 45.525832,
+      "lng": -73.587469,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-12-09",
+      "logementsAdaptables": null,
+      "notes": "Qu’une barre d’appui soit installée afin de faciliter l’accès à la salle de toilette et qu’une seconde soit aménagée à proximité de la toilette pour en assurer l’utilisation sécuritaire; Qu’une rampe permanente soit installée entre la salle d’émaillage et l'atelier; Qu’une rampe amovible sécuritaire et en bonne condition soit mise à la disposition des usagers afin d’assurer l’accès universel par la porte d’entrée située sur la rue Saint-Denis; Qu’une sonnette soit installée afin de permettre aux personnes à mobilité réduite de signaler leur présence.",
+      "gdd": "1269508004",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-12-09_18h30_FR.pdf"
+      }
+    },
+    {
+      "id": "odj-1269239015",
+      "description": "Plateforme élévatrice, entrée et toilette sans obstacle",
+      "type": "autre",
+      "secteur": "commerce",
+      "address": "1095, rue Saint-Grégoire",
+      "lat": 45.532849,
+      "lng": -73.590289,
+      "arrondissement": "le-plateau-mont-royal",
+      "date": "2026-12-09",
+      "logementsAdaptables": null,
+      "notes": "Que soient aménagés des dispositifs sans obstacle conforme aux exigences de la section 3.8 du Code national du bâtiment 2020, ou de toute édition subséquente en vigueur, au moment du dépôt de la demande de permis de transformation visant le réaménagement du bâtiment, incluant minimalement : Une plateforme élévatrice desservant le rez-de-chaussée et le deuxième étage; Une entrée principale sans obstacle comprenant un mécanisme d'ouverture électrique; Au moins une salle de toilette sans obstacle.",
+      "gdd": "1269239015",
+      "source": {
+        "name": "Ordre du jour du conseil d'arrondissement (PDF)",
+        "url": "https://ville.montreal.qc.ca/documents/Adi_Public/CA_Pmr/CA_Pmr_ODJ_LPP_ORDI_2026-12-09_18h30_FR.pdf"
+      }
+    }
+  ]
+}

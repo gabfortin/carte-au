@@ -4,6 +4,7 @@ node_modules/
 
 sources/*
 !sources/README.md
+!sources/gains-ccu-odj.csv
 
 __pycache__/
 *.pyc

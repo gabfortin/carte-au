@@ -394,6 +394,10 @@ function sentierPopup(s) {
   `;
 }
 
+function gainLogement(g) {
+  return g.secteur ? g.secteur === "logement" : g.type === "logements-adaptables";
+}
+
 function gainPopup(g) {
   const notes = g.notes ? esc(g.notes).replace(/\n/g, "<br>") : "";
   const position = g.positionApproximative ? "Approximative : numéro civique absent du registre des adresses de la Ville, marqueur placé au numéro voisin" : null;
@@ -559,13 +563,13 @@ const LAYER_INFO = {
       "Date de la séance du conseil et numéro du dossier décisionnel (GDD)",
       "Lien vers l'ordre du jour de la séance",
     ],
-    process: `Liste compilée à la main à partir des ordres du jour et des procès-verbaux du conseil d'arrondissement du Plateau-Mont-Royal, depuis 2022 ; le nombre et la note sont repris tels quels. Ce sont des engagements : un projet peut ne pas être encore construit. Seuls les projets dérogatoires passent par le CCU et le conseil : la liste n'est pas complète. Position : jeu « ${externalLink("https://donnees.montreal.ca/dataset/adresses-ponctuelles", "Adresse ponctuelle")} » de la Ville (licence CC BY 4.0). Le nom de cette catégorie est provisoire.`,
+    process: `Basé sur les séances du conseil d'arrondissement du Plateau-Mont-Royal de 2018 à 2026 : ordres du jour et procès-verbaux relus à la main ; le nombre et la note sont repris tels quels. Outre les logements adaptables, on y trouve d'autres gains pour des immeubles de logements (places de stationnement réservées, logement accessible). Ce sont des engagements : un projet peut ne pas être encore construit. Seuls les projets dérogatoires passent par le CCU et le conseil : la liste n'est pas complète. Position : jeu « ${externalLink("https://donnees.montreal.ca/dataset/adresses-ponctuelles", "Adresse ponctuelle")} » de la Ville (licence CC BY 4.0). Le nom de cette catégorie est provisoire.`,
     template: "ajouter-gain-ccu.yml",
   },
   "gains-ccu-commerce": {
     about: "Autres améliorations de l'accessibilité obtenues lors de l'étude de projets par le comité consultatif d'urbanisme (CCU) de l'arrondissement, par exemple une rampe d'accès ou des toilettes accessibles.",
-    data: ["Description et type de gain", "Projet ou adresse concernés, date", "Lien vers la résolution du CCU, lorsque disponible"],
-    process: "Saisie à la main au fil des séances du CCU. Tous les gains qui ne sont pas des logements adaptables apparaissent ici. Le nom de cette catégorie est provisoire.",
+    data: ["Description et type de gain", "Projet ou adresse concernés, date de la séance du conseil et numéro du dossier décisionnel (GDD)", "Extrait de l'ordre du jour, tel que rédigé (condition imposée au projet ou engagement)", "Lien vers l'ordre du jour de la séance"],
+    process: "Basé sur les séances du conseil d'arrondissement du Plateau-Mont-Royal de 2018 à 2026 : dossiers d'urbanisme des ordres du jour relus à la main, puis saisie au fil des séances. Ce sont des conditions et des engagements : un projet peut ne pas être encore réalisé, et un projet de décembre 2026 peut encore changer avant son adoption. Seuls les projets dérogatoires passent par le conseil : la liste n'est pas complète. Le nom de cette catégorie est provisoire.",
     template: "ajouter-gain-ccu.yml",
   },
 
@@ -606,7 +610,7 @@ const LAYER_CONFIG = [
     group: "commerce",
     file: "data/terrasses.json",
     defaultVisible: true,
-    color: ["#7dd3fc", "#0284c7"],
+    color: ["#2dd4bf", "#0f766e"],
     icon: ICONS.terrasse,
     getItems: (data) => data.terrasses || [],
     getBadge: (item) => LEVEL_COLORS[levelClass(item.accessibility?.level)],
@@ -640,7 +644,7 @@ const LAYER_CONFIG = [
     label: "Toilettes",
     file: "data/toilettes.json",
     defaultVisible: true,
-    color: ["#2dd4bf", "#0f766e"],
+    color: ["#a1a1aa", "#52525b"],
     icon: ICONS.toilette,
     getItems: (data) => (data.toilettes || []).filter((t) => t.accessibility?.level !== "non-accessible"),
     getBadge: (item) => LEVEL_COLORS[levelClass(item.accessibility?.level)],
@@ -735,22 +739,22 @@ const LAYER_CONFIG = [
     key: "gains-ccu-logement",
     label: "Logements",
     group: "gains-ccu",
-    files: ["data/gains-ccu.json", "data/gains-ccu-logements-adaptables.json"],
+    files: ["data/gains-ccu.json", "data/gains-ccu-logements-adaptables.json", "data/gains-ccu-odj.json"],
     defaultVisible: true,
     color: ["#fbbf24", "#b45309"],
     icon: ICONS.logement,
-    getItems: (data) => (data.gains || []).filter((g) => g.type === "logements-adaptables"),
+    getItems: (data) => (data.gains || []).filter(gainLogement),
     getPopup: gainPopup,
   },
   {
     key: "gains-ccu-commerce",
     label: "Commerces",
     group: "gains-ccu",
-    file: "data/gains-ccu.json",
+    files: ["data/gains-ccu.json", "data/gains-ccu-odj.json"],
     defaultVisible: true,
-    color: ["#fbbf24", "#b45309"],
+    color: ["#fb923c", "#c2410c"],
     icon: ICONS.commerce,
-    getItems: (data) => (data.gains || []).filter((g) => g.type !== "logements-adaptables"),
+    getItems: (data) => (data.gains || []).filter((g) => !gainLogement(g)),
     getPopup: gainPopup,
   },
 ];
