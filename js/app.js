@@ -309,6 +309,7 @@ function stationnementPopup(s) {
       ${s.address ? `<div class="popup-address">${esc(s.address)}</div>` : ""}
       ${field("Type", STATIONNEMENT_TYPE_LABELS[s.type] || s.type)}
       ${field("Notes", s.notes)}
+      ${streetViewField(s.lat, s.lng)}
       ${sourceField(s.source)}
       ${reviewBlock(s.source?.reviewText, s.source?.reviewer, s.source?.reviewUrl)}
       ${imagesGallery(s.images)}
@@ -520,8 +521,8 @@ const LAYER_INFO = {
   },
   stationnements: {
     about: "Places de stationnement gratuites réservées aux détenteurs d'une vignette pour personnes handicapées, sur rue ou hors rue.",
-    data: ["Emplacement et type (sur rue ou hors rue)", "Notes et photos, lorsque disponibles"],
-    process: "Saisie à la main seulement. Les places réservées gratuites des rues résidentielles ne figurent dans aucun jeu de données ouvertes : la liste n'est pas complète.",
+    data: ["Emplacement et type (sur rue ou hors rue)", "Horaire de la réservation", "Lien Street View pour voir l'aménagement sur place", "Notes et photos, lorsque disponibles"],
+    process: `Zones de stationnement mobilité réduite relevées par l'arrondissement du Plateau (11 septembre 2026), placées sur la carte grâce aux poteaux du jeu ${externalLink("https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant", "Signalisation (stationnement sur rue)")} de la Ville, et saisie à la main. Les places réservées gratuites des autres arrondissements ne figurent dans aucun jeu de données ouvertes.`,
     template: "ajouter-stationnement.yml",
   },
   "stationnements-payants": {

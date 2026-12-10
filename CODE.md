@@ -180,9 +180,9 @@ Usage : python3 scripts/import_arrondissements.py
 - `slug = slug_arrondissement(props.get("NOM"))` : Seuls les arrondissements (pas les villes liées) ont un slug.
 - `"bounds": [[round(b["s"], 5), round(b["w"], 5)], [round(b["n"], 5), ro` : Format Leaflet : [[sud, ouest], [nord, est]]
 
-## `scripts/import_debarcaderes_spectrum.py`
+## `scripts/import_spectrum.py`
 
-- `CATEGORIES_CONNUES = {` : Catégories de l'export Spectrum reconnues par ce script, et la description à écrire dans data/debarcaderes.json pour chacune. Étendre ce dict (et la logique plus bas, si une catégorie ne vise pas un débarcadère) pour couvrir une nouvelle catégorie rencontrée dans un export.
+- `CATEGORIES_CONNUES = {` : Catégories de l'export Spectrum reconnues par ce script, et pour chacune le fichier de data/ visé, sa clé, la description à écrire et les champs fixes à ajouter (type sur-rue pour les stationnements). Ajouter une entrée à ce dict pour couvrir une nouvelle catégorie rencontrée dans un export.
 - `req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"` : Le portail donnees.montreal.ca refuse les requêtes sans User-Agent de navigateur (redirige vers une URL signée Google Cloud Storage).
 - `lire_export_spectrum()` : Lit un export CSV de Spectrum (';' , encodage variable selon l'export).
 - `poteaux_par_id()` : {POTEAU_ID_POT: (lat, lng)} pour tous les poteaux de l'arrondissement.

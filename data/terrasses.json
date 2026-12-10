@@ -1,3 +1,412 @@
 {
-  "terrasses": []
+  "terrasses": [
+    {
+      "id": "baga",
+      "name": "Baga",
+      "address": "511, avenue Duluth Est, Montréal",
+      "lat": 45.521978,
+      "lng": -73.574937,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "le-jardin-de-panos",
+      "name": "Le Jardin de Panos",
+      "address": "521, avenue Duluth Est, Montréal",
+      "lat": 45.522099,
+      "lng": -73.574829,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "les-oiseaux-de-passage",
+      "name": "Les Oiseaux de Passage",
+      "address": "554, avenue Duluth Est, Montréal",
+      "lat": 45.5223,
+      "lng": -73.574259,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "bar-henrietta",
+      "name": "Bar Henrietta",
+      "address": "115, avenue Laurier Ouest, Montréal",
+      "lat": 45.521647,
+      "lng": -73.594386,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "restaurant-antipode",
+      "name": "Restaurant Antipode",
+      "address": "1602, avenue Laurier Est, Montréal",
+      "lat": 45.535053,
+      "lng": -73.582087,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "taverne-st-sacrement",
+      "name": "Taverne St-Sacrement",
+      "address": "775, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.525887,
+      "lng": -73.581519,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "le-boudoir",
+      "name": "Le Boudoir",
+      "address": "850, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.526149,
+      "lng": -73.580618,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "mamie-plateau",
+      "name": "Mamie Plateau",
+      "address": "957, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.527242,
+      "lng": -73.580184,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "l-entrepot-mont-royal",
+      "name": "L'Entrepôt Mont-Royal",
+      "address": "1019, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.527663,
+      "lng": -73.579783,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "rouge-gorge",
+      "name": "Rouge Gorge",
+      "address": "1234, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.529101,
+      "lng": -73.577954,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "terminal-1875",
+      "name": "Terminal 1875",
+      "address": "1875, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.533803,
+      "lng": -73.573988,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "taco-signature",
+      "name": "Taco Signature",
+      "address": "2111, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.535427,
+      "lng": -73.572441,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "sammi-soupe-dumpling",
+      "name": "Sammi & Soupe Dumpling",
+      "address": "376B, avenue du Mont-Royal Est, Montréal",
+      "lat": 45.523624,
+      "lng": -73.583022,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "rendez-vous-bistro-et-mixologie",
+      "name": "Rendez-Vous Bistro et Mixologie",
+      "address": "3443, rue Saint-Denis, Montréal",
+      "lat": 45.517522,
+      "lng": -73.568246,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "nil-bleu-restaurant",
+      "name": "Nil Bleu Restaurant",
+      "address": "3706, rue Saint-Denis, Montréal",
+      "lat": 45.518388,
+      "lng": -73.571222,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "bistro-l-evidence",
+      "name": "Bistro L'Évidence",
+      "address": "3817, rue Saint-Denis, Montréal",
+      "lat": 45.519596,
+      "lng": -73.572821,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "clebard",
+      "name": "Clébard",
+      "address": "4557, rue Saint-Denis, Montréal",
+      "lat": 45.524516,
+      "lng": -73.583632,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "el-furniture-warehouse",
+      "name": "El Furniture Warehouse",
+      "address": "3565, boulevard Saint-Laurent, Montréal",
+      "lat": 45.5139,
+      "lng": -73.572186,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "mirella-gnoccheria",
+      "name": "Mirella Gnoccheria",
+      "address": "3619, boulevard Saint-Laurent, Montréal",
+      "lat": 45.514269,
+      "lng": -73.572891,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "restaurant-tsukuyomi-ramen",
+      "name": "Restaurant Tsukuyomi Ramen",
+      "address": "5207, boulevard Saint-Laurent, Montréal",
+      "lat": 45.524132,
+      "lng": -73.594817,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "caribou-gourmand",
+      "name": "Caribou Gourmand",
+      "address": "5308, boulevard Saint-Laurent, Montréal",
+      "lat": 45.52444,
+      "lng": -73.59635,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "the-sparrow-bar",
+      "name": "The Sparrow Bar",
+      "address": "5322, boulevard Saint-Laurent, Montréal",
+      "lat": 45.524561,
+      "lng": -73.59659,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "le-butterblume",
+      "name": "Le Butterblume",
+      "address": "5836, boulevard Saint-Laurent, Montréal",
+      "lat": 45.527489,
+      "lng": -73.60304,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    },
+    {
+      "id": "cafe-district",
+      "name": "Café District",
+      "address": "83, rue Saint-Viateur Est, Montréal",
+      "lat": 45.527063,
+      "lng": -73.598091,
+      "accessibility": {
+        "level": "accessible",
+        "notes": "Terrasse inspectée par l'arrondissement en 2026."
+      },
+      "source": {
+        "reviewer": null,
+        "date": "2026",
+        "reviewText": null,
+        "reviewUrl": null
+      }
+    }
+  ]
 }

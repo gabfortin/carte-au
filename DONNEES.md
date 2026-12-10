@@ -17,7 +17,7 @@ Chaque source est importée puis vérifiée par [`scripts/valider_donnees.py`](s
 - **Sentiers déneigés** — sentiers de parc déneigés en hiver par l'arrondissement, saisie manuelle. Plateau-Mont-Royal seulement. Affichés comme un tracé sur la carte plutôt qu'un simple point.
 - **Logements** — groupe dans la sidebar, avec pour l'instant une seule sous-couche :
   - **Logements OMHM** — saisie manuelle (Plateau-Mont-Royal) + immeubles HLM du [répertoire de l'OMHM](https://www.omhm.qc.ca/fr/habitations) qui comptent des unités adaptées, **pour tout Montréal** (positions et arrondissement tirés du jeu [Logements hors marché](https://donnees.montreal.ca/dataset/logements-sociaux) de la Ville). Aucun registre des logements accessibles du marché privé n'existe.
-- **Stationnements gratuits** — saisie manuelle uniquement, Plateau-Mont-Royal seulement. Les places réservées non tarifées des rues résidentielles ne figurent dans aucun jeu de données.
+- **Stationnements gratuits** — Plateau-Mont-Royal seulement : zones de stationnement mobilité réduite exportées de la carte interactive de l'arrondissement (relevé du 11 septembre 2026), placées avec la signalisation de la Ville par `scripts/import_spectrum.py` (voir la section Débarcadères plus bas), plus la saisie manuelle. Les places réservées non tarifées des autres arrondissements ne figurent dans aucun jeu de données.
 - **Stationnements payants** — places tarifées réservées importées des [données ouvertes de l'Agence de mobilité durable](https://www.agencemobilitedurable.ca/fr/informations/donnees-ouvertes/description-des-donnees-disponibles) (CC-BY 4.0), **pour tout Montréal**.
 - **Débarcadères** — saisie manuelle pour le Plateau + panneaux « débarcadère réservé handicapés » du même jeu de données, **pour tout Montréal**. Le popup de chaque débarcadère offre un lien qui ouvre Google Maps en Street View à ses coordonnées, pour voir l'aménagement sur place.
 - **Bâtiments municipaux** (piscines, arénas, bibliothèques, centres sportifs) — saisie manuelle à partir des fiches [montreal.ca/lieux](https://montreal.ca/lieux) de la Ville de Montréal. Plateau-Mont-Royal seulement.
@@ -169,25 +169,25 @@ Champs facultatifs dans `accessibility`, mis en évidence en tête du popup (enc
 
 `source` peut aussi être `{ "name": "...", "url": "..." }` (même forme que les autres
 catégories) plutôt que `null` — c'est le cas des entrées `poteau-<id>`, générées par
-`scripts/import_debarcaderes_spectrum.py`.
+`scripts/import_spectrum.py`. Les entrées `poteau-<id>` de `data/stationnements.json` viennent du même script.
 
 Le lien Street View du popup est construit à partir de `lat` et `lng`, rien à ajouter.
 
 #### Intégrer un export de « la carte interactive » (Spectrum)
 
 L'outil interne de l'arrondissement (Spectrum Spatial Analyst, dit « la carte
-interactive ») exporte des débarcadères sans coordonnées géographiques — seulement un
+interactive ») exporte des débarcadères et des zones de stationnement mobilité réduite sans coordonnées géographiques — seulement un
 ID, une catégorie et des infos (horaire). Cet ID correspond au `POTEAU_ID_POT` du jeu
 ouvert [Signalisation (stationnement sur rue)](https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant)
 de la Ville, qui lui fournit lat/lng :
 
 ```bash
-python3 scripts/import_debarcaderes_spectrum.py sources/mon-export.csv
+python3 scripts/import_spectrum.py sources/mon-export.csv
 # ou pour un autre arrondissement :
-python3 scripts/import_debarcaderes_spectrum.py sources/mon-export.csv --arrondissement "Ahuntsic-Cartierville"
+python3 scripts/import_spectrum.py sources/mon-export.csv --arrondissement "Ahuntsic-Cartierville"
 ```
 
-Le script ajoute les nouvelles entrées à `data/debarcaderes.json` sans dupliquer celles
+Le script ajoute les nouvelles entrées à `data/debarcaderes.json` (« Zone de débarcadère mobilité réduite ») ou à `data/stationnements.json` (« Zone de stationnement mobilité réduite », `type` `sur-rue`) sans dupliquer celles
 déjà présentes, ignore les catégories qu'il ne reconnaît pas encore (à étendre dans le
 script au besoin) et rapporte sans les ajouter les ID sans correspondance dans la
 signalisation de l'arrondissement choisi.
@@ -312,4 +312,4 @@ Si Python affiche `CERTIFICATE_VERIFY_FAILED` (Python de python.org sur macOS), 
 SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/import_places_handicapes.py
 ```
 
-Ces deux imports (et `import_debarcaderes_spectrum.py`) étiquettent chaque item avec son arrondissement via [scripts/montreal_arrondissements.py](scripts/montreal_arrondissements.py), pour le filtre d'arrondissement de la carte — voir [Filtre d'arrondissement](ARCHITECTURE.md#filtre-darrondissement).
+Ces deux imports (et `import_spectrum.py`) étiquettent chaque item avec son arrondissement via [scripts/montreal_arrondissements.py](scripts/montreal_arrondissements.py), pour le filtre d'arrondissement de la carte — voir [Filtre d'arrondissement](ARCHITECTURE.md#filtre-darrondissement).

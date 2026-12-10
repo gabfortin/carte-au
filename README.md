@@ -18,7 +18,7 @@ manuelle), l'arrondissement d'où le projet est parti.
 | **Terrasses inspectées** | Plateau | Inspections de l'arrondissement, saisie manuelle |
 | **Sentiers déneigés** | Plateau | Arrondissement, saisie manuelle (tracés) |
 | **Logements OMHM** | Tout Montréal | Répertoire de l'OMHM + jeu « Logements hors marché » de la Ville |
-| **Stationnements gratuits** | Plateau | Saisie manuelle |
+| **Stationnements gratuits** | Plateau | Relevé de l'arrondissement (carte interactive) placé avec la signalisation de la Ville, saisie manuelle |
 | **Stationnements payants** | Tout Montréal | Agence de mobilité durable (CC BY 4.0) |
 | **Débarcadères** | Tout Montréal (+ saisie au Plateau) | Agence de mobilité durable, signalisation de la Ville |
 | **Bâtiments municipaux** | Plateau | Fiches montreal.ca/lieux, saisie manuelle |
@@ -47,7 +47,7 @@ Le workflow [`.github/workflows/mise-a-jour-donnees.yml`](.github/workflows/mise
 | Stations de métro et du REM (GTFS STM et REM) | `import_stations_transport.py` | `data/stations-transport.json` |
 | Logements de l'OMHM (+ positions du jeu « Logements hors marché ») | `import_logements_omhm.py` | `data/logements-omhm.json` |
 
-Validation de chaque source et avis par courriel : [DONNEES.md](DONNEES.md), « Robot mensuel ». Pas automatisé : `import_debarcaderes_spectrum.py`, qui part d'un export manuel de l'outil interne de l'arrondissement, et `import_logements_adaptables.py`, qui part d'un classeur tenu à la main.
+Validation de chaque source et avis par courriel : [DONNEES.md](DONNEES.md), « Robot mensuel ». Pas automatisé : `import_spectrum.py`, qui part d'un export manuel de l'outil interne de l'arrondissement, et `import_logements_adaptables.py`, qui part d'un classeur tenu à la main.
 
 Prérequis une fois : Settings → Actions → General → Workflow permissions → **Read and write permissions**. Le dépôt reçoit des commits du robot : faire `git pull` avant de modifier le code.
 

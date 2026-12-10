@@ -111,3 +111,15 @@ Gabriel a demandé de retirer le champ « Rechercher un commerce… » de l'en-t
 ### Bouton « i » tout à droite (19 novembre 2026)
 
 Pour uniformiser avec les autres sites et suivre `MAP-DESIGN-SYSTEM.md`, le bouton « i » n'est plus collé au titre : il est le dernier élément du bandeau, après le filtre d'arrondissement, à 8 px de lui (`.site-header .about-btn { margin-left: -12px; }`, l'écart du bandeau étant de 20 px). Sur téléphone, rien ne change : il était déjà en haut à droite. Dans la modale, les boutons des élus disent « ♥ Supporter » (cœur seul sous 480 px).
+
+## Stationnements gratuits et terrasses inspectées (décembre 2026)
+
+**Stationnements gratuits** : export « Zone de stationnement mobilité réduite » de la carte interactive de l'arrondissement (114 lignes, relevé du 11 septembre 2026), intégré par `scripts/import_spectrum.py` (ancien `import_debarcaderes_spectrum.py`, étendu plutôt que dupliqué). L'`ID` correspond au `POTEAU_ID_POT` de la signalisation de la Ville, comme pour les débarcadères. Résultat : 110 places.
+
+- 2 ID apparaissent deux fois, à l'identique (129250, 294794) : une seule entrée par poteau.
+- 2 ID n'ont aucun poteau dans la signalisation du Plateau (74576, 218567) : pas ajoutés, à placer autrement.
+- Le poteau 300119 figure à la fois dans l'export des débarcadères et dans celui des stationnements : il est dans les deux couches, comme dans la source.
+- Description « Stationnement réservé aux personnes à mobilité réduite », sur le modèle des débarcadères ; l'horaire (`Infos`) est repris tel quel dans les notes.
+- Le popup des stationnements a reçu le lien Street View des débarcadères, puisque ces places n'ont pas d'adresse.
+
+**Terrasses inspectées** : liste des 24 terrasses inspectées en 2026, fournie par Gabriel (nom, numéro, rue). Toutes au niveau « accessible » (choix de Gabriel : la liste regroupe les terrasses jugées conformes). Géocodées avec le jeu « Adresse ponctuelle » (`geocoder()` de `import_logements_adaptables.py`), toutes en correspondance exacte. Rues complétées : Duluth, Mont-Royal et St-Viateur → Est (83 St-Viateur n'existe exactement qu'à l'est) ; Laurier : 115 → Ouest (confirmé par Gabriel), 1602 → Est (seule adresse existante). 376B Mont-Royal est placé sur le bâtiment 372-382.

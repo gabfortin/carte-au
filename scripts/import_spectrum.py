@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Intègre dans data/debarcaderes.json un export CSV de « la carte interactive »
+Intègre dans data/debarcaderes.json ou data/stationnements.json un export CSV de « la carte interactive »
 (Spectrum Spatial Analyst, l'outil interne de l'arrondissement), sans dépendre
 d'un humain (ou d'une IA) pour retrouver les coordonnées à la main.
 
@@ -11,23 +11,23 @@ Ville : ce script télécharge ce jeu, le filtre sur l'arrondissement choisi, et
 s'en sert pour donner une position à chaque ID de l'export (voir la section
 « Débarcadères » de README.md pour le détail de cette correspondance).
 
-Seule la catégorie "Zone de débarcadère mobilité réduite" est traitée pour
-l'instant (la seule rencontrée à ce jour) ; toute autre catégorie présente
-dans l'export est ignorée, avec un avertissement, plutôt que risquer de mal
-l'interpréter. Si un ID de l'export ne correspond à aucun POTEAU_ID_POT dans
+Catégories traitées : "Zone de débarcadère mobilité réduite" (vers
+data/debarcaderes.json) et "Zone de stationnement mobilité réduite" (vers
+data/stationnements.json) ; toute autre catégorie présente dans l'export est
+ignorée, avec un avertissement, plutôt que risquer de mal l'interpréter. Si un ID de l'export ne correspond à aucun POTEAU_ID_POT dans
 l'arrondissement choisi, il est rapporté sans être ajouté.
 
-Les entrées déjà présentes dans data/debarcaderes.json (même id) ne sont pas
+Les entrées déjà présentes dans le fichier visé (même id) ne sont pas
 dupliquées : relancer ce script sur un export déjà intégré, ou sur un export
 qui en recoupe un autre, est sans danger.
 
 Usage :
-  python3 scripts/import_debarcaderes_spectrum.py sources/mon-export.csv
-  python3 scripts/import_debarcaderes_spectrum.py sources/mon-export.csv --arrondissement "Ahuntsic-Cartierville"
+  python3 scripts/import_spectrum.py sources/mon-export.csv
+  python3 scripts/import_spectrum.py sources/mon-export.csv --arrondissement "Ahuntsic-Cartierville"
 
 Si Python affiche CERTIFICATE_VERIFY_FAILED (Python de python.org sur macOS),
 utiliser les certificats du système :
-  SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/import_debarcaderes_spectrum.py ...
+  SSL_CERT_FILE=/etc/ssl/cert.pem python3 scripts/import_spectrum.py ...
 """
 import argparse
 import csv
@@ -48,10 +48,21 @@ SIGNALISATION_URL = (
 SIGNALISATION_DATASET_URL = "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
 
 ARRONDISSEMENT_PAR_DEFAUT = "Le Plateau-Mont-Royal"
-OUTPUT_PATH = Path(__file__).resolve().parent.parent / "data" / "debarcaderes.json"
+DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 CATEGORIES_CONNUES = {
-    "zone de débarcadère mobilité réduite": "Débarcadère réservé aux personnes à mobilité réduite",
+    "zone de débarcadère mobilité réduite": {
+        "fichier": "debarcaderes.json",
+        "cle": "debarcaderes",
+        "description": "Débarcadère réservé aux personnes à mobilité réduite",
+        "champs": {},
+    },
+    "zone de stationnement mobilité réduite": {
+        "fichier": "stationnements.json",
+        "cle": "stationnements",
+        "description": "Stationnement réservé aux personnes à mobilité réduite",
+        "champs": {"type": "sur-rue"},
+    },
 }
 
 
@@ -118,12 +129,15 @@ def main():
             "ex : « Ahuntsic-Cartierville »)."
         )
 
-    with open(OUTPUT_PATH, encoding="utf-8") as f:
-        data = json.load(f)
-    existants = {d["id"] for d in data["debarcaderes"]}
-
+    fichiers = {}
     ajoutes, deja_presents, introuvables = [], [], []
     for ligne in a_traiter:
+        categorie = CATEGORIES_CONNUES[ligne["Categorie"].strip().lower()]
+        chemin = DATA_DIR / categorie["fichier"]
+        if chemin not in fichiers:
+            data = json.loads(chemin.read_text(encoding="utf-8"))
+            fichiers[chemin] = (data, {d["id"] for d in data[categorie["cle"]]})
+        data, existants = fichiers[chemin]
         pole_id = int(ligne["ID"])
         entry_id = f"poteau-{pole_id}"
         if entry_id in existants:
@@ -133,11 +147,11 @@ def main():
             introuvables.append(pole_id)
             continue
         lat, lng = poteaux[pole_id]
-        description = CATEGORIES_CONNUES[ligne["Categorie"].strip().lower()]
         infos = ligne.get("Infos", "").strip()
         nouvelle_entree = {
             "id": entry_id,
-            "description": description,
+            "description": categorie["description"],
+            **categorie["champs"],
             "address": None,
             "lat": lat,
             "lng": lng,
@@ -145,15 +159,14 @@ def main():
             "notes": f"Espace réservé selon l'horaire suivant : {infos}." if infos else None,
             "source": {"name": "Ville de Montréal (signalisation)", "url": SIGNALISATION_DATASET_URL},
         }
-        data["debarcaderes"].append(nouvelle_entree)
+        data[categorie["cle"]].append(nouvelle_entree)
         existants.add(entry_id)
         ajoutes.append(pole_id)
 
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\n")
+    for chemin, (data, _) in fichiers.items():
+        chemin.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"\n{len(ajoutes)} ajouté(s) à {OUTPUT_PATH}.")
+    print(f"\n{len(ajoutes)} ajouté(s) à {', '.join(str(c) for c in fichiers)}.")
     if deja_presents:
         print(f"{len(deja_presents)} déjà présent(s), ignoré(s) : {deja_presents}")
     if introuvables:

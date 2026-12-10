@@ -1,3 +1,1544 @@
 {
-  "stationnements": []
+  "stationnements": [
+    {
+      "id": "poteau-15281",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.52079,
+      "lng": -73.589632,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 22h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-15260",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.519816,
+      "lng": -73.587535,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-39432",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528351,
+      "lng": -73.58015,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-241136",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.521663,
+      "lng": -73.588384,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-167708",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.526648,
+      "lng": -73.583856,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-16158",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.523978,
+      "lng": -73.586524,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 17h lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-37923",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.529298,
+      "lng": -73.583992,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 21h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-217175",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530948,
+      "lng": -73.58557,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-276238",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.526171,
+      "lng": -73.591376,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-157583",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.523335,
+      "lng": -73.596856,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-34120",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524193,
+      "lng": -73.598748,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-253098",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.527353,
+      "lng": -73.596662,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-236199",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525896,
+      "lng": -73.600984,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-226429",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530249,
+      "lng": -73.587407,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-233807",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.523669,
+      "lng": -73.60144,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-129273",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.523785,
+      "lng": -73.601961,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-248283",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.523419,
+      "lng": -73.599017,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-232959",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524401,
+      "lng": -73.601166,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-240617",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525381,
+      "lng": -73.603604,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-164384",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528374,
+      "lng": -73.585767,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-232687",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.527935,
+      "lng": -73.589477,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-258092",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.527193,
+      "lng": -73.583724,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-257913",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525292,
+      "lng": -73.592085,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300837",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528423,
+      "lng": -73.584615,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-276728",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.521279,
+      "lng": -73.590438,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-22624",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.522317,
+      "lng": -73.593353,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-290897",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.52804,
+      "lng": -73.593815,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-129250",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525009,
+      "lng": -73.604643,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-295795",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.517823,
+      "lng": -73.582805,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-299457",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51808,
+      "lng": -73.589742,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300836",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.52846,
+      "lng": -73.585023,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-305298",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525437,
+      "lng": -73.595725,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-311040",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524078,
+      "lng": -73.596728,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-311074",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.522786,
+      "lng": -73.601175,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-312078",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525936,
+      "lng": -73.590582,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-305809",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528492,
+      "lng": -73.592651,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-255378",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.5184,
+      "lng": -73.584756,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-213121",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51307,
+      "lng": -73.576401,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-227829",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.527534,
+      "lng": -73.579518,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-15363",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51673,
+      "lng": -73.580398,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-234189",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.518881,
+      "lng": -73.58544,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-13659",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51503,
+      "lng": -73.572136,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-222485",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.520246,
+      "lng": -73.576654,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-15730",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.521904,
+      "lng": -73.580045,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 21h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-254708",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524051,
+      "lng": -73.581517,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-245468",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.525116,
+      "lng": -73.580284,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8 h à 22 h, lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-71168",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.508735,
+      "lng": -73.574103,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-104735",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.508982,
+      "lng": -73.574353,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-160230",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.510799,
+      "lng": -73.574439,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps du 1er avril au 1er décembre.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-153615",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.511474,
+      "lng": -73.575614,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300119",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.512841,
+      "lng": -73.57337,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-165745",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.512113,
+      "lng": -73.574036,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-161652",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.520159,
+      "lng": -73.572702,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-35266",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.514306,
+      "lng": -73.571892,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-14822",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.519249,
+      "lng": -73.566941,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h30 à 17h lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-256127",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524335,
+      "lng": -73.578153,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-34268",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.514991,
+      "lng": -73.578595,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h30 à 16h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-17600",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.514977,
+      "lng": -73.577178,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-262257",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.520732,
+      "lng": -73.572767,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-275170",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51878,
+      "lng": -73.576153,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-121146",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.519316,
+      "lng": -73.574422,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-276746",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.509896,
+      "lng": -73.57817,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-294793",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.511245,
+      "lng": -73.578011,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-294993",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.515612,
+      "lng": -73.572303,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-296964",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.51779,
+      "lng": -73.568501,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-296606",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.532724,
+      "lng": -73.571569,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-258084",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.526414,
+      "lng": -73.577829,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300631",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.506653,
+      "lng": -73.5763,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300788",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.522101,
+      "lng": -73.571229,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-310256",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.516614,
+      "lng": -73.582948,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-223234",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.513734,
+      "lng": -73.575628,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h30 à 16h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-104723",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.512293,
+      "lng": -73.57387,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-186107",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530076,
+      "lng": -73.563677,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-218736",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.538197,
+      "lng": -73.5698,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-27047",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.535349,
+      "lng": -73.577566,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-218808",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.527324,
+      "lng": -73.576409,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 18h lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-65771",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.53355,
+      "lng": -73.584008,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 17h lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-247660",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.537728,
+      "lng": -73.565833,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-8723",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528897,
+      "lng": -73.563974,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-258353",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530423,
+      "lng": -73.578742,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-246869",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.53085,
+      "lng": -73.57823,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-257239",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530828,
+      "lng": -73.563459,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : du lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-232811",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.539447,
+      "lng": -73.574539,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-99258",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.540587,
+      "lng": -73.580862,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 18h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-80540",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.535577,
+      "lng": -73.581898,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 17h mercredi et samedi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-294794",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.54045,
+      "lng": -73.576206,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-46699",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.540525,
+      "lng": -73.575905,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h-17h Lun à Ven.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-40808",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530005,
+      "lng": -73.570424,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-162282",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530451,
+      "lng": -73.56911,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 12h à 19h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-227179",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.533438,
+      "lng": -73.575498,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 12h à 19h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-217930",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.537507,
+      "lng": -73.573651,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-30944",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.538343,
+      "lng": -73.57546,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps - 1er mars au 1er décembre.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-228682",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.532081,
+      "lng": -73.579004,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-227756",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.53161,
+      "lng": -73.578255,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 17h lun au ven.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-236223",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.534754,
+      "lng": -73.565802,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 9h à 21h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-240649",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.528448,
+      "lng": -73.578065,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 17h du lundi au vendredi.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-216388",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.530338,
+      "lng": -73.584554,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-291661",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.533882,
+      "lng": -73.57024,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-297040",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.53872,
+      "lng": -73.578049,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-186145",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.536562,
+      "lng": -73.575632,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-108650",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.524131,
+      "lng": -73.571,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-297001",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.537194,
+      "lng": -73.579274,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-162163",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.534795,
+      "lng": -73.564273,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-299458",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.531218,
+      "lng": -73.579261,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-300786",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.537431,
+      "lng": -73.573497,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-307341",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.538098,
+      "lng": -73.57496,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-305838",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.535911,
+      "lng": -73.563348,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h à 20h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-40955",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.53498,
+      "lng": -73.583266,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-309263",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.533888,
+      "lng": -73.571441,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : Tout temps.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    },
+    {
+      "id": "poteau-312149",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "type": "sur-rue",
+      "address": null,
+      "lat": 45.532778,
+      "lng": -73.584499,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": "Espace réservé selon l'horaire suivant : 8h-22h.",
+      "source": {
+        "name": "Ville de Montréal (signalisation)",
+        "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
+      }
+    }
+  ]
 }
