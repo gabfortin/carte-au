@@ -90,7 +90,7 @@ Un serveur est nécessaire : `data/*.json` ne se charge pas en `file://`.
 | `scripts/import_*.py` | Imports de données ouvertes (robot mensuel ou à la main) |
 | `scripts/valider_donnees.py` | Vérification des imports avant publication |
 | `scripts/integrate_submission.py` | Intégration d'une issue de soumission |
-| `scripts/date_donnees.py`, `scripts/stamp_assets.py` | Date des données, empreintes `?v=` (fichiers listés dans `scripts/stamp_assets.json` ; `stamp_assets.py` est une copie du modèle commun `outils/communs/stamp_assets.py`, à ne pas modifier ici) |
+| `scripts/date_donnees.py`, `scripts/stamp_assets.py` | Date des données (`stamp_assets.json` ne liste plus de fichiers : les `?v=` suivent la version ; `stamp_assets.py` est une copie du modèle commun `outils/communs/stamp_assets.py`, à ne pas modifier ici) |
 | `scripts/og-image.html` | Gabarit de l'image de partage `og-image.jpg` (1200 × 630) |
 | `vendor/carte/` | Composant de carte commun (modèle `~/Developer/outils/communs/carte/`) : API de Leaflet dessinée par MapLibre, fond OpenFreeMap |
 | `.github/ISSUE_TEMPLATE/` | Gabarits de soumission |
@@ -109,15 +109,15 @@ GitHub Pages, branche `main`, domaine `montrealaccessible.ca` dans `CNAME`
 `<head>` de `index.html` et de `confidentialite.html`, `sitemap.xml`,
 `robots.txt` et `llms.txt`.
 
-Avant de commiter un changement à `css/style.css`, `js/app.js` ou `data/`, lancer :
+Le site porte un numéro de version x.y.z (`version.txt`, réglages dans `.version.json`), mis à jour à chaque commit par le hook `pre-commit` commun, qui écrit aussi ce numéro dans tous les `?v=` de `index.html` et `confidentialite.html`. Version 1.0.0 : sortie en production, décembre 2026. Voir `~/Developer/DESIGN-PAGES.md`, « Numéro de version ».
+
+Si `data/` a changé, lancer avant de commiter :
 
 ```bash
 python3 scripts/stamp_assets.py
 ```
 
-Il met à jour les empreintes `?v=` dans `index.html` (sinon, pendant les 10 minutes de cache de GitHub Pages, un visiteur peut recevoir le nouveau JS avec l'ancien CSS) et, si `data/` a changé, la date des données.
-
-(Ce site n'a pas encore le numéro de version x.y.z des autres sites.)
+Il ne touche plus aux `?v=` (le hook s'en charge) : il met seulement à jour la date des données (`data/meta.json`).
 
 ## Confidentialité
 
