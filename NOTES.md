@@ -124,6 +124,14 @@ Pour uniformiser avec les autres sites et suivre `MAP-DESIGN-SYSTEM.md`, le bout
 
 **Terrasses inspectées** : liste des 24 terrasses inspectées en 2026, fournie par Gabriel (nom, numéro, rue). Toutes au niveau « accessible » (choix de Gabriel : la liste regroupe les terrasses jugées conformes). Géocodées avec le jeu « Adresse ponctuelle » (`geocoder()` de `import_logements_adaptables.py`), toutes en correspondance exacte. Rues complétées : Duluth, Mont-Royal et St-Viateur → Est (83 St-Viateur n'existe exactement qu'à l'est) ; Laurier : 115 → Ouest (confirmé par Gabriel), 1602 → Est (seule adresse existante). 376B Mont-Royal est placé sur le bâtiment 372-382.
 
+### Stationnements gratuits : places publiques seulement (21 décembre 2026)
+
+La couche n'affiche plus que les stationnements réservés publics non tarifés de `sources/stationnements.txt` (16 places, choix de Gabriel), marqués `"public": true` dans `data/stationnements.json`. Les 99 autres zones de l'export Spectrum forment une couche à part, « Stationnements accessibles gratuits résidentiels », décochée au départ ; la couche des 16 s'appelle « Stationnements accessibles gratuits » et est cochée au départ (noms choisis par Gabriel, mis au pluriel comme les autres catégories).
+
+- 11 places correspondent exactement (0 m) à un poteau de l'export, d'après les coordonnées de leur lien Street View.
+- 5 places ne sont pas dans l'export (Centre Calixa-Lavallée, Aréna des Patineuses, Parc St-Michel, Papineau au nord de Mont-Royal, Gilford devant Lemieux) : ajoutées à la main, aux coordonnées de leur lien Google Maps court. Pour Papineau, le lien mène à une vue Street View : c'est la position de la caméra, donc approximative. Pas de type (sur rue / hors rue) ni d'horaire connus.
+- La place « en face du métro, épicerie Métro Laurier » (poteau 312149) est gardée, même si la liste se demande si elle existe vraiment.
+
 ## Gains relevés dans les ordres du jour (décembre 2026)
 
 Relevé des 89 ordres du jour du conseil d'arrondissement de 2018 à décembre 2026 pour y trouver les gains en accessibilité universelle des commerces et des logements. Méthode, résultats, cas écartés et points à décider : [RELEVE-ODJ.md](RELEVE-ODJ.md).

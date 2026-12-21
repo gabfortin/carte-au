@@ -57,7 +57,8 @@ ici, par fichier ; chacune est rattachée à la ligne de code qu'elle précédai
 - `const LAYER_INFO = {` : Texte du panneau ⓘ de chaque catégorie : ce qu'elle montre, les données de chaque fiche et d'où elles viennent. Garder à jour avec le README.
 - `files: ["data/logements.json", "data/logements-omhm.json"],` : Immeubles de l'OMHM avec unités adaptées + saisie manuelle (data/logements.json).
 - `getItems: (data) => (data.toilettes || []).filter((t) => t.accessibili` : Les toilettes « non accessibles » restent dans data/toilettes.json (relevé complet) mais ne sont pas affichées sur la carte.
-- `file: "data/stationnements.json",` : Saisie manuelle uniquement.
+- `file: "data/stationnements.json",` : Zones de l'export Spectrum et saisie manuelle.
+- `getItems: (data) => (data.stationnements || []).filter((s) => s.public),` : Places marquées `public: true` (liste de sources/stationnements.txt). Les autres zones du même fichier vont dans la couche `stationnements-residentiels` (`!s.public`), décochée au départ.
 - `defaultVisible: false,` : décochée au départ : couche dense, la carte serait surchargée à l'ouverture
 - `file: "data/places-handicapes.json",` : Places tarifées importées de l'Agence de mobilité durable.
 - `defaultVisible: false,` : décochée au départ : couche dense, la carte serait surchargée à l'ouverture décochée au départ : couche dense, la carte serait surchargée à l'ouverture décochée au départ : couche dense, la carte serait surchargée à l'ouverture

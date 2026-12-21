@@ -535,6 +535,7 @@
     {
       "id": "poteau-227829",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.527534,
@@ -675,6 +676,7 @@
     {
       "id": "poteau-160230",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.510799,
@@ -1067,6 +1069,7 @@
     {
       "id": "poteau-65771",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.53355,
@@ -1179,6 +1182,7 @@
     {
       "id": "poteau-80540",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.535577,
@@ -1193,6 +1197,7 @@
     {
       "id": "poteau-294794",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.54045,
@@ -1207,6 +1212,7 @@
     {
       "id": "poteau-46699",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.540525,
@@ -1235,6 +1241,7 @@
     {
       "id": "poteau-162282",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.530451,
@@ -1249,6 +1256,7 @@
     {
       "id": "poteau-227179",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.533438,
@@ -1333,6 +1341,7 @@
     {
       "id": "poteau-240649",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.528448,
@@ -1431,6 +1440,7 @@
     {
       "id": "poteau-162163",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.534795,
@@ -1529,6 +1539,7 @@
     {
       "id": "poteau-312149",
       "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
       "type": "sur-rue",
       "address": null,
       "lat": 45.532778,
@@ -1539,6 +1550,66 @@
         "name": "Ville de Montréal (signalisation)",
         "url": "https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant"
       }
+    },
+    {
+      "id": "calixa-lavallee",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
+      "type": null,
+      "address": "Centre Calixa-Lavallée",
+      "lat": 45.527016,
+      "lng": -73.57013,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": null,
+      "source": null
+    },
+    {
+      "id": "arena-des-patineuses",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
+      "type": null,
+      "address": "Aréna des Patineuses",
+      "lat": 45.527257,
+      "lng": -73.599767,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": null,
+      "source": null
+    },
+    {
+      "id": "parc-saint-michel",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
+      "type": null,
+      "address": "Parc St-Michel",
+      "lat": 45.523788,
+      "lng": -73.592824,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": null,
+      "source": null
+    },
+    {
+      "id": "papineau-nord-mont-royal",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
+      "type": null,
+      "address": "Près de la clinique médicale sur Papineau au nord de Mont-Royal",
+      "lat": 45.5340925,
+      "lng": -73.5771438,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": null,
+      "source": null
+    },
+    {
+      "id": "gilford-lemieux",
+      "description": "Stationnement réservé aux personnes à mobilité réduite",
+      "public": true,
+      "type": null,
+      "address": "Devant le magasin Lemieux sur Gilford",
+      "lat": 45.534656,
+      "lng": -73.577861,
+      "arrondissement": "le-plateau-mont-royal",
+      "notes": null,
+      "source": null
     }
   ]
 }

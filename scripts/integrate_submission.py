@@ -480,6 +480,7 @@ def ajouter_stationnement(valeurs, issue_number):
     item = {
         "id": slug,
         "description": description,
+        "public": True,
         "type": type_slug,
         "address": valeur_ou_vide(valeurs, "Adresse ou intersection"),
         "lat": lat,

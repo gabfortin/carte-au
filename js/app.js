@@ -525,10 +525,15 @@ const LAYER_INFO = {
     template: "ajouter-sentier-deneige.yml",
   },
   stationnements: {
-    about: "Places de stationnement gratuites réservées aux détenteurs d'une vignette pour personnes handicapées, sur rue ou hors rue.",
+    about: "Places de stationnement gratuites réservées aux détenteurs d'une vignette pour personnes handicapées, accessibles au public, sur rue ou hors rue.",
     data: ["Emplacement et type (sur rue ou hors rue)", "Horaire de la réservation", "Lien Street View pour voir l'aménagement sur place", "Notes et photos, lorsque disponibles"],
-    process: `Zones de stationnement mobilité réduite relevées par l'arrondissement du Plateau (11 septembre 2026), placées sur la carte grâce aux poteaux du jeu ${externalLink("https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant", "Signalisation (stationnement sur rue)")} de la Ville, et saisie à la main. Les places réservées gratuites des autres arrondissements ne figurent dans aucun jeu de données ouvertes.`,
+    process: `Zones de stationnement mobilité réduite relevées par l'arrondissement du Plateau (11 septembre 2026), placées sur la carte grâce aux poteaux du jeu ${externalLink("https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant", "Signalisation (stationnement sur rue)")} de la Ville, et saisie à la main. Les autres zones relevées sont dans la catégorie des stationnements résidentiels. Les places réservées gratuites des autres arrondissements ne figurent dans aucun jeu de données ouvertes.`,
     template: "ajouter-stationnement.yml",
+  },
+  "stationnements-residentiels": {
+    about: "Places de stationnement gratuites réservées aux détenteurs d'une vignette pour personnes handicapées, près de résidences.",
+    data: ["Emplacement", "Horaire de la réservation", "Lien Street View pour voir l'aménagement sur place"],
+    process: `Zones de stationnement mobilité réduite relevées par l'arrondissement du Plateau (11 septembre 2026), placées sur la carte grâce aux poteaux du jeu ${externalLink("https://donnees.montreal.ca/dataset/stationnement-sur-rue-signalisation-courant", "Signalisation (stationnement sur rue)")} de la Ville, sauf les places accessibles au public, qui ont leur propre catégorie.`,
   },
   "stationnements-payants": {
     about: "Places tarifées réservées aux détenteurs d'une vignette pour personnes handicapées.",
@@ -664,14 +669,26 @@ const LAYER_CONFIG = [
   },
   {
     key: "stationnements",
-    label: "Stationnements gratuits",
+    label: "Stationnements accessibles gratuits",
+    group: "stationnement",
+    file: "data/stationnements.json",
+    defaultVisible: true,
+    color: ["#3b82f6", "#1e3a8a"],
+    icon: ICONS.stationnement,
+    size: 28,
+    getItems: (data) => (data.stationnements || []).filter((s) => s.public),
+    getPopup: stationnementPopup,
+  },
+  {
+    key: "stationnements-residentiels",
+    label: "Stationnements accessibles gratuits résidentiels",
     group: "stationnement",
     file: "data/stationnements.json",
     defaultVisible: false,
     color: ["#3b82f6", "#1e3a8a"],
     icon: ICONS.stationnement,
     size: 28,
-    getItems: (data) => data.stationnements || [],
+    getItems: (data) => (data.stationnements || []).filter((s) => !s.public),
     getPopup: stationnementPopup,
   },
   {
@@ -1206,7 +1223,7 @@ function buildLayerToggles() {
         <input type="checkbox" data-layer="${config.key}" ${config.defaultVisible ? "checked" : ""} />
         <span class="swatch" style="background:linear-gradient(140deg, ${light}, ${dark})">${config.icon}</span>
         <span class="layer-label">${config.label}</span>
-        <span class="layer-count"><span id="layer-count-${config.key}">–</span><span class="sr-only"> lieux</span></span>
+        <span class="layer-count is-loading"><span id="layer-count-${config.key}"></span><span class="sr-only">chargement…</span></span>
       </label>
       <button type="button" class="layer-info-btn" data-layer-info="${config.key}" aria-label="Information sur la catégorie ${config.label}" aria-haspopup="dialog" aria-expanded="false" aria-controls="layer-info">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
@@ -1504,6 +1521,7 @@ function updateLayerCount(config, total, visible, erreur) {
   const badge = countEl.parentElement;
   const srEl = badge.querySelector(".sr-only");
   const aVenir = !erreur && total === 0;
+  badge.classList.remove("is-loading");
   badge.classList.toggle("is-upcoming", aVenir);
   if (aVenir) {
     countEl.textContent = "à venir";
@@ -1578,6 +1596,10 @@ Promise.all(
       .catch((err) => {
         console.error(`Erreur de chargement (${files.join(", ")}):`, err);
         return { config, items: [], erreur: true };
+      })
+      .then((result) => {
+        updateLayerCount(config, result.items.length, visibleItems(config, result.items).length, result.erreur);
+        return result;
       })
       .finally(() => { if (attenteCouches) attenteCouches.progres(++couchesRecues / LAYER_CONFIG.length); });
   })

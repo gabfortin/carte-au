@@ -153,6 +153,7 @@ Champs facultatifs dans `accessibility`, mis en évidence en tête du popup (enc
 {
   "id": "identifiant-unique",
   "description": "Description courte (ex: coin de rue)",
+  "public": true,
   "type": "sur-rue | hors-rue",
   "address": "Adresse ou intersection",
   "lat": 45.0,
@@ -179,6 +180,8 @@ Champs facultatifs dans `accessibility`, mis en évidence en tête du popup (enc
 `source` peut aussi être `{ "name": "...", "url": "..." }` (même forme que les autres
 catégories) plutôt que `null` — c'est le cas des entrées `poteau-<id>`, générées par
 `scripts/import_spectrum.py`. Les entrées `poteau-<id>` de `data/stationnements.json` viennent du même script.
+
+Les places avec `"public": true` (les stationnements réservés publics non tarifés de `sources/stationnements.txt`) vont dans la couche « Stationnements accessibles gratuits ». Les autres zones de l'export vont dans « Stationnements accessibles gratuits résidentiels », décochée au départ. Une place publique ajoutée à la main doit avoir `"public": true`.
 
 Le lien Street View du popup est construit à partir de `lat` et `lng`, rien à ajouter.
 

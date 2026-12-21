@@ -18,7 +18,8 @@ manuelle), l'arrondissement d'où le projet est parti.
 | **Terrasses inspectées** | Plateau | Inspections de l'arrondissement, saisie manuelle |
 | **Sentiers déneigés** | Plateau | Arrondissement, saisie manuelle (tracés) |
 | **Logements OMHM** | Tout Montréal | Répertoire de l'OMHM + jeu « Logements hors marché » de la Ville |
-| **Stationnements gratuits** | Plateau | Relevé de l'arrondissement (carte interactive) placé avec la signalisation de la Ville, saisie manuelle |
+| **Stationnements accessibles gratuits** | Plateau | Places publiques non tarifées : relevé de l'arrondissement (carte interactive) placé avec la signalisation de la Ville, saisie manuelle |
+| **Stationnements accessibles gratuits résidentiels** | Plateau | Autres zones du même relevé |
 | **Stationnements payants** | Tout Montréal | Agence de mobilité durable (CC BY 4.0) |
 | **Débarcadères** | Tout Montréal (+ saisie au Plateau) | Agence de mobilité durable, signalisation de la Ville |
 | **Bâtiments municipaux** | Plateau | Fiches montreal.ca/lieux, saisie manuelle |

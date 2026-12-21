@@ -41,11 +41,13 @@ Une partie des données vient de soumissions publiques (issues GitHub). Dans `js
 
 ## Couches affichées au départ
 
-Toutes les couches sont cochées à l'ouverture, sauf « Stationnements » (places gratuites, places payantes, débarcadères) et « Feux sonores » : trop denses, elles surchargeraient la carte (`defaultVisible: false` dans `LAYER_CONFIG`).
+Toutes les couches sont cochées à l'ouverture, sauf les stationnements gratuits résidentiels, les stationnements payants, les débarcadères et les feux sonores : trop denses, elles surchargeraient la carte (`defaultVisible: false` dans `LAYER_CONFIG`). Dans « Stationnements », seule la couche des 16 stationnements accessibles gratuits publics est cochée.
 
 ## Noms des catégories et catégories vides
 
-Les noms du panneau sont au pluriel et sans « accessibles » (le titre de la carte le dit déjà) ; une sous-catégorie précise la source ou le type quand elle partagerait sinon le nom de son groupe (« Commerces → Commerces Promo-Accès », « Stationnements → Stationnements gratuits / payants »). Les phrases des panneaux ⓘ gardent leur description complète. Raisons dans [NOTES.md](NOTES.md#noms-des-catégories-et-catégories-vides-novembre-2026).
+Les noms du panneau sont au pluriel et sans « accessibles » (le titre de la carte le dit déjà) ; une sous-catégorie précise la source ou le type quand elle partagerait sinon le nom de son groupe (« Commerces → Commerces Promo-Accès », « Stationnements → Stationnements payants »). Exception : « Stationnements accessibles gratuits » et « Stationnements accessibles gratuits résidentiels », noms choisis par Gabriel le 21 décembre 2026. Les phrases des panneaux ⓘ gardent leur description complète. Raisons dans [NOTES.md](NOTES.md#noms-des-catégories-et-catégories-vides-novembre-2026).
+
+Tant que les fichiers d'une catégorie ne sont pas chargés, un petit cercle tourne à la place du compteur (classe `is-loading`, retirée par `updateLayerCount()`). Le compteur s'affiche dès que les fichiers de la catégorie arrivent ; les marqueurs, eux, attendent que toutes les couches soient chargées. Une erreur de chargement affiche un tiret.
 
 Une catégorie dont les fichiers ne contiennent encore aucun item garde sa place dans le panneau, avec un badge « à venir » au lieu du compteur (`updateLayerCount()` dans `js/app.js`). Le badge dépend du total avant le filtre d'arrondissement, et disparaît dès le premier item ajouté. En novembre 2026 : Terrasses inspectées, Stationnements gratuits et Gains CCU → Commerces (Terrasses inspectées et Stationnements gratuits remplis le 10 décembre 2026).
 

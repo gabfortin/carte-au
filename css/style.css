@@ -714,6 +714,26 @@ h1, h2, h3, .brand-word {
   white-space: nowrap;
 }
 
+#layer-toggles .layer-count.is-loading {
+  background: transparent;
+  padding: 2px 4px;
+  display: inline-flex;
+}
+
+#layer-toggles .layer-count.is-loading::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--surface-alt);
+  border-top-color: var(--ink-500);
+  border-radius: 50%;
+  animation: layer-count-spin 0.8s linear infinite;
+}
+
+@keyframes layer-count-spin {
+  to { transform: rotate(360deg); }
+}
+
 #layer-toggles input:not(:checked) ~ .layer-label,
 #layer-toggles input:not(:checked) ~ .layer-count {
   color: var(--ink-500);
