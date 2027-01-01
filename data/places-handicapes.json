@@ -2857,8 +2857,8 @@
       "description": "Stationnement réservé aux personnes handicapées",
       "type": "sur-rue",
       "address": "Jean-Talon, Montréal",
-      "lat": 45.5645494134538,
-      "lng": -73.59311586656415,
+      "lat": 45.56454886164698,
+      "lng": -73.59311519678153,
       "arrondissement": "villeray-saint-michel-parc-extension",
       "notes": "Place tarifée : 2,50 $/h.",
       "source": {

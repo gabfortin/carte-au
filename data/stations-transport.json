@@ -3,12 +3,12 @@
     {
       "name": "STM - GTFS",
       "url": "https://www.stm.info/a-propos/documents-donnees/donnees-ouvertes",
-      "version": "20261029135439_26N"
+      "version": "20261111085000_27J"
     },
     {
       "name": "REM - GTFS (ARTM, CC BY 4.0)",
       "url": "https://donnees.artm.quebec/catalogue/dataset/offres-de-service-planifie-du-reseau-express-metropolitain",
-      "version": "20260520"
+      "version": "20261014"
     }
   ],
   "stations": [
